@@ -1,0 +1,12 @@
+{
+  "baseURL": "https://reqres.in/api",
+  "headers": {
+    "Content-Type": "application/json",
+    "x-api-key": "reqres-free-v1"
+  },
+  "postPayload": {
+    "name": "morpheus",
+    "job": "leader"
+  },
+  "delay": 3
+}

@@ -1,0 +1,205 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11] [cursor=pointer]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore
+        - generic [ref=e13] [cursor=pointer]: Plus
+        - img [ref=e14] [cursor=pointer]
+    - generic [ref=e17]:
+      - textbox "Search for products, brands and more" [ref=e19]
+      - button [ref=e20] [cursor=pointer]:
+        - img [ref=e21] [cursor=pointer]
+    - link "Login" [ref=e29] [cursor=pointer]:
+      - /url: /account/login?ret=/big-bang-diwali-store%3Fparam%3D456656554
+    - link "Become a Seller" [ref=e31] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+      - generic [ref=e32] [cursor=pointer]: Become a Seller
+    - generic [ref=e34] [cursor=pointer]:
+      - generic [ref=e37] [cursor=pointer]: More
+      - img [ref=e38] [cursor=pointer]
+    - link "Cart" [ref=e43] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+      - img [ref=e44] [cursor=pointer]
+      - generic [ref=e46] [cursor=pointer]: Cart
+  - generic [ref=e51]:
+    - generic [ref=e52] [cursor=pointer]:
+      - text: Electronics
+      - img [ref=e53] [cursor=pointer]
+    - generic [ref=e55] [cursor=pointer]:
+      - text: TVs & Appliances
+      - img [ref=e56] [cursor=pointer]
+    - generic [ref=e58] [cursor=pointer]:
+      - text: Men
+      - img [ref=e59] [cursor=pointer]
+    - generic [ref=e61] [cursor=pointer]:
+      - text: Women
+      - img [ref=e62] [cursor=pointer]
+    - generic [ref=e64] [cursor=pointer]:
+      - text: Baby & Kids
+      - img [ref=e65] [cursor=pointer]
+    - generic [ref=e67] [cursor=pointer]:
+      - text: Home & Furniture
+      - img [ref=e68] [cursor=pointer]
+    - generic [ref=e70] [cursor=pointer]:
+      - text: Sports, Books & More
+      - img [ref=e71] [cursor=pointer]
+    - link "Flights" [ref=e73] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=e74] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+  - generic [ref=e75]:
+    - heading "Big Bang Diwali Store" [level=1] [ref=e77]
+    - generic [ref=e82]:
+      - img "55" [ref=e83]
+      - img "55" [ref=e84]
+    - generic [ref=e89]:
+      - img "55" [ref=e90]
+      - img "55" [ref=e91]
+    - generic [ref=e95]:
+      - img "55" [ref=e96]
+      - img "55" [ref=e97]
+    - generic [ref=e101]:
+      - img "55" [ref=e102]
+      - img "55" [ref=e103]
+    - generic [ref=e105]:
+      - generic [ref=e109]:
+        - img "55" [ref=e110]
+        - img "55" [ref=e111]
+      - generic [ref=e115]:
+        - img "55" [ref=e116]
+        - img "55" [ref=e117]
+      - generic [ref=e121]:
+        - img "55" [ref=e122]
+        - img "55" [ref=e123]
+      - generic [ref=e127]:
+        - img "55" [ref=e128]
+        - img "55" [ref=e129]
+    - link "55 55" [ref=e132] [cursor=pointer]:
+      - /url: /diwali-upcoming-deals-at-store
+      - generic [ref=e134] [cursor=pointer]:
+        - img "55" [ref=e135] [cursor=pointer]
+        - img "55" [ref=e136] [cursor=pointer]
+  - contentinfo [ref=e137]:
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - generic [ref=e142]: ABOUT
+          - link "Contact Us" [ref=e143] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=e144] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=e145] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=e146] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=e147] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=e148] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=e149]:
+          - generic [ref=e150]: GROUP COMPANIES
+          - link "Myntra" [ref=e151] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=e152] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=e153] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=e154]:
+          - generic [ref=e155]: HELP
+          - link "Payments" [ref=e156] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=e157] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=e158] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=e159] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=e160]:
+          - generic [ref=e161]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=e162] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=e163] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=e164] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=e165] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=e166] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=e167] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=e168] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+        - generic [ref=e170]:
+          - generic [ref=e172]: "Mail Us:"
+          - generic [ref=e175]:
+            - paragraph [ref=e176]: Flipkart Internet Private Limited,
+            - paragraph [ref=e177]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e178]: Clove Embassy Tech Village,
+            - paragraph [ref=e179]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e180]: Bengaluru, 560103,
+            - paragraph [ref=e181]: Karnataka, India
+          - generic [ref=e182]: Social
+          - generic [ref=e183]:
+            - link [ref=e185] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+              - img [ref=e186] [cursor=pointer]
+            - link [ref=e188] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+              - img [ref=e189] [cursor=pointer]
+            - link [ref=e191] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+              - img [ref=e192] [cursor=pointer]
+            - link [ref=e194] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+              - img [ref=e195] [cursor=pointer]
+        - generic [ref=e197]:
+          - generic [ref=e199]: "Registered Office Address:"
+          - generic [ref=e202]:
+            - paragraph [ref=e203]: Flipkart Internet Private Limited,
+            - paragraph [ref=e204]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e205]: Clove Embassy Tech Village,
+            - paragraph [ref=e206]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e207]: Bengaluru, 560103,
+            - paragraph [ref=e208]: Karnataka, India
+            - paragraph [ref=e209]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=e210]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=e211] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=e212] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=e214]:
+        - generic [ref=e215]:
+          - img [ref=e216]
+          - link "Become a Seller" [ref=e217] [cursor=pointer]:
+            - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+            - generic [ref=e218] [cursor=pointer]: Become a Seller
+        - generic [ref=e219]:
+          - img [ref=e220]
+          - link "Advertise" [ref=e221] [cursor=pointer]:
+            - /url: https://brands.flipkart.com
+            - generic [ref=e222] [cursor=pointer]: Advertise
+        - generic [ref=e223]:
+          - img [ref=e224]
+          - link "Gift Cards" [ref=e225] [cursor=pointer]:
+            - /url: /the-gift-card-store?otracker=footer_navlinks
+            - generic [ref=e226] [cursor=pointer]: Gift Cards
+        - generic [ref=e227]:
+          - img [ref=e228]
+          - link "Help Center" [ref=e229] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+            - generic [ref=e230] [cursor=pointer]: Help Center
+        - generic [ref=e231]:
+          - text: © 2007-2025
+          - generic [ref=e232]: Flipkart.com
+        - img [ref=e233]
+```

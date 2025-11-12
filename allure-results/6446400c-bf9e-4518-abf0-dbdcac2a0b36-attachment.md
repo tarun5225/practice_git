@@ -1,0 +1,1055 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - dialog "qc-cmp2-ui" [active] [ref=e3]:
+    - generic [ref=e6]:
+      - figure [ref=e7]:
+        - heading "We value your privacy" [level=2] [ref=e8]
+      - generic [ref=e10]:
+        - text: We and our
+        - button "partners" [ref=e11] [cursor=pointer]
+        - text: store and/or access information on a device, such as cookies and process personal data, such as unique identifiers and standard information sent by a device for personalised advertising and content, advertising and content measurement, audience research and services development. With your permission we and our partners may use precise geolocation data and identification through device scanning. You may click to consent to our and our 1418 partners’ processing as described above. Alternatively you may access more detailed information and change your preferences before consenting or to refuse consenting. Please note that some processing of your personal data may not require your consent, but you have a right to object to such processing. Your preferences will apply to this website only. You can change your preferences or withdraw your consent at any time by returning to this site and clicking the "Privacy" button at the bottom of the webpage.
+    - generic [ref=e13]:
+      - button "MORE OPTIONS" [ref=e14] [cursor=pointer]:
+        - generic [ref=e15] [cursor=pointer]: MORE OPTIONS
+      - button "AGREE" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17] [cursor=pointer]: AGREE
+  - banner [ref=e18]:
+    - generic [ref=e20]:
+      - link "System Requirements" [ref=e22] [cursor=pointer]:
+        - /url: https://gamesystemrequirements.com/
+        - img "System Requirements" [ref=e23] [cursor=pointer]
+      - navigation [ref=e24]:
+        - list [ref=e25]:
+          - listitem [ref=e26]:
+            - link "Games ▼" [ref=e27] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/games
+              - text: Games
+              - generic [ref=e28] [cursor=pointer]: ▼
+          - listitem [ref=e29]:
+            - link "News" [ref=e30] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/news
+          - listitem [ref=e31]:
+            - link "Forum" [ref=e32] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/forum
+          - listitem [ref=e33]:
+            - link "More ▼" [ref=e34] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/community
+              - text: More
+              - generic [ref=e35] [cursor=pointer]: ▼
+          - listitem [ref=e36]:
+            - link "About us ▼" [ref=e37] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/about-us
+              - text: About us
+              - generic [ref=e38] [cursor=pointer]: ▼
+        - textbox "Search" [ref=e39]
+  - insertion [ref=e46]:
+    - generic [ref=e48]:
+      - generic "These are topics related to the article that might interest you" [ref=e49]: Discover more
+      - link "game" [ref=e50] [cursor=pointer]:
+        - img [ref=e52] [cursor=pointer]
+        - generic [ref=e54] [cursor=pointer]: game
+      - link "Modern PC gaming accessories" [ref=e55] [cursor=pointer]:
+        - img [ref=e57] [cursor=pointer]
+        - generic [ref=e59] [cursor=pointer]: Modern PC gaming accessories
+      - link "Gaming Mouse" [ref=e60] [cursor=pointer]:
+        - img [ref=e62] [cursor=pointer]
+        - generic [ref=e64] [cursor=pointer]: Gaming Mouse
+      - link "computer parts" [ref=e65] [cursor=pointer]:
+        - img [ref=e67] [cursor=pointer]
+        - generic [ref=e69] [cursor=pointer]: computer parts
+      - link "Video game" [ref=e70] [cursor=pointer]:
+        - img [ref=e72] [cursor=pointer]
+        - generic [ref=e74] [cursor=pointer]: Video game
+      - 'link "The Elder Scrolls IV: Oblivion Remastered guide" [ref=e75] [cursor=pointer]':
+        - img [ref=e77] [cursor=pointer]
+        - generic [ref=e79] [cursor=pointer]: "The Elder Scrolls IV: Oblivion Remastered guide"
+      - link "PC gaming hardware reviews" [ref=e80] [cursor=pointer]:
+        - img [ref=e82] [cursor=pointer]
+        - generic [ref=e84] [cursor=pointer]: PC gaming hardware reviews
+      - link "Games" [ref=e85] [cursor=pointer]:
+        - img [ref=e87] [cursor=pointer]
+        - generic [ref=e89] [cursor=pointer]: Games
+      - link "Gaming Gift Cards" [ref=e90] [cursor=pointer]:
+        - img [ref=e92] [cursor=pointer]
+        - generic [ref=e94] [cursor=pointer]: Gaming Gift Cards
+      - link "Gaming Posters" [ref=e95] [cursor=pointer]:
+        - img [ref=e97] [cursor=pointer]
+        - generic [ref=e99] [cursor=pointer]: Gaming Posters
+      - link "Gaming-Themed Home Decor" [ref=e100] [cursor=pointer]:
+        - img [ref=e102] [cursor=pointer]
+        - generic [ref=e104] [cursor=pointer]: Gaming-Themed Home Decor
+      - link "PC gaming setup guides" [ref=e105] [cursor=pointer]:
+        - img [ref=e107] [cursor=pointer]
+        - generic [ref=e109] [cursor=pointer]: PC gaming setup guides
+      - link "Gaming Monitor" [ref=e110] [cursor=pointer]:
+        - img [ref=e112] [cursor=pointer]
+        - generic [ref=e114] [cursor=pointer]: Gaming Monitor
+      - link "VR Headset" [ref=e115] [cursor=pointer]:
+        - img [ref=e117] [cursor=pointer]
+        - generic [ref=e119] [cursor=pointer]: VR Headset
+      - link "PC game reviews" [ref=e120] [cursor=pointer]:
+        - img [ref=e122] [cursor=pointer]
+        - generic [ref=e124] [cursor=pointer]: PC game reviews
+      - link "games" [ref=e125] [cursor=pointer]:
+        - img [ref=e127] [cursor=pointer]
+        - generic [ref=e129] [cursor=pointer]: games
+      - link "Gaming Chair" [ref=e130] [cursor=pointer]:
+        - img [ref=e132] [cursor=pointer]
+        - generic [ref=e134] [cursor=pointer]: Gaming Chair
+      - link "Gaming PC" [ref=e135] [cursor=pointer]:
+        - img [ref=e137] [cursor=pointer]
+        - generic [ref=e139] [cursor=pointer]: Gaming PC
+      - link "PC game subscription services" [ref=e140] [cursor=pointer]:
+        - img [ref=e142] [cursor=pointer]
+        - generic [ref=e144] [cursor=pointer]: PC game subscription services
+      - link "PC" [ref=e145] [cursor=pointer]:
+        - img [ref=e147] [cursor=pointer]
+        - generic [ref=e149] [cursor=pointer]: PC
+      - link "Custom Gaming Controllers" [ref=e150] [cursor=pointer]:
+        - img [ref=e152] [cursor=pointer]
+        - generic [ref=e154] [cursor=pointer]: Custom Gaming Controllers
+      - link "Gaming Magazines" [ref=e155] [cursor=pointer]:
+        - img [ref=e157] [cursor=pointer]
+        - generic [ref=e159] [cursor=pointer]: Gaming Magazines
+      - link "Gaming Keyboard" [ref=e160] [cursor=pointer]:
+        - img [ref=e162] [cursor=pointer]
+        - generic [ref=e164] [cursor=pointer]: Gaming Keyboard
+      - link "Gaming-Themed Apparel" [ref=e165] [cursor=pointer]:
+        - img [ref=e167] [cursor=pointer]
+        - generic [ref=e169] [cursor=pointer]: Gaming-Themed Apparel
+      - link "PC system requirement guides" [ref=e170] [cursor=pointer]:
+        - img [ref=e172] [cursor=pointer]
+        - generic [ref=e174] [cursor=pointer]: PC system requirement guides
+      - link "Gaming Streaming Equipment" [ref=e175] [cursor=pointer]:
+        - img [ref=e177] [cursor=pointer]
+        - generic [ref=e179] [cursor=pointer]: Gaming Streaming Equipment
+      - link "PC game news" [ref=e180] [cursor=pointer]:
+        - img [ref=e182] [cursor=pointer]
+        - generic [ref=e184] [cursor=pointer]: PC game news
+      - link "PC game forum" [ref=e185] [cursor=pointer]:
+        - img [ref=e187] [cursor=pointer]
+        - generic [ref=e189] [cursor=pointer]: PC game forum
+      - link "Computer" [ref=e190] [cursor=pointer]:
+        - img [ref=e192] [cursor=pointer]
+        - generic [ref=e194] [cursor=pointer]: Computer
+      - link "Gaming Laptop" [ref=e195] [cursor=pointer]:
+        - img [ref=e197] [cursor=pointer]
+        - generic [ref=e199] [cursor=pointer]: Gaming Laptop
+  - generic [ref=e200]:
+    - generic [ref=e201]:
+      - generic [ref=e203]:
+        - 'link "Hollow Knight: Silksong system requirements System Requirements Hollow Knight: Silksong system requirements 09. 03. | 4 days ago | 1 💬" [ref=e204] [cursor=pointer]':
+          - /url: https://gamesystemrequirements.com/game/hollow-knight-silksong
+          - generic [ref=e205] [cursor=pointer]:
+            - 'img "Hollow Knight: Silksong system requirements" [ref=e206] [cursor=pointer]'
+            - text: System Requirements
+          - generic [ref=e207] [cursor=pointer]:
+            - generic [ref=e208] [cursor=pointer]: "Hollow Knight: Silksong system requirements"
+            - generic [ref=e209] [cursor=pointer]: 09. 03. | 4 days ago | 1 💬
+        - 'link "Mafia: The Old Country system requirements System Requirements Mafia: The Old Country system requirements 08. 07. | 31 days ago | 2 💬" [ref=e210] [cursor=pointer]':
+          - /url: https://gamesystemrequirements.com/game/mafia-the-old-country
+          - generic [ref=e211] [cursor=pointer]:
+            - 'img "Mafia: The Old Country system requirements" [ref=e212] [cursor=pointer]'
+            - text: System Requirements
+          - generic [ref=e213] [cursor=pointer]:
+            - generic [ref=e214] [cursor=pointer]: "Mafia: The Old Country system requirements"
+            - generic [ref=e215] [cursor=pointer]: 08. 07. | 31 days ago | 2 💬
+        - link "Battlefield 6 system requirements System Requirements Battlefield 6 system requirements 07. 31. | 38 days ago | 1 💬" [ref=e216] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/battlefield-6
+          - generic [ref=e217] [cursor=pointer]:
+            - img "Battlefield 6 system requirements" [ref=e218] [cursor=pointer]
+            - text: System Requirements
+          - generic [ref=e219] [cursor=pointer]:
+            - generic [ref=e220] [cursor=pointer]: Battlefield 6 system requirements
+            - generic [ref=e221] [cursor=pointer]: 07. 31. | 38 days ago | 1 💬
+        - link "Killing Floor 3 system requirements System Requirements Killing Floor 3 system requirements 07. 24. | 45 days ago | 0 💬" [ref=e222] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/killing-floor-3
+          - generic [ref=e223] [cursor=pointer]:
+            - img "Killing Floor 3 system requirements" [ref=e224] [cursor=pointer]
+            - text: System Requirements
+          - generic [ref=e225] [cursor=pointer]:
+            - generic [ref=e226] [cursor=pointer]: Killing Floor 3 system requirements
+            - generic [ref=e227] [cursor=pointer]: 07. 24. | 45 days ago | 0 💬
+        - link "REMATCH system requirements System Requirements REMATCH system requirements 06. 19. | 80 days ago | 0 💬" [ref=e228] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/rematch
+          - generic [ref=e229] [cursor=pointer]:
+            - img "REMATCH system requirements" [ref=e230] [cursor=pointer]
+            - text: System Requirements
+          - generic [ref=e231] [cursor=pointer]:
+            - generic [ref=e232] [cursor=pointer]: REMATCH system requirements
+            - generic [ref=e233] [cursor=pointer]: 06. 19. | 80 days ago | 0 💬
+        - link "Stellar Blade system requirements System Requirements Stellar Blade system requirements 06. 12. | 87 days ago | 0 💬" [ref=e234] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/stellar-blade
+          - generic [ref=e235] [cursor=pointer]:
+            - img "Stellar Blade system requirements" [ref=e236] [cursor=pointer]
+            - text: System Requirements
+          - generic [ref=e237] [cursor=pointer]:
+            - generic [ref=e238] [cursor=pointer]: Stellar Blade system requirements
+            - generic [ref=e239] [cursor=pointer]: 06. 12. | 87 days ago | 0 💬
+        - 'link "Dune: Awakening system requirements System Requirements Dune: Awakening system requirements 06. 11. | 88 days ago | 0 💬" [ref=e240] [cursor=pointer]':
+          - /url: https://gamesystemrequirements.com/game/dune-awakening
+          - generic [ref=e241] [cursor=pointer]:
+            - 'img "Dune: Awakening system requirements" [ref=e242] [cursor=pointer]'
+            - text: System Requirements
+          - generic [ref=e243] [cursor=pointer]:
+            - generic [ref=e244] [cursor=pointer]: "Dune: Awakening system requirements"
+            - generic [ref=e245] [cursor=pointer]: 06. 11. | 88 days ago | 0 💬
+        - link "ELDEN RING NIGHTREIGN system requirements System Requirements ELDEN RING NIGHTREIGN system requirements 05. 28. | 3 months ago | 0 💬" [ref=e246] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/elden-ring-nightreign
+          - generic [ref=e247] [cursor=pointer]:
+            - img "ELDEN RING NIGHTREIGN system requirements" [ref=e248] [cursor=pointer]
+            - text: System Requirements
+          - generic [ref=e249] [cursor=pointer]:
+            - generic [ref=e250] [cursor=pointer]: ELDEN RING NIGHTREIGN system requirements
+            - generic [ref=e251] [cursor=pointer]: 05. 28. | 3 months ago | 0 💬
+        - link "Dead Island 2 is now free to keep on PC News Dead Island 2 is now free to keep on PC 05. 15. | 3 months ago | 0 💬" [ref=e252] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/news/dead-island-2-is-now-free-to-keep-on-pc-6911
+          - generic [ref=e253] [cursor=pointer]:
+            - img "Dead Island 2 is now free to keep on PC" [ref=e254] [cursor=pointer]
+            - text: News
+          - generic [ref=e255] [cursor=pointer]:
+            - generic [ref=e256] [cursor=pointer]: Dead Island 2 is now free to keep on PC
+            - generic [ref=e257] [cursor=pointer]: 05. 15. | 3 months ago | 0 💬
+        - 'link "DOOM: The Dark Ages system requirements System Requirements DOOM: The Dark Ages system requirements 05. 15. | 3 months ago | 1 💬" [ref=e258] [cursor=pointer]':
+          - /url: https://gamesystemrequirements.com/game/doom-the-dark-ages
+          - generic [ref=e259] [cursor=pointer]:
+            - 'img "DOOM: The Dark Ages system requirements" [ref=e260] [cursor=pointer]'
+            - text: System Requirements
+          - generic [ref=e261] [cursor=pointer]:
+            - generic [ref=e262] [cursor=pointer]: "DOOM: The Dark Ages system requirements"
+            - generic [ref=e263] [cursor=pointer]: 05. 15. | 3 months ago | 1 💬
+        - 'link "Clair Obscur: Expedition 33 system requirements System Requirements Clair Obscur: Expedition 33 system requirements 04. 27. | 4 months ago | 0 💬" [ref=e264] [cursor=pointer]':
+          - /url: https://gamesystemrequirements.com/game/clair-obscur-expedition-33
+          - generic [ref=e265] [cursor=pointer]:
+            - 'img "Clair Obscur: Expedition 33 system requirements" [ref=e266] [cursor=pointer]'
+            - text: System Requirements
+          - generic [ref=e267] [cursor=pointer]:
+            - generic [ref=e268] [cursor=pointer]: "Clair Obscur: Expedition 33 system requirements"
+            - generic [ref=e269] [cursor=pointer]: 04. 27. | 4 months ago | 0 💬
+        - 'link "The Elder Scrolls IV: Oblivion Remastered system requirements System Requirements The Elder Scrolls IV: Oblivion Remastered system requirements 04. 22. | 4 months ago | 2 💬" [ref=e270] [cursor=pointer]':
+          - /url: https://gamesystemrequirements.com/game/the-elder-scrolls-4-oblivion-remastered
+          - generic [ref=e271] [cursor=pointer]:
+            - 'img "The Elder Scrolls IV: Oblivion Remastered system requirements" [ref=e272] [cursor=pointer]'
+            - text: System Requirements
+          - generic [ref=e273] [cursor=pointer]:
+            - generic [ref=e274] [cursor=pointer]: "The Elder Scrolls IV: Oblivion Remastered system requirements"
+            - generic [ref=e275] [cursor=pointer]: 04. 22. | 4 months ago | 2 💬
+        - link "South of Midnight system requirements System Requirements South of Midnight system requirements 04. 08. | 5 months ago | 0 💬" [ref=e276] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/south-of-midnight
+          - generic [ref=e277] [cursor=pointer]:
+            - img "South of Midnight system requirements" [ref=e278] [cursor=pointer]
+            - text: System Requirements
+          - generic [ref=e279] [cursor=pointer]:
+            - generic [ref=e280] [cursor=pointer]: South of Midnight system requirements
+            - generic [ref=e281] [cursor=pointer]: 04. 08. | 5 months ago | 0 💬
+        - link "The Last of Us Part II Remastered system requirements System Requirements The Last of Us Part II Remastered system requirements 04. 02. | 5 months ago | 7 💬" [ref=e282] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/the-last-of-us-part-ii
+          - generic [ref=e283] [cursor=pointer]:
+            - img "The Last of Us Part II Remastered system requirements" [ref=e284] [cursor=pointer]
+            - text: System Requirements
+          - generic [ref=e285] [cursor=pointer]:
+            - generic [ref=e286] [cursor=pointer]: The Last of Us Part II Remastered system requirements
+            - generic [ref=e287] [cursor=pointer]: 04. 02. | 5 months ago | 7 💬
+      - insertion [ref=e290]:
+        - generic [ref=e292]:
+          - generic "These are topics related to the article that might interest you" [ref=e293]: Discover more
+          - link "Computer parts price guide" [ref=e294] [cursor=pointer]:
+            - img [ref=e296] [cursor=pointer]
+            - generic [ref=e298] [cursor=pointer]: Computer parts price guide
+          - link "Gaming Monitor" [ref=e299] [cursor=pointer]:
+            - img [ref=e301] [cursor=pointer]
+            - generic [ref=e303] [cursor=pointer]: Gaming Monitor
+          - link "PC" [ref=e304] [cursor=pointer]:
+            - img [ref=e306] [cursor=pointer]
+            - generic [ref=e308] [cursor=pointer]: PC
+          - link "PC gaming hardware reviews" [ref=e309] [cursor=pointer]:
+            - img [ref=e311] [cursor=pointer]
+            - generic [ref=e313] [cursor=pointer]: PC gaming hardware reviews
+          - link "Gaming Merchandise" [ref=e314] [cursor=pointer]:
+            - img [ref=e316] [cursor=pointer]
+            - generic [ref=e318] [cursor=pointer]: Gaming Merchandise
+          - link "PC game forum" [ref=e319] [cursor=pointer]:
+            - img [ref=e321] [cursor=pointer]
+            - generic [ref=e323] [cursor=pointer]: PC game forum
+          - link "Video game" [ref=e324] [cursor=pointer]:
+            - img [ref=e326] [cursor=pointer]
+            - generic [ref=e328] [cursor=pointer]: Video game
+          - link "computer parts" [ref=e329] [cursor=pointer]:
+            - img [ref=e331] [cursor=pointer]
+            - generic [ref=e333] [cursor=pointer]: computer parts
+          - link "System requirements checker" [ref=e334] [cursor=pointer]:
+            - img [ref=e336] [cursor=pointer]
+            - generic [ref=e338] [cursor=pointer]: System requirements checker
+          - link "Gaming PC" [ref=e339] [cursor=pointer]:
+            - img [ref=e341] [cursor=pointer]
+            - generic [ref=e343] [cursor=pointer]: Gaming PC
+          - link "VR Headset" [ref=e344] [cursor=pointer]:
+            - img [ref=e346] [cursor=pointer]
+            - generic [ref=e348] [cursor=pointer]: VR Headset
+          - link "Gaming Subscription" [ref=e349] [cursor=pointer]:
+            - img [ref=e351] [cursor=pointer]
+            - generic [ref=e353] [cursor=pointer]: Gaming Subscription
+          - link "Gaming Headset" [ref=e354] [cursor=pointer]:
+            - img [ref=e356] [cursor=pointer]
+            - generic [ref=e358] [cursor=pointer]: Gaming Headset
+          - link "computer" [ref=e359] [cursor=pointer]:
+            - img [ref=e361] [cursor=pointer]
+            - generic [ref=e363] [cursor=pointer]: computer
+          - link "Gaming Gift Cards" [ref=e364] [cursor=pointer]:
+            - img [ref=e366] [cursor=pointer]
+            - generic [ref=e368] [cursor=pointer]: Gaming Gift Cards
+          - link "Gaming Art Prints" [ref=e369] [cursor=pointer]:
+            - img [ref=e371] [cursor=pointer]
+            - generic [ref=e373] [cursor=pointer]: Gaming Art Prints
+          - link "game" [ref=e374] [cursor=pointer]:
+            - img [ref=e376] [cursor=pointer]
+            - generic [ref=e378] [cursor=pointer]: game
+          - link "Gaming Laptop" [ref=e379] [cursor=pointer]:
+            - img [ref=e381] [cursor=pointer]
+            - generic [ref=e383] [cursor=pointer]: Gaming Laptop
+          - link "Gaming Desk" [ref=e384] [cursor=pointer]:
+            - img [ref=e386] [cursor=pointer]
+            - generic [ref=e388] [cursor=pointer]: Gaming Desk
+          - link "Gaming-Themed Apparel" [ref=e389] [cursor=pointer]:
+            - img [ref=e391] [cursor=pointer]
+            - generic [ref=e393] [cursor=pointer]: Gaming-Themed Apparel
+          - link "Gaming-Themed Home Decor" [ref=e394] [cursor=pointer]:
+            - img [ref=e396] [cursor=pointer]
+            - generic [ref=e398] [cursor=pointer]: Gaming-Themed Home Decor
+          - link "Personal computer" [ref=e399] [cursor=pointer]:
+            - img [ref=e401] [cursor=pointer]
+            - generic [ref=e403] [cursor=pointer]: Personal computer
+          - link "Free PC game trial database" [ref=e404] [cursor=pointer]:
+            - img [ref=e406] [cursor=pointer]
+            - generic [ref=e408] [cursor=pointer]: Free PC game trial database
+          - link "PC system requirement comparisons" [ref=e409] [cursor=pointer]:
+            - img [ref=e411] [cursor=pointer]
+            - generic [ref=e413] [cursor=pointer]: PC system requirement comparisons
+          - link "games" [ref=e414] [cursor=pointer]:
+            - img [ref=e416] [cursor=pointer]
+            - generic [ref=e418] [cursor=pointer]: games
+          - link "Modern PC gaming accessories" [ref=e419] [cursor=pointer]:
+            - img [ref=e421] [cursor=pointer]
+            - generic [ref=e423] [cursor=pointer]: Modern PC gaming accessories
+          - link "Custom Gaming Controllers" [ref=e424] [cursor=pointer]:
+            - img [ref=e426] [cursor=pointer]
+            - generic [ref=e428] [cursor=pointer]: Custom Gaming Controllers
+          - link "Games" [ref=e429] [cursor=pointer]:
+            - img [ref=e431] [cursor=pointer]
+            - generic [ref=e433] [cursor=pointer]: Games
+          - link "Gaming Streaming Equipment" [ref=e434] [cursor=pointer]:
+            - img [ref=e436] [cursor=pointer]
+            - generic [ref=e438] [cursor=pointer]: Gaming Streaming Equipment
+          - link "Gaming Chair" [ref=e439] [cursor=pointer]:
+            - img [ref=e441] [cursor=pointer]
+            - generic [ref=e443] [cursor=pointer]: Gaming Chair
+      - generic [ref=e445]:
+        - generic [ref=e446]:
+          - generic [ref=e447]: Popular
+          - generic [ref=e448]:
+            - link "Grand Theft Auto V Grand Theft Auto V 1# [93%] ■■" [ref=e449] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/grand-theft-auto-v
+              - img "Grand Theft Auto V" [ref=e450] [cursor=pointer]
+              - generic [ref=e452] [cursor=pointer]: Grand Theft Auto V
+              - generic [ref=e453] [cursor=pointer]:
+                - generic [ref=e454] [cursor=pointer]: 1#
+                - generic [ref=e455] [cursor=pointer]: "[93%]"
+                - generic [ref=e457] [cursor=pointer]: ■■
+            - 'link "Hollow Knight: Silksong Hollow Knight: Silksong 2# ■■" [ref=e458] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/hollow-knight-silksong
+              - 'img "Hollow Knight: Silksong" [ref=e459] [cursor=pointer]'
+              - generic [ref=e461] [cursor=pointer]: "Hollow Knight: Silksong"
+              - generic [ref=e462] [cursor=pointer]:
+                - generic [ref=e463] [cursor=pointer]: 2#
+                - generic [ref=e466] [cursor=pointer]: ■■
+            - 'link "Cronos: The New Dawn Cronos: The New Dawn 3#" [ref=e467] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/cronos-the-new-dawn
+              - 'img "Cronos: The New Dawn" [ref=e468] [cursor=pointer]'
+              - generic [ref=e470] [cursor=pointer]: "Cronos: The New Dawn"
+              - generic [ref=e472] [cursor=pointer]: 3#
+            - link "Fortnite Fortnite 4# [72%] ■■" [ref=e475] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/fortnite
+              - img "Fortnite" [ref=e476] [cursor=pointer]
+              - generic [ref=e478] [cursor=pointer]: Fortnite
+              - generic [ref=e479] [cursor=pointer]:
+                - generic [ref=e480] [cursor=pointer]: 4#
+                - generic [ref=e481] [cursor=pointer]: "[72%]"
+                - generic [ref=e483] [cursor=pointer]: ■■
+            - link "Cyberpunk 2077 Cyberpunk 2077 5# [85%] ■■■■■" [ref=e484] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/cyberpunk-2077
+              - img "Cyberpunk 2077" [ref=e485] [cursor=pointer]
+              - generic [ref=e487] [cursor=pointer]: Cyberpunk 2077
+              - generic [ref=e488] [cursor=pointer]:
+                - generic [ref=e489] [cursor=pointer]: 5#
+                - generic [ref=e490] [cursor=pointer]: "[85%]"
+                - generic [ref=e492] [cursor=pointer]: ■■■■■
+            - link "Battlefield 6 Battlefield 6 6# ■■■■■" [ref=e493] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/battlefield-6
+              - img "Battlefield 6" [ref=e494] [cursor=pointer]
+              - generic [ref=e496] [cursor=pointer]: Battlefield 6
+              - generic [ref=e497] [cursor=pointer]:
+                - generic [ref=e498] [cursor=pointer]: 6#
+                - generic [ref=e501] [cursor=pointer]: ■■■■■
+            - 'link "Dying Light: The Beast Dying Light: The Beast 7# ■■■■" [ref=e502] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/dying-light-the-beast
+              - 'img "Dying Light: The Beast" [ref=e503] [cursor=pointer]'
+              - generic [ref=e505] [cursor=pointer]: "Dying Light: The Beast"
+              - generic [ref=e506] [cursor=pointer]:
+                - generic [ref=e507] [cursor=pointer]: 7#
+                - generic [ref=e510] [cursor=pointer]: ■■■■
+            - link "NBA 2K26 NBA 2K26 8# ■■■■" [ref=e511] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/nba-2k26
+              - img "NBA 2K26" [ref=e512] [cursor=pointer]
+              - generic [ref=e514] [cursor=pointer]: NBA 2K26
+              - generic [ref=e515] [cursor=pointer]:
+                - generic [ref=e516] [cursor=pointer]: 8#
+                - generic [ref=e519] [cursor=pointer]: ■■■■
+            - link "Hell is Us Hell is Us 9#" [ref=e520] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/hell-is-us
+              - img "Hell is Us" [ref=e521] [cursor=pointer]
+              - generic [ref=e523] [cursor=pointer]: Hell is Us
+              - generic [ref=e525] [cursor=pointer]: 9#
+            - link "Lost Soul Aside Lost Soul Aside 10# ■■■■■" [ref=e528] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/lost-soul-aside
+              - img "Lost Soul Aside" [ref=e529] [cursor=pointer]
+              - generic [ref=e531] [cursor=pointer]: Lost Soul Aside
+              - generic [ref=e532] [cursor=pointer]:
+                - generic [ref=e533] [cursor=pointer]: 10#
+                - generic [ref=e536] [cursor=pointer]: ■■■■■
+          - link "More popular games" [ref=e537] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/games
+        - generic [ref=e538]:
+          - generic [ref=e539]: New
+          - generic [ref=e540]:
+            - link "NBA 2K26 NBA 2K26 September 05. ■■■■" [ref=e541] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/nba-2k26
+              - img "NBA 2K26" [ref=e542] [cursor=pointer]
+              - generic [ref=e544] [cursor=pointer]: NBA 2K26
+              - generic [ref=e545] [cursor=pointer]:
+                - generic [ref=e546] [cursor=pointer]: September 05.
+                - generic [ref=e548] [cursor=pointer]: ■■■■
+            - 'link "Cronos: The New Dawn Cronos: The New Dawn September 05." [ref=e549] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/cronos-the-new-dawn
+              - 'img "Cronos: The New Dawn" [ref=e550] [cursor=pointer]'
+              - generic [ref=e552] [cursor=pointer]: "Cronos: The New Dawn"
+              - generic [ref=e554] [cursor=pointer]: September 05.
+            - link "Hell is Us Hell is Us September 04." [ref=e556] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/hell-is-us
+              - img "Hell is Us" [ref=e557] [cursor=pointer]
+              - generic [ref=e559] [cursor=pointer]: Hell is Us
+              - generic [ref=e561] [cursor=pointer]: September 04.
+            - 'link "Hollow Knight: Silksong Hollow Knight: Silksong September 04. ■■" [ref=e563] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/hollow-knight-silksong
+              - 'img "Hollow Knight: Silksong" [ref=e564] [cursor=pointer]'
+              - generic [ref=e566] [cursor=pointer]: "Hollow Knight: Silksong"
+              - generic [ref=e567] [cursor=pointer]:
+                - generic [ref=e568] [cursor=pointer]: September 04.
+                - generic [ref=e570] [cursor=pointer]: ■■
+            - link "METAL EDEN METAL EDEN September 02." [ref=e571] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/metal-eden
+              - img "METAL EDEN" [ref=e572] [cursor=pointer]
+              - generic [ref=e574] [cursor=pointer]: METAL EDEN
+              - generic [ref=e576] [cursor=pointer]: September 02.
+            - link "Lost Soul Aside Lost Soul Aside August 29. ■■■■■" [ref=e578] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/lost-soul-aside
+              - img "Lost Soul Aside" [ref=e579] [cursor=pointer]
+              - generic [ref=e581] [cursor=pointer]: Lost Soul Aside
+              - generic [ref=e582] [cursor=pointer]:
+                - generic [ref=e583] [cursor=pointer]: August 29.
+                - generic [ref=e585] [cursor=pointer]: ■■■■■
+            - 'link "METAL GEAR SOLID DELTA: SNAKE EATER METAL GEAR SOLID DELTA: SNAKE EATER August 28." [ref=e586] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/metal-gear-solid-delta-snake-eater
+              - 'img "METAL GEAR SOLID DELTA: SNAKE EATER" [ref=e587] [cursor=pointer]'
+              - generic [ref=e589] [cursor=pointer]: "METAL GEAR SOLID DELTA: SNAKE EATER"
+              - generic [ref=e591] [cursor=pointer]: August 28.
+            - 'link "Gears of War: Reloaded Gears of War: Reloaded August 26. ■■■" [ref=e593] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/gears-of-war-reloaded
+              - 'img "Gears of War: Reloaded" [ref=e594] [cursor=pointer]'
+              - generic [ref=e596] [cursor=pointer]: "Gears of War: Reloaded"
+              - generic [ref=e597] [cursor=pointer]:
+                - generic [ref=e598] [cursor=pointer]: August 26.
+                - generic [ref=e600] [cursor=pointer]: ■■■
+            - link "Herdling Herdling August 21. ■■■" [ref=e601] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/herdling
+              - img "Herdling" [ref=e602] [cursor=pointer]
+              - generic [ref=e604] [cursor=pointer]: Herdling
+              - generic [ref=e605] [cursor=pointer]:
+                - generic [ref=e606] [cursor=pointer]: August 21.
+                - generic [ref=e608] [cursor=pointer]: ■■■
+            - link "VOID/BREAKER VOID/BREAKER August 19. ■■■■" [ref=e609] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/void-breaker
+              - img "VOID/BREAKER" [ref=e610] [cursor=pointer]
+              - generic [ref=e612] [cursor=pointer]: VOID/BREAKER
+              - generic [ref=e613] [cursor=pointer]:
+                - generic [ref=e614] [cursor=pointer]: August 19.
+                - generic [ref=e616] [cursor=pointer]: ■■■■
+          - link "More new games" [ref=e617] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/new-games
+        - generic [ref=e618]:
+          - generic [ref=e619]: Upcoming
+          - generic [ref=e620]:
+            - link "Borderlands 4 Borderlands 4 September 12." [ref=e621] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/borderlands-4
+              - img "Borderlands 4" [ref=e622] [cursor=pointer]
+              - generic [ref=e624] [cursor=pointer]: Borderlands 4
+              - generic [ref=e626] [cursor=pointer]: September 12.
+            - link "Fata Deum Fata Deum September 15. ■■■■" [ref=e628] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/fata-deum
+              - img "Fata Deum" [ref=e629] [cursor=pointer]
+              - generic [ref=e631] [cursor=pointer]: Fata Deum
+              - generic [ref=e632] [cursor=pointer]:
+                - generic [ref=e633] [cursor=pointer]: September 15.
+                - generic [ref=e635] [cursor=pointer]: ■■■■
+            - link "LEGO Voyagers LEGO Voyagers September 15. ■■" [ref=e636] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/lego-voyagers
+              - img "LEGO Voyagers" [ref=e637] [cursor=pointer]
+              - generic [ref=e639] [cursor=pointer]: LEGO Voyagers
+              - generic [ref=e640] [cursor=pointer]:
+                - generic [ref=e641] [cursor=pointer]: September 15.
+                - generic [ref=e643] [cursor=pointer]: ■■
+            - link "skate. skate. September 16." [ref=e644] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/skate-4
+              - img "skate." [ref=e645] [cursor=pointer]
+              - generic [ref=e647] [cursor=pointer]: skate.
+              - generic [ref=e649] [cursor=pointer]: September 16.
+            - 'link "Dying Light: The Beast Dying Light: The Beast September 19. ■■■■" [ref=e651] [cursor=pointer]':
+              - /url: https://gamesystemrequirements.com/game/dying-light-the-beast
+              - 'img "Dying Light: The Beast" [ref=e652] [cursor=pointer]'
+              - generic [ref=e654] [cursor=pointer]: "Dying Light: The Beast"
+              - generic [ref=e655] [cursor=pointer]:
+                - generic [ref=e656] [cursor=pointer]: September 19.
+                - generic [ref=e658] [cursor=pointer]: ■■■■
+            - link "ENDLESS Legend 2 ENDLESS Legend 2 September 22. ■■■■" [ref=e659] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/endless-legend-2
+              - img "ENDLESS Legend 2" [ref=e660] [cursor=pointer]
+              - generic [ref=e662] [cursor=pointer]: ENDLESS Legend 2
+              - generic [ref=e663] [cursor=pointer]:
+                - generic [ref=e664] [cursor=pointer]: September 22.
+                - generic [ref=e666] [cursor=pointer]: ■■■■
+            - link "Baby Steps Baby Steps September 23. ■■■■" [ref=e667] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/baby-steps
+              - img "Baby Steps" [ref=e668] [cursor=pointer]
+              - generic [ref=e670] [cursor=pointer]: Baby Steps
+              - generic [ref=e671] [cursor=pointer]:
+                - generic [ref=e672] [cursor=pointer]: September 23.
+                - generic [ref=e674] [cursor=pointer]: ■■■■
+            - link "Agatha Christie - Death on the Nile (2025) Agatha Christie - Death on the Nile (2025) September 25. ■■■" [ref=e675] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/agatha-christie-death-on-the-nile-2025
+              - img "Agatha Christie - Death on the Nile (2025)" [ref=e676] [cursor=pointer]
+              - generic [ref=e678] [cursor=pointer]: Agatha Christie - Death on the Nile (2025)
+              - generic [ref=e679] [cursor=pointer]:
+                - generic [ref=e680] [cursor=pointer]: September 25.
+                - generic [ref=e682] [cursor=pointer]: ■■■
+            - link "SILENT HILL f SILENT HILL f September 25. ■■■■■" [ref=e683] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/silent-hill-f
+              - img "SILENT HILL f" [ref=e684] [cursor=pointer]
+              - generic [ref=e686] [cursor=pointer]: SILENT HILL f
+              - generic [ref=e687] [cursor=pointer]:
+                - generic [ref=e688] [cursor=pointer]: September 25.
+                - generic [ref=e690] [cursor=pointer]: ■■■■■
+            - link "EA SPORTS FC 26 EA SPORTS FC 26 September 26. ■■■" [ref=e691] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/ea-sports-fc-26
+              - img "EA SPORTS FC 26" [ref=e692] [cursor=pointer]
+              - generic [ref=e694] [cursor=pointer]: EA SPORTS FC 26
+              - generic [ref=e695] [cursor=pointer]:
+                - generic [ref=e696] [cursor=pointer]: September 26.
+                - generic [ref=e698] [cursor=pointer]: ■■■
+          - link "More upcoming games" [ref=e699] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/releases
+      - insertion [ref=e702]:
+        - generic [ref=e704]:
+          - generic "These are topics related to the article that might interest you" [ref=e705]: Discover more
+          - link "Gaming Merchandise" [ref=e706] [cursor=pointer]:
+            - img [ref=e708] [cursor=pointer]
+            - generic [ref=e710] [cursor=pointer]: Gaming Merchandise
+          - link "Gaming Keyboard" [ref=e711] [cursor=pointer]:
+            - img [ref=e713] [cursor=pointer]
+            - generic [ref=e715] [cursor=pointer]: Gaming Keyboard
+          - link "Gaming Chair" [ref=e716] [cursor=pointer]:
+            - img [ref=e718] [cursor=pointer]
+            - generic [ref=e720] [cursor=pointer]: Gaming Chair
+          - 'link "The Elder Scrolls IV: Oblivion Remastered guide" [ref=e721] [cursor=pointer]':
+            - img [ref=e723] [cursor=pointer]
+            - generic [ref=e725] [cursor=pointer]: "The Elder Scrolls IV: Oblivion Remastered guide"
+          - link "Computer hardware" [ref=e726] [cursor=pointer]:
+            - img [ref=e728] [cursor=pointer]
+            - generic [ref=e730] [cursor=pointer]: Computer hardware
+          - link "Computer parts price guide" [ref=e731] [cursor=pointer]:
+            - img [ref=e733] [cursor=pointer]
+            - generic [ref=e735] [cursor=pointer]: Computer parts price guide
+          - link "Hardware" [ref=e736] [cursor=pointer]:
+            - img [ref=e738] [cursor=pointer]
+            - generic [ref=e740] [cursor=pointer]: Hardware
+          - link "game" [ref=e741] [cursor=pointer]:
+            - img [ref=e743] [cursor=pointer]
+            - generic [ref=e745] [cursor=pointer]: game
+          - link "PC game live stream recommendations" [ref=e746] [cursor=pointer]:
+            - img [ref=e748] [cursor=pointer]
+            - generic [ref=e750] [cursor=pointer]: PC game live stream recommendations
+          - link "Gaming Streaming Equipment" [ref=e751] [cursor=pointer]:
+            - img [ref=e753] [cursor=pointer]
+            - generic [ref=e755] [cursor=pointer]: Gaming Streaming Equipment
+          - link "Free PC game trial database" [ref=e756] [cursor=pointer]:
+            - img [ref=e758] [cursor=pointer]
+            - generic [ref=e760] [cursor=pointer]: Free PC game trial database
+          - link "Modern PC gaming accessories" [ref=e761] [cursor=pointer]:
+            - img [ref=e763] [cursor=pointer]
+            - generic [ref=e765] [cursor=pointer]: Modern PC gaming accessories
+          - link "PC game reviews" [ref=e766] [cursor=pointer]:
+            - img [ref=e768] [cursor=pointer]
+            - generic [ref=e770] [cursor=pointer]: PC game reviews
+          - link "Gaming Mouse" [ref=e771] [cursor=pointer]:
+            - img [ref=e773] [cursor=pointer]
+            - generic [ref=e775] [cursor=pointer]: Gaming Mouse
+          - link "Gaming Laptop" [ref=e776] [cursor=pointer]:
+            - img [ref=e778] [cursor=pointer]
+            - generic [ref=e780] [cursor=pointer]: Gaming Laptop
+          - link "PC game news" [ref=e781] [cursor=pointer]:
+            - img [ref=e783] [cursor=pointer]
+            - generic [ref=e785] [cursor=pointer]: PC game news
+          - link "System requirements checker" [ref=e786] [cursor=pointer]:
+            - img [ref=e788] [cursor=pointer]
+            - generic [ref=e790] [cursor=pointer]: System requirements checker
+          - link "VR Headset" [ref=e791] [cursor=pointer]:
+            - img [ref=e793] [cursor=pointer]
+            - generic [ref=e795] [cursor=pointer]: VR Headset
+          - link "PC system requirement guides" [ref=e796] [cursor=pointer]:
+            - img [ref=e798] [cursor=pointer]
+            - generic [ref=e800] [cursor=pointer]: PC system requirement guides
+          - link "PC gaming news" [ref=e801] [cursor=pointer]:
+            - img [ref=e803] [cursor=pointer]
+            - generic [ref=e805] [cursor=pointer]: PC gaming news
+          - link "Gaming Subscription" [ref=e806] [cursor=pointer]:
+            - img [ref=e808] [cursor=pointer]
+            - generic [ref=e810] [cursor=pointer]: Gaming Subscription
+          - link "computer parts" [ref=e811] [cursor=pointer]:
+            - img [ref=e813] [cursor=pointer]
+            - generic [ref=e815] [cursor=pointer]: computer parts
+          - link "PC game forum" [ref=e816] [cursor=pointer]:
+            - img [ref=e818] [cursor=pointer]
+            - generic [ref=e820] [cursor=pointer]: PC game forum
+          - link "Computer" [ref=e821] [cursor=pointer]:
+            - img [ref=e823] [cursor=pointer]
+            - generic [ref=e825] [cursor=pointer]: Computer
+          - link "games" [ref=e826] [cursor=pointer]:
+            - img [ref=e828] [cursor=pointer]
+            - generic [ref=e830] [cursor=pointer]: games
+          - link "Gaming Magazines" [ref=e831] [cursor=pointer]:
+            - img [ref=e833] [cursor=pointer]
+            - generic [ref=e835] [cursor=pointer]: Gaming Magazines
+          - link "Gaming Gift Cards" [ref=e836] [cursor=pointer]:
+            - img [ref=e838] [cursor=pointer]
+            - generic [ref=e840] [cursor=pointer]: Gaming Gift Cards
+          - link "Gaming Desk" [ref=e841] [cursor=pointer]:
+            - img [ref=e843] [cursor=pointer]
+            - generic [ref=e845] [cursor=pointer]: Gaming Desk
+          - link "Gaming Headset" [ref=e846] [cursor=pointer]:
+            - img [ref=e848] [cursor=pointer]
+            - generic [ref=e850] [cursor=pointer]: Gaming Headset
+          - link "Gaming Art Prints" [ref=e851] [cursor=pointer]:
+            - img [ref=e853] [cursor=pointer]
+            - generic [ref=e855] [cursor=pointer]: Gaming Art Prints
+      - generic [ref=e856]:
+        - generic [ref=e857]: Last online members
+        - generic [ref=e858]:
+          - link "no avatar" [ref=e859] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/666ove
+            - img "no avatar" [ref=e861] [cursor=pointer]
+          - link "SK8orDie576 avatar" [ref=e862] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/sk8ordie576
+            - img "SK8orDie576 avatar" [ref=e864] [cursor=pointer]
+          - link "LightHU avatar" [ref=e865] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/lighthu
+            - img "LightHU avatar" [ref=e867] [cursor=pointer]
+          - link "MoonW avatar" [ref=e868] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/moonw
+            - img "MoonW avatar" [ref=e870] [cursor=pointer]
+          - link "no avatar" [ref=e871] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/villem
+            - img "no avatar" [ref=e873] [cursor=pointer]
+          - link "starkline avatar" [ref=e874] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/starkline
+            - img "starkline avatar" [ref=e876] [cursor=pointer]
+          - link "no avatar" [ref=e877] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/badam994
+            - img "no avatar" [ref=e879] [cursor=pointer]
+          - link "tarun5225 avatar" [ref=e880] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/tarun5225
+            - img "tarun5225 avatar" [ref=e882] [cursor=pointer]
+          - link "datguyKSZ avatar" [ref=e883] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/datguyksz
+            - img "datguyKSZ avatar" [ref=e885] [cursor=pointer]
+          - link "milfguard avatar" [ref=e886] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/milfguard
+            - img "milfguard avatar" [ref=e888] [cursor=pointer]
+          - link "no avatar" [ref=e889] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/king07ok
+            - img "no avatar" [ref=e891] [cursor=pointer]
+          - link "no avatar" [ref=e892] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/akz-rose
+            - img "no avatar" [ref=e894] [cursor=pointer]
+          - link "Szabee58 avatar" [ref=e895] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/szabee58
+            - img "Szabee58 avatar" [ref=e897] [cursor=pointer]
+          - link "no avatar" [ref=e898] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/gus24
+            - img "no avatar" [ref=e900] [cursor=pointer]
+          - link "no avatar" [ref=e901] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/damaran
+            - img "no avatar" [ref=e903] [cursor=pointer]
+          - link "no avatar" [ref=e904] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/atelaj
+            - img "no avatar" [ref=e906] [cursor=pointer]
+          - link "no avatar" [ref=e907] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/aka50
+            - img "no avatar" [ref=e909] [cursor=pointer]
+          - link "MrPAYER avatar" [ref=e910] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/mrpayer
+            - img "MrPAYER avatar" [ref=e912] [cursor=pointer]
+          - link "no avatar" [ref=e913] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/dsfdf
+            - img "no avatar" [ref=e915] [cursor=pointer]
+          - link "Payphoner avatar" [ref=e916] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/payphoner
+            - img "Payphoner avatar" [ref=e918] [cursor=pointer]
+          - link "no avatar" [ref=e919] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/creasysilo
+            - img "no avatar" [ref=e921] [cursor=pointer]
+          - link "Roland20 avatar" [ref=e922] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/roland20
+            - img "Roland20 avatar" [ref=e924] [cursor=pointer]
+          - link "solyom1999 avatar" [ref=e925] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/solyom1999
+            - img "solyom1999 avatar" [ref=e927] [cursor=pointer]
+          - link "Bogoj avatar" [ref=e928] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/bogoj
+            - img "Bogoj avatar" [ref=e930] [cursor=pointer]
+          - link "no avatar" [ref=e931] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/im-jus-rami
+            - img "no avatar" [ref=e933] [cursor=pointer]
+          - link "snivy_27 avatar" [ref=e934] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/snivy-27
+            - img "snivy_27 avatar" [ref=e936] [cursor=pointer]
+          - link "Thespartan avatar" [ref=e937] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/thespartan
+            - img "Thespartan avatar" [ref=e939] [cursor=pointer]
+          - link "no avatar" [ref=e940] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/knightlord0
+            - img "no avatar" [ref=e942] [cursor=pointer]
+          - link "no avatar" [ref=e943] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/fhtkzm
+            - img "no avatar" [ref=e945] [cursor=pointer]
+          - link "Metalcsuby avatar" [ref=e946] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/metalcsuby
+            - img "Metalcsuby avatar" [ref=e948] [cursor=pointer]
+          - link "no avatar" [ref=e949] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/kutjaaa
+            - img "no avatar" [ref=e951] [cursor=pointer]
+          - link "no avatar" [ref=e952] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/norbika23332102
+            - img "no avatar" [ref=e954] [cursor=pointer]
+          - link "no avatar" [ref=e955] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/feca1020
+            - img "no avatar" [ref=e957] [cursor=pointer]
+          - link "SZIGO avatar" [ref=e958] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/szigo
+            - img "SZIGO avatar" [ref=e960] [cursor=pointer]
+          - link "bitpork avatar" [ref=e961] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/bitpork
+            - img "bitpork avatar" [ref=e963] [cursor=pointer]
+          - link "DDarkness avatar" [ref=e964] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/ddarkness
+            - img "DDarkness avatar" [ref=e966] [cursor=pointer]
+          - link "no avatar" [ref=e967] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/nemesis101
+            - img "no avatar" [ref=e969] [cursor=pointer]
+          - link "ThRuSh71 avatar" [ref=e970] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/thrush71
+            - img "ThRuSh71 avatar" [ref=e972] [cursor=pointer]
+          - link "gyuri191 avatar" [ref=e973] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/gyuri191
+            - img "gyuri191 avatar" [ref=e975] [cursor=pointer]
+          - link "no avatar" [ref=e976] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/dasril27
+            - img "no avatar" [ref=e978] [cursor=pointer]
+          - link "Higgany avatar" [ref=e979] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/higgany
+            - img "Higgany avatar" [ref=e981] [cursor=pointer]
+          - link "gyulazsolti avatar" [ref=e982] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/gyulazsolti
+            - img "gyulazsolti avatar" [ref=e984] [cursor=pointer]
+          - link "no avatar" [ref=e985] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/spectre1301
+            - img "no avatar" [ref=e987] [cursor=pointer]
+          - link "no avatar" [ref=e988] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/omnithorn
+            - img "no avatar" [ref=e990] [cursor=pointer]
+          - link "no avatar" [ref=e991] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/raiber
+            - img "no avatar" [ref=e993] [cursor=pointer]
+          - link "lorma96 avatar" [ref=e994] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/lorma96
+            - img "lorma96 avatar" [ref=e996] [cursor=pointer]
+          - link "no avatar" [ref=e997] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/kozak-zr
+            - img "no avatar" [ref=e999] [cursor=pointer]
+          - link "no avatar" [ref=e1000] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/axemanhun
+            - img "no avatar" [ref=e1002] [cursor=pointer]
+          - link "Du24n avatar" [ref=e1003] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/du24n
+            - img "Du24n avatar" [ref=e1005] [cursor=pointer]
+          - link "no avatar" [ref=e1006] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/skodas0
+            - img "no avatar" [ref=e1008] [cursor=pointer]
+          - link "Pitti80 avatar" [ref=e1009] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/pitti80
+            - img "Pitti80 avatar" [ref=e1011] [cursor=pointer]
+          - link "ByZsola avatar" [ref=e1012] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/byzsola
+            - img "ByZsola avatar" [ref=e1014] [cursor=pointer]
+          - link "no avatar" [ref=e1015] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/hekari
+            - img "no avatar" [ref=e1017] [cursor=pointer]
+          - link "no avatar" [ref=e1018] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/azivadek
+            - img "no avatar" [ref=e1020] [cursor=pointer]
+          - link "no avatar" [ref=e1021] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/laci0111
+            - img "no avatar" [ref=e1023] [cursor=pointer]
+          - link "no avatar" [ref=e1024] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/eriktamas14
+            - img "no avatar" [ref=e1026] [cursor=pointer]
+          - link "djstefi avatar" [ref=e1027] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/djstefi
+            - img "djstefi avatar" [ref=e1029] [cursor=pointer]
+          - link "Chris1979 avatar" [ref=e1030] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/chris1979
+            - img "Chris1979 avatar" [ref=e1032] [cursor=pointer]
+          - link "no avatar" [ref=e1033] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/rippedyoda
+            - img "no avatar" [ref=e1035] [cursor=pointer]
+          - link "geri0821 avatar" [ref=e1036] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/geri0821
+            - img "geri0821 avatar" [ref=e1038] [cursor=pointer]
+          - link "no avatar" [ref=e1039] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/kings-bounty-fan
+            - img "no avatar" [ref=e1041] [cursor=pointer]
+          - link "no avatar" [ref=e1042] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/jacobtj
+            - img "no avatar" [ref=e1044] [cursor=pointer]
+          - link "no avatar" [ref=e1045] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/tomihun95
+            - img "no avatar" [ref=e1047] [cursor=pointer]
+          - link "no avatar" [ref=e1048] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/lajkag
+            - img "no avatar" [ref=e1050] [cursor=pointer]
+          - link "repulomajom-legikoz avatar" [ref=e1051] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/repulomajom-legikoz
+            - img "repulomajom-legikoz avatar" [ref=e1053] [cursor=pointer]
+          - link "zsolo avatar" [ref=e1054] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/zsolo
+            - img "zsolo avatar" [ref=e1056] [cursor=pointer]
+          - link "no avatar" [ref=e1057] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/lenovo-legion-i5
+            - img "no avatar" [ref=e1059] [cursor=pointer]
+          - link "DoggyDog avatar" [ref=e1060] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/doggydog
+            - img "DoggyDog avatar" [ref=e1062] [cursor=pointer]
+          - link "no avatar" [ref=e1063] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/bahramsony2008
+            - img "no avatar" [ref=e1065] [cursor=pointer]
+          - link "MaximumGame avatar" [ref=e1066] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/maximumgame
+            - img "MaximumGame avatar" [ref=e1068] [cursor=pointer]
+          - link "no avatar" [ref=e1069] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/benken2020
+            - img "no avatar" [ref=e1071] [cursor=pointer]
+          - link "Brelshaza avatar" [ref=e1072] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/brelshaza
+            - img "Brelshaza avatar" [ref=e1074] [cursor=pointer]
+          - link "no avatar" [ref=e1075] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/legaming959
+            - img "no avatar" [ref=e1077] [cursor=pointer]
+          - link "eroli3 avatar" [ref=e1078] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/eroli3
+            - img "eroli3 avatar" [ref=e1080] [cursor=pointer]
+          - link "szabados25 avatar" [ref=e1081] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/szabados25
+            - img "szabados25 avatar" [ref=e1083] [cursor=pointer]
+          - link "no avatar" [ref=e1084] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/alyxxiv
+            - img "no avatar" [ref=e1086] [cursor=pointer]
+          - link "Liptik avatar" [ref=e1087] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/liptik
+            - img "Liptik avatar" [ref=e1089] [cursor=pointer]
+          - link "no avatar" [ref=e1090] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/drkthbylst
+            - img "no avatar" [ref=e1092] [cursor=pointer]
+          - link "no avatar" [ref=e1093] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/blackkhorn
+            - img "no avatar" [ref=e1095] [cursor=pointer]
+          - link "no avatar" [ref=e1096] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/daddygeddon
+            - img "no avatar" [ref=e1098] [cursor=pointer]
+          - link "troger avatar" [ref=e1099] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/troger
+            - img "troger avatar" [ref=e1101] [cursor=pointer]
+          - link "no avatar" [ref=e1102] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/arshia-s
+            - img "no avatar" [ref=e1104] [cursor=pointer]
+          - link "migist2 avatar" [ref=e1105] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/migist2
+            - img "migist2 avatar" [ref=e1107] [cursor=pointer]
+          - link "nordesz avatar" [ref=e1108] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/nordesz
+            - img "nordesz avatar" [ref=e1110] [cursor=pointer]
+          - link "no avatar" [ref=e1111] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/penguinzegz
+            - img "no avatar" [ref=e1113] [cursor=pointer]
+          - link "no avatar" [ref=e1114] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/ahmad-k99
+            - img "no avatar" [ref=e1116] [cursor=pointer]
+          - link "no avatar" [ref=e1117] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/doom008
+            - img "no avatar" [ref=e1119] [cursor=pointer]
+          - link "end996 avatar" [ref=e1120] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/end996
+            - img "end996 avatar" [ref=e1122] [cursor=pointer]
+          - link "Pasostino69 avatar" [ref=e1123] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/pasostino69
+            - img "Pasostino69 avatar" [ref=e1125] [cursor=pointer]
+          - link "szhusi avatar" [ref=e1126] [cursor=pointer]:
+            - /url: https://gamesystemrequirements.com/user/szhusi
+            - img "szhusi avatar" [ref=e1128] [cursor=pointer]
+      - link "Please support our site in order to make further progress! SUPPORT US" [ref=e1130] [cursor=pointer]:
+        - /url: https://gamesystemrequirements.com/support-us
+        - generic [ref=e1131] [cursor=pointer]:
+          - generic [ref=e1132] [cursor=pointer]: Please support our site in order to make further progress!
+          - generic [ref=e1133] [cursor=pointer]: SUPPORT US
+      - generic [ref=e1134]:
+        - generic [ref=e1135]: Latest active forum threads
+        - generic [ref=e1136]:
+          - heading "Games" [level=4] [ref=e1137]
+          - generic [ref=e1138]:
+            - link "thumbnail Dead Island 6 days ago · 92 💬 · supabeans" [ref=e1139] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/dead-island#c3951946
+              - img "thumbnail" [ref=e1141] [cursor=pointer]
+              - generic [ref=e1142] [cursor=pointer]:
+                - generic [ref=e1143] [cursor=pointer]: Dead Island
+                - generic [ref=e1144] [cursor=pointer]: 6 days ago · 92 💬 · supabeans
+            - link "thumbnail Counter-Strike 14 days ago · 3 💬 · oddjobsgin7" [ref=e1145] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/counter-strike#c3951807
+              - img "thumbnail" [ref=e1147] [cursor=pointer]
+              - generic [ref=e1148] [cursor=pointer]:
+                - generic [ref=e1149] [cursor=pointer]: Counter-Strike
+                - generic [ref=e1150] [cursor=pointer]: 14 days ago · 3 💬 · oddjobsgin7
+            - link "thumbnail Syberia 3 15 days ago · 1 💬 · Evitar" [ref=e1151] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/syberia-3#c3951797
+              - img "thumbnail" [ref=e1153] [cursor=pointer]
+              - generic [ref=e1154] [cursor=pointer]:
+                - generic [ref=e1155] [cursor=pointer]: Syberia 3
+                - generic [ref=e1156] [cursor=pointer]: 15 days ago · 1 💬 · Evitar
+            - link "thumbnail Battlefield 6 18 days ago · 1 💬 · Destroyer 137" [ref=e1157] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/battlefield-6#c3951765
+              - img "thumbnail" [ref=e1159] [cursor=pointer]
+              - generic [ref=e1160] [cursor=pointer]:
+                - generic [ref=e1161] [cursor=pointer]: Battlefield 6
+                - generic [ref=e1162] [cursor=pointer]: 18 days ago · 1 💬 · Destroyer 137
+            - link "thumbnail ELDEN RING 21 days ago · 23 💬 · mego" [ref=e1163] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/game/elden-ring#c3951656
+              - img "thumbnail" [ref=e1165] [cursor=pointer]
+              - generic [ref=e1166] [cursor=pointer]:
+                - generic [ref=e1167] [cursor=pointer]: ELDEN RING
+                - generic [ref=e1168] [cursor=pointer]: 21 days ago · 23 💬 · mego
+          - heading "Forum threads" [level=4] [ref=e1169]
+          - generic [ref=e1170]:
+            - link "thumbnail Which game are you playing now? (About games in general) 11 days ago · 683 💬 · kearawill1122" [ref=e1171] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/forum/viewthread.php?thread_id=1636#c3951853
+              - img "thumbnail" [ref=e1173] [cursor=pointer]
+              - generic [ref=e1174] [cursor=pointer]:
+                - generic [ref=e1175] [cursor=pointer]: Which game are you playing now? (About games in general)
+                - generic [ref=e1176] [cursor=pointer]: 11 days ago · 683 💬 · kearawill1122
+            - link "thumbnail How much are these computer parts worth? (Buying Advice) 12 days ago · 2 💬 · LukeMathew" [ref=e1177] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/forum/viewthread.php?thread_id=1679#c3951837
+              - img "thumbnail" [ref=e1179] [cursor=pointer]
+              - generic [ref=e1180] [cursor=pointer]:
+                - generic [ref=e1181] [cursor=pointer]: How much are these computer parts worth? (Buying Advice)
+                - generic [ref=e1182] [cursor=pointer]: 12 days ago · 2 💬 · LukeMathew
+            - link "thumbnail Android Discussion (Software) 30 days ago · 28 💬 · LukeMathew" [ref=e1183] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/forum/viewthread.php?thread_id=1640#c3951397
+              - img "thumbnail" [ref=e1185] [cursor=pointer]
+              - generic [ref=e1186] [cursor=pointer]:
+                - generic [ref=e1187] [cursor=pointer]: Android Discussion (Software)
+                - generic [ref=e1188] [cursor=pointer]: 30 days ago · 28 💬 · LukeMathew
+            - link "thumbnail Security Software Discussion (Software) 30 days ago · 111 💬 · LukeMathew" [ref=e1189] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/forum/viewthread.php?thread_id=1713#c3951395
+              - img "thumbnail" [ref=e1191] [cursor=pointer]
+              - generic [ref=e1192] [cursor=pointer]:
+                - generic [ref=e1193] [cursor=pointer]: Security Software Discussion (Software)
+                - generic [ref=e1194] [cursor=pointer]: 30 days ago · 111 💬 · LukeMathew
+            - link "thumbnail Which browser do you use? (Software) 30 days ago · 110 💬 · LukeMathew" [ref=e1195] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/forum/viewthread.php?thread_id=1669#c3951392
+              - img "thumbnail" [ref=e1197] [cursor=pointer]
+              - generic [ref=e1198] [cursor=pointer]:
+                - generic [ref=e1199] [cursor=pointer]: Which browser do you use? (Software)
+                - generic [ref=e1200] [cursor=pointer]: 30 days ago · 110 💬 · LukeMathew
+            - link "thumbnail Video Card Discussion (Hardware) 30 days ago · 470 💬 · LukeMathew" [ref=e1201] [cursor=pointer]:
+              - /url: https://gamesystemrequirements.com/forum/viewthread.php?thread_id=1613#c3951390
+              - img "thumbnail" [ref=e1203] [cursor=pointer]
+              - generic [ref=e1204] [cursor=pointer]:
+                - generic [ref=e1205] [cursor=pointer]: Video Card Discussion (Hardware)
+                - generic [ref=e1206] [cursor=pointer]: 30 days ago · 470 💬 · LukeMathew
+    - contentinfo [ref=e1207]:
+      - generic [ref=e1208]:
+        - link "About us" [ref=e1209] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/about-us
+        - link "Support us" [ref=e1210] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/support-us
+        - link "Search" [ref=e1211] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/search
+        - link "Softwares" [ref=e1212] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/softwares
+      - generic [ref=e1213]:
+        - link "Privacy Policy" [ref=e1214] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/privacy
+        - link "Legal Notice" [ref=e1215] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/legal-notice
+        - link "Advertising" [ref=e1216] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/advertise
+        - link "Contact" [ref=e1217] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/contact
+      - generic [ref=e1218]:
+        - link "Painkiller (2025)" [ref=e1219] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/painkiller-2025
+        - 'link "Thief VR: Legacy of Shadow" [ref=e1220] [cursor=pointer]':
+          - /url: https://gamesystemrequirements.com/game/thief-vr-legacy-of-shadow
+        - link "Fata Deum" [ref=e1221] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/fata-deum
+        - link "Axiom Verge" [ref=e1222] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/game/axiom-verge
+      - generic [ref=e1223]:
+        - link "Gepigeny.hu" [ref=e1224] [cursor=pointer]:
+          - /url: https://gepigeny.hu
+        - link "Gamesystemrequirements.com" [ref=e1225] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com
+        - link "Systemanforderungencom" [ref=e1226] [cursor=pointer]:
+          - /url: https://systemanforderungen.com
+        - link "Systemreqs.com" [ref=e1227] [cursor=pointer]:
+          - /url: https://systemreqs.com
+      - generic [ref=e1228]:
+        - link "RSS" [ref=e1229] [cursor=pointer]:
+          - /url: https://gamesystemrequirements.com/rss
+        - link "Steam" [ref=e1230] [cursor=pointer]:
+          - /url: https://steamcommunity.com/groups/systemreqs
+        - link "Twitter" [ref=e1231] [cursor=pointer]:
+          - /url: https://twitter.com/systemreqs
+        - link "Facebook" [ref=e1232] [cursor=pointer]:
+          - /url: https://facebook.com/gamesystemrequirements
+      - generic [ref=e1233]: 2025 © Gamesystemrequirements.com
+  - link "▲" [ref=e1234] [cursor=pointer]:
+    - /url: "#"
+  - text: X X
+```

@@ -1,0 +1,1769 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11] [cursor=pointer]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore
+        - generic [ref=e13] [cursor=pointer]: Plus
+        - img [ref=e14] [cursor=pointer]
+    - generic [ref=e17]:
+      - textbox "Search for products, brands and more" [ref=e19]
+      - button [ref=e20] [cursor=pointer]:
+        - img [ref=e21] [cursor=pointer]
+    - link "Login" [ref=e29] [cursor=pointer]:
+      - /url: /account/login?ret=/mobile-phones-store%3Fparam%3D4111%26fm%3Dneo%252Fmerchandising%26iid%3DM_654b3de2-1eea-40d1-8238-7eaba5b6f3fa_1_X1NCR146KC29_MC.AH1NTIJZ241Z%26otracker%3Dhp_rich_navigation_2_1.navigationCard.RICH_NAVIGATION_Mobiles%252B%2526%252BTablets_AH1NTIJZ241Z%26otracker1%3Dhp_rich_navigation_PINNED_neo%252Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_2_L0_view-all%26cid%3DAH1NTIJZ241Z
+    - link "Become a Seller" [ref=e31] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+      - generic [ref=e32] [cursor=pointer]: Become a Seller
+    - generic [ref=e34] [cursor=pointer]:
+      - generic [ref=e37] [cursor=pointer]: More
+      - img [ref=e38] [cursor=pointer]
+    - link "Cart" [ref=e43] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+      - img [ref=e44] [cursor=pointer]
+      - generic [ref=e46] [cursor=pointer]: Cart
+  - generic [ref=e51]:
+    - generic [ref=e52] [cursor=pointer]:
+      - text: Electronics
+      - img [ref=e53] [cursor=pointer]
+    - generic [ref=e55] [cursor=pointer]:
+      - text: TVs & Appliances
+      - img [ref=e56] [cursor=pointer]
+    - generic [ref=e58] [cursor=pointer]:
+      - text: Men
+      - img [ref=e59] [cursor=pointer]
+    - generic [ref=e61] [cursor=pointer]:
+      - text: Women
+      - img [ref=e62] [cursor=pointer]
+    - generic [ref=e64] [cursor=pointer]:
+      - text: Baby & Kids
+      - img [ref=e65] [cursor=pointer]
+    - generic [ref=e67] [cursor=pointer]:
+      - text: Home & Furniture
+      - img [ref=e68] [cursor=pointer]
+    - generic [ref=e70] [cursor=pointer]:
+      - text: Sports, Books & More
+      - img [ref=e71] [cursor=pointer]
+    - link "Flights" [ref=e73] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=e74] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+  - generic [ref=e75]:
+    - generic [ref=e76]:
+      - heading "Mobile Phones" [level=1] [ref=e77]
+      - generic [ref=e79]:
+        - paragraph [ref=e80]:
+          - generic [ref=e81]: Mobile phones are no more merely a part of our lives. Whether it's to stay connected with friends and family or to keep abreast of important developments around the world, mobiles are no longer for sending a text or making a call. From budget to state-of-the-art smartphones; indigenous names to global big-wigs - a whole universe of mobiles await you on Flipkart. Whether you’re looking for waterdrop notch screens, a high screen to body ratio, AI-powered sensational cameras, high storage capacity, blazing quick processing engines or reflective glass designs, rest assured you won’t have to venture anywhere else for your smartphone
+          - generic [ref=e82]: needs.
+        - paragraph [ref=e83]:
+          - link "REDMI Note 14 Pro+ 5G" [ref=e84] [cursor=pointer]:
+            - /url: /redmi-note-14-pro-5g-spectre-blue-128-gb/p/itm7fa24a152cbc9
+          - text: "|"
+          - link "iPhone 16" [ref=e85] [cursor=pointer]:
+            - /url: /apple-iphone-16-white-128-gb/p/itm7c0281cd247be
+          - text: "|"
+          - link "Vivo x 100" [ref=e86] [cursor=pointer]:
+            - /url: /vivo-x100-asteroid-black-256-gb/p/itm60fe0113c39cb
+          - text: "|"
+          - link "OPPO Find X8" [ref=e87] [cursor=pointer]:
+            - /url: /oppo-find-x8-5g-space-black-512-gb/p/itm0e193d19d23ff
+          - text: "|"
+          - link "Pixel 7a" [ref=e88] [cursor=pointer]:
+            - /url: /google-pixel-7a-sea-128-gb/p/itmb4d7b100b1a4d
+          - text: "|"
+          - link "Moto Edge 40" [ref=e89] [cursor=pointer]:
+            - /url: /motorola-edge-40-jet-black-256-gb/p/itmbe5b18bf1f229
+          - text: "|"
+          - link "POCO C55" [ref=e90] [cursor=pointer]:
+            - /url: /poco-c55-cool-blue-64-gb/p/itm166c52f5d5dc0
+          - text: "|"
+          - link "Samsung Galaxy S24 5G" [ref=e91] [cursor=pointer]:
+            - /url: /samsung-galaxy-s24-5g-snapdragon-onyx-black-128-gb/p/itm3469a7107606f
+        - paragraph [ref=e92]
+        - paragraph [ref=e93]:
+          - text: Also Check out the
+          - link "Exchange offers on Mobile Phone" [ref=e94] [cursor=pointer]:
+            - /url: /exchange-store
+          - text: .
+    - generic [ref=e98]:
+      - img "BDS2-25-DT-Hdr" [ref=e99]
+      - img "BDS2-25-DT-Hdr" [ref=e100]
+    - link "RAL9GY4X5PBN RAL9GY4X5PBN" [ref=e104] [cursor=pointer]:
+      - /url: /google-pixel-10-pro-fold-moonstone-256-gb/p/itm0f28b870d6bc9?pid=MOBHGH6UHKGJHT3F&param=767&otracker=clp_bannerads_1_2.bannerAdCard.BANNERADS_RAL9GY4X5PBN_mobile-phones-store_XAT10A33QHZL
+      - generic [ref=e105] [cursor=pointer]:
+        - img "RAL9GY4X5PBN" [ref=e106] [cursor=pointer]
+        - img "RAL9GY4X5PBN" [ref=e107] [cursor=pointer]
+    - link "s s" [ref=e111] [cursor=pointer]:
+      - /url: /apple-iphone-16-black-128-gb/p/itmb07d67f995271?pid=MOBH4DQFG8NKFRDY&param=29188&otracker=clp_bannerads_1_3.bannerAdCard.BANNERADS_s_mobile-phones-store_B5HJWPF66KXE
+      - generic [ref=e112] [cursor=pointer]:
+        - img "s" [ref=e113] [cursor=pointer]
+        - img "s" [ref=e114] [cursor=pointer]
+    - generic [ref=e118]:
+      - img "d" [ref=e119]
+      - img "d" [ref=e120]
+    - generic [ref=e122]:
+      - link "Motorola-Edge 60 Fusion 5G Motorola-Edge 60 Fusion 5G" [ref=e124] [cursor=pointer]:
+        - /url: /motorola-edge-60-fusion-5g-pantone-amazonite-256-gb/p/itm9218b12ff853f?pid=MOBH9ARFPVNU7QNU&lid=LSTMOBH9ARFPVNU7QNU36Q1QX&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e125] [cursor=pointer]:
+          - img "Motorola-Edge 60 Fusion 5G" [ref=e126] [cursor=pointer]
+          - img "Motorola-Edge 60 Fusion 5G" [ref=e127] [cursor=pointer]
+      - link "Samsung-Galaxy S24 FE 5G Samsung-Galaxy S24 FE 5G" [ref=e129] [cursor=pointer]:
+        - /url: /samsung-galaxy-s24-fe-5g-graphite-128-gb/p/itme960199e26f23?pid=MOBH4ZG33EBNZKS7&lid=LSTMOBH4ZG33EBNZKS751CITE&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e130] [cursor=pointer]:
+          - img "Samsung-Galaxy S24 FE 5G" [ref=e131] [cursor=pointer]
+          - img "Samsung-Galaxy S24 FE 5G" [ref=e132] [cursor=pointer]
+      - link "Vivo-T4 5G Vivo-T4 5G" [ref=e134] [cursor=pointer]:
+        - /url: /vivo-t4-5g-phantom-grey-256-gb/p/itmc2634fd4daeb9?pid=MOBHATXZGEAN2FWT&lid=LSTMOBHATXZGEAN2FWTXTUH1P&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e135] [cursor=pointer]:
+          - img "Vivo-T4 5G" [ref=e136] [cursor=pointer]
+          - img "Vivo-T4 5G" [ref=e137] [cursor=pointer]
+    - generic [ref=e139]:
+      - link "gfhj gfhj" [ref=e141] [cursor=pointer]:
+        - /url: /oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-breeze-blue-128-gb/p/itm62b2e62fbb43e?pid=MOBHF523JZJSVZWU&lid=LSTMOBHF523JZJSVZWUHAHGHY&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e142] [cursor=pointer]:
+          - img "gfhj" [ref=e143] [cursor=pointer]
+          - img "gfhj" [ref=e144] [cursor=pointer]
+      - link "gf gf" [ref=e146] [cursor=pointer]:
+        - /url: /vivo-t4x-5g-marine-blue-128-gb/p/itm017656bdd097b?pid=MOBH9JUSTWEMVADU&lid=LSTMOBH9JUSTWEMVADUWC2KM6&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e147] [cursor=pointer]:
+          - img "gf" [ref=e148] [cursor=pointer]
+          - img "gf" [ref=e149] [cursor=pointer]
+      - link "v v" [ref=e151] [cursor=pointer]:
+        - /url: /tyy/4io/~cs-7udytyszj7/pr?sid=tyy,4io&collection-tab-name=realme+P4+5G&pageCriteria=default&pram=86545679&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e152] [cursor=pointer]:
+          - img "v" [ref=e153] [cursor=pointer]
+          - img "v" [ref=e154] [cursor=pointer]
+    - link "s s" [ref=e158] [cursor=pointer]:
+      - /url: /samsung-galaxy-s24-5g-snapdragon-onyx-black-128-gb/p/itm3469a7107606f?pid=MOBHDVFKSSHPUYHB&lid=LSTMOBHDVFKSSHPUYHBXUF3VR&marketplace=FLIPKART&otracker=clp_bannerads_1_8.bannerAdCard.BANNERADS_s_mobile-phones-store_RED4NK6WP70L
+      - generic [ref=e159] [cursor=pointer]:
+        - img "s" [ref=e160] [cursor=pointer]
+        - img "s" [ref=e161] [cursor=pointer]
+    - generic [ref=e163]:
+      - link "a a" [ref=e165] [cursor=pointer]:
+        - /url: /tyy/4io/~cs-fw0fgdj4qq/pr?sid=tyy,4io&collection-tab-name=Moto+edge+60+Pro&pageCriteria=default&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e166] [cursor=pointer]:
+          - img "a" [ref=e167] [cursor=pointer]
+          - img "a" [ref=e168] [cursor=pointer]
+      - link "a a" [ref=e170] [cursor=pointer]:
+        - /url: /tyy/4io/~cs-tzyg0i0iwt/pr?sid=tyy,4io&collection-tab-name=realme+P4+pro+5G&pageCriteria=default&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e171] [cursor=pointer]:
+          - img "a" [ref=e172] [cursor=pointer]
+          - img "a" [ref=e173] [cursor=pointer]
+      - link "1 1" [ref=e175] [cursor=pointer]:
+        - /url: /tyy/4io/~cs-nsvsjs3cuw/pr?sid=tyy,4io&collection-tab-name=OPPO+K13+5G+&pageCriteria=default&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e176] [cursor=pointer]:
+          - img "1" [ref=e177] [cursor=pointer]
+          - img "1" [ref=e178] [cursor=pointer]
+    - generic [ref=e180]:
+      - link "a a" [ref=e182] [cursor=pointer]:
+        - /url: /realme-p3x-5g-midnight-blue-128-gb/p/itmab5a4b09b6ccc?pid=MOBH8VGV88UADK2Z&lid=LSTMOBH8VGV88UADK2ZH101KQ&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e183] [cursor=pointer]:
+          - img "a" [ref=e184] [cursor=pointer]
+          - img "a" [ref=e185] [cursor=pointer]
+      - link "a a" [ref=e187] [cursor=pointer]:
+        - /url: /motorola-g96-5g-pantone-ashleigh-blue-128-gb/p/itm93452c0761719?pid=MOBHB3SZ2ZUQQQ9U&lid=LSTMOBHB3SZ2ZUQQQ9U5BKC6D&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e188] [cursor=pointer]:
+          - img "a" [ref=e189] [cursor=pointer]
+          - img "a" [ref=e190] [cursor=pointer]
+      - link "A A" [ref=e192] [cursor=pointer]:
+        - /url: /samsung-galaxy-a35-5g-awesome-lilac-128-gb/p/itm5a31476ca6a35?pid=MOBGYT2HDZYASSZG&lid=LSTMOBGYT2HDZYASSZGOUJTDB&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e193] [cursor=pointer]:
+          - img "A" [ref=e194] [cursor=pointer]
+          - img "A" [ref=e195] [cursor=pointer]
+    - link "x x" [ref=e199] [cursor=pointer]:
+      - /url: /vivo-t4-lite-5g-charger-box-titanium-gold-128-gb/p/itm9886d6e522c4b?pid=MOBHDY9FWXVJYCFM&param=39495&otracker=clp_bannerads_1_11.bannerAdCard.BANNERADS_x_mobile-phones-store_DPD7AEYYR6PT
+      - generic [ref=e200] [cursor=pointer]:
+        - img "x" [ref=e201] [cursor=pointer]
+        - img "x" [ref=e202] [cursor=pointer]
+    - generic [ref=e204]:
+      - generic [ref=e205]:
+        - link "vivo-V60e-PL-EB vivo-V60e-PL-EB" [ref=e208] [cursor=pointer]:
+          - /url: /vivo-v60e-elite-purple-128-gb/p/itmf871852657b21?pid=MOBHGY7Z9RCDDDGS&param=67835&otracker=clp_bannerads_2_13.bannerAdCard.BANNERADS_vivo-V60e-PL-EB_mobile-phones-store_AFCXYMKPSYPL
+          - generic [ref=e209] [cursor=pointer]:
+            - img "vivo-V60e-PL-EB" [ref=e210] [cursor=pointer]
+            - img "vivo-V60e-PL-EB" [ref=e211] [cursor=pointer]
+        - link "a a" [ref=e214] [cursor=pointer]:
+          - /url: /moto-g06-power-tendril-64-gb/p/itm6328c9afec960?pid=MOBHFSCEDQXXDXUQ&param=67835&otracker=clp_bannerads_1_13.bannerAdCard.BANNERADS_a_mobile-phones-store_BBLSTDKQGG8L
+          - generic [ref=e215] [cursor=pointer]:
+            - img "a" [ref=e216] [cursor=pointer]
+            - img "a" [ref=e217] [cursor=pointer]
+        - link "vivo-V60e-PL-EB vivo-V60e-PL-EB" [ref=e220] [cursor=pointer]:
+          - /url: /vivo-v60e-elite-purple-128-gb/p/itmf871852657b21?pid=MOBHGY7Z9RCDDDGS&param=67835&otracker=clp_bannerads_2_13.bannerAdCard.BANNERADS_vivo-V60e-PL-EB_mobile-phones-store_AFCXYMKPSYPL
+          - generic [ref=e221] [cursor=pointer]:
+            - img "vivo-V60e-PL-EB" [ref=e222] [cursor=pointer]
+            - img "vivo-V60e-PL-EB" [ref=e223] [cursor=pointer]
+        - link "a a" [ref=e226] [cursor=pointer]:
+          - /url: /moto-g06-power-tendril-64-gb/p/itm6328c9afec960?pid=MOBHFSCEDQXXDXUQ&param=67835&otracker=clp_bannerads_1_13.bannerAdCard.BANNERADS_a_mobile-phones-store_BBLSTDKQGG8L
+          - generic [ref=e227] [cursor=pointer]:
+            - img "a" [ref=e228] [cursor=pointer]
+            - img "a" [ref=e229] [cursor=pointer]
+      - img [ref=e231]
+      - img [ref=e234]
+    - generic [ref=e239]:
+      - img "bn" [ref=e240]
+      - img "bn" [ref=e241]
+    - generic [ref=e243]:
+      - link "acsd acsd" [ref=e245] [cursor=pointer]:
+        - /url: /cmf-nothing-phone-2-pro-light-green-128-gb/p/itm46a119f176627?pid=MOBHAUHADASAEX2G&lid=LSTMOBHAUHADASAEX2GBJ8ZQD&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e246] [cursor=pointer]:
+          - img "acsd" [ref=e247] [cursor=pointer]
+          - img "acsd" [ref=e248] [cursor=pointer]
+      - link "dd dd" [ref=e250] [cursor=pointer]:
+        - /url: /vivo-t4r-5g-twilight-blue-128-gb/p/itm3a5653667cb9c?pid=MOBHE49GBV6UYFZ5&lid=LSTMOBHE49GBV6UYFZ5KZZ7IG&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e251] [cursor=pointer]:
+          - img "dd" [ref=e252] [cursor=pointer]
+          - img "dd" [ref=e253] [cursor=pointer]
+      - link "vb vb" [ref=e255] [cursor=pointer]:
+        - /url: /poco-f7-5g-frost-white-256-gb/p/itm22bb5d3a241bd?pid=MOBHCY2UMGZGXQTU&lid=LSTMOBHCY2UMGZGXQTUXGZLMY&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e256] [cursor=pointer]:
+          - img "vb" [ref=e257] [cursor=pointer]
+          - img "vb" [ref=e258] [cursor=pointer]
+    - generic [ref=e260]:
+      - link "eds eds" [ref=e262] [cursor=pointer]:
+        - /url: /realme-15-pro-5g-velvet-green-128-gb/p/itm216cdbf4baea0?pid=MOBHDVK22H9WFF8M&lid=LSTMOBHDVK22H9WFF8MEC29IM&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e263] [cursor=pointer]:
+          - img "eds" [ref=e264] [cursor=pointer]
+          - img "eds" [ref=e265] [cursor=pointer]
+      - link "sac sac" [ref=e267] [cursor=pointer]:
+        - /url: /vivo-t4-pro-5g-blaze-gold-128-gb/p/itm4da1824b696d9?pid=MOBHF4F9BEEHFWWW&lid=LSTMOBHF4F9BEEHFWWWCCFS2S&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e268] [cursor=pointer]:
+          - img "sac" [ref=e269] [cursor=pointer]
+          - img "sac" [ref=e270] [cursor=pointer]
+      - link "dsa dsa" [ref=e272] [cursor=pointer]:
+        - /url: /samsung-galaxy-f36-5g-violet-128-gb/p/itm85ca200fd55e9?pid=MOBHDFVTH22ZAZXZ&lid=LSTMOBHDFVTH22ZAZXZMFVJDX&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e273] [cursor=pointer]:
+          - img "dsa" [ref=e274] [cursor=pointer]
+          - img "dsa" [ref=e275] [cursor=pointer]
+    - link "1 1" [ref=e279] [cursor=pointer]:
+      - /url: /realme-p3-lite-5g-charger-box-lily-white-128-gb/p/itm07f7cde0148c4?pid=MOBHFNB4FGUGKJX4&param=2345&otracker=clp_bannerads_1_17.bannerAdCard.BANNERADS_1_mobile-phones-store_5LWL3KXBGX41
+      - generic [ref=e280] [cursor=pointer]:
+        - img "1" [ref=e281] [cursor=pointer]
+        - img "1" [ref=e282] [cursor=pointer]
+    - generic [ref=e284]:
+      - link "1 1" [ref=e286] [cursor=pointer]:
+        - /url: /nothing-phone-3a-black-128-gb/p/itm49557c5a65f9c?pid=MOBH8G3P6UXPEFSZ&lid=LSTMOBH8G3P6UXPEFSZHSKJGK&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e287] [cursor=pointer]:
+          - img "1" [ref=e288] [cursor=pointer]
+          - img "1" [ref=e289] [cursor=pointer]
+      - link "1 1" [ref=e291] [cursor=pointer]:
+        - /url: /motorola-g45-5g-brilliant-blue-128-gb/p/itmc45105311348e?pid=MOBH3YKQT2HEAPAM&lid=LSTMOBH3YKQT2HEAPAMTX4TTX&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e292] [cursor=pointer]:
+          - img "1" [ref=e293] [cursor=pointer]
+          - img "1" [ref=e294] [cursor=pointer]
+      - link "1 1" [ref=e296] [cursor=pointer]:
+        - /url: /poco-m7-5g-ocean-blue-128-gb/p/itm9a7884b76b50f?pid=MOBH9HFJPK4N84VF&lid=LSTMOBH9HFJPK4N84VFE56EE8&otracker=CLP_BannerX3&fm=organic&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710
+        - generic [ref=e297] [cursor=pointer]:
+          - img "1" [ref=e298] [cursor=pointer]
+          - img "1" [ref=e299] [cursor=pointer]
+    - generic [ref=e301]:
+      - generic [ref=e302]:
+        - heading "Apple Smartphones" [level=2] [ref=e304]
+        - link "VIEW ALL" [ref=e306] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3DAPPLE&param=167811&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIkFwcGxlIFNtYXJ0cGhvbmVzIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D&bu=MOBILE&wid=19.productCard.PMU_V2_17
+          - generic [ref=e307] [cursor=pointer]: VIEW ALL
+      - generic [ref=e310]:
+        - generic [ref=e312]:
+          - generic [ref=e315]:
+            - link "Apple iPhone 16 Pro (Desert Titanium, 256 GB)" [ref=e316] [cursor=pointer]:
+              - /url: /apple-iphone-16-pro-desert-titanium-256-gb/p/itm4f25cec0bd003?pid=MOBH4DQFEZFXPGNJ&lid=LSTMOBH4DQFEZFXPGNJV4UWQH&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFEZFXPGNJ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_1_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2B%2528Desert%2BTitanium%252C%2B256%2BGB%2529_mobile-phones-store_MOBH4DQFEZFXPGNJ_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBH4DQFEZFXPGNJ
+              - img "Apple iPhone 16 Pro (Desert Titanium, 256 GB)" [ref=e320] [cursor=pointer]
+            - generic [ref=e321]:
+              - link "Apple iPhone 16 Pro (Desert Titanium, 256 GB)" [ref=e323] [cursor=pointer]:
+                - /url: /apple-iphone-16-pro-desert-titanium-256-gb/p/itm4f25cec0bd003?pid=MOBH4DQFEZFXPGNJ&lid=LSTMOBH4DQFEZFXPGNJV4UWQH&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFEZFXPGNJ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_1_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2B%2528Desert%2BTitanium%252C%2B256%2BGB%2529_mobile-phones-store_MOBH4DQFEZFXPGNJ_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBH4DQFEZFXPGNJ
+              - generic [ref=e324]:
+                - generic [ref=e326]:
+                  - text: "4.7"
+                  - img [ref=e327]
+                - generic [ref=e328]: (21,186)
+              - generic [ref=e331]: ₹1,19,900
+            - img [ref=e334] [cursor=pointer]
+          - generic [ref=e338]:
+            - link "Apple iPhone 16 Pro (Desert Titanium, 128 GB)" [ref=e339] [cursor=pointer]:
+              - /url: /apple-iphone-16-pro-desert-titanium-128-gb/p/itm5a8453e89cbd4?pid=MOBH4DQFSDYNVH5U&lid=LSTMOBH4DQFSDYNVH5UFZYHLF&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFSDYNVH5U&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_2_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2B%2528Desert%2BTitanium%252C%2B128%2BGB%2529_mobile-phones-store_MOBH4DQFSDYNVH5U_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBH4DQFSDYNVH5U
+              - img "Apple iPhone 16 Pro (Desert Titanium, 128 GB)" [ref=e343] [cursor=pointer]
+            - generic [ref=e344]:
+              - link "Apple iPhone 16 Pro (Desert Titanium, 128 GB)" [ref=e346] [cursor=pointer]:
+                - /url: /apple-iphone-16-pro-desert-titanium-128-gb/p/itm5a8453e89cbd4?pid=MOBH4DQFSDYNVH5U&lid=LSTMOBH4DQFSDYNVH5UFZYHLF&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFSDYNVH5U&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_2_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2B%2528Desert%2BTitanium%252C%2B128%2BGB%2529_mobile-phones-store_MOBH4DQFSDYNVH5U_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBH4DQFSDYNVH5U
+              - generic [ref=e347]:
+                - generic [ref=e349]:
+                  - text: "4.7"
+                  - img [ref=e350]
+                - generic [ref=e351]: (21,186)
+              - generic [ref=e354]: ₹1,09,900
+            - img [ref=e357] [cursor=pointer]
+          - generic [ref=e361]:
+            - link "Apple iPhone 16 Pro Max (Desert Titanium, 256 GB)" [ref=e362] [cursor=pointer]:
+              - /url: /apple-iphone-16-pro-max-desert-titanium-256-gb/p/itmb102b8a51100e?pid=MOBH4DQFTQHZAKAF&lid=LSTMOBH4DQFTQHZAKAFRC45AZ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFTQHZAKAF&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_3_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2BMax%2B%2528Desert%2BTitanium%252C%2B256%2BGB%2529_mobile-phones-store_MOBH4DQFTQHZAKAF_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH4DQFTQHZAKAF
+              - img "Apple iPhone 16 Pro Max (Desert Titanium, 256 GB)" [ref=e366] [cursor=pointer]
+            - generic [ref=e367]:
+              - link "Apple iPhone 16 Pro Max (Desert Titanium, 256 GB)" [ref=e369] [cursor=pointer]:
+                - /url: /apple-iphone-16-pro-max-desert-titanium-256-gb/p/itmb102b8a51100e?pid=MOBH4DQFTQHZAKAF&lid=LSTMOBH4DQFTQHZAKAFRC45AZ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFTQHZAKAF&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_3_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2BMax%2B%2528Desert%2BTitanium%252C%2B256%2BGB%2529_mobile-phones-store_MOBH4DQFTQHZAKAF_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH4DQFTQHZAKAF
+              - generic [ref=e370]:
+                - generic [ref=e372]:
+                  - text: "4.7"
+                  - img [ref=e373]
+                - generic [ref=e374]: (11,483)
+              - generic [ref=e377]: ₹1,34,900
+            - img [ref=e380] [cursor=pointer]
+          - generic [ref=e384]:
+            - link "Apple iPhone 16 Pro Max (White Titanium, 256 GB)" [ref=e385] [cursor=pointer]:
+              - /url: /apple-iphone-16-pro-max-white-titanium-256-gb/p/itm78c52ab1c6488?pid=MOBH4JCVDHY68JZV&lid=LSTMOBH4JCVDHY68JZV0JXTK4&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4JCVDHY68JZV&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_4_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2BMax%2B%2528White%2BTitanium%252C%2B256%2BGB%2529_mobile-phones-store_MOBH4JCVDHY68JZV_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH4JCVDHY68JZV
+              - img "Apple iPhone 16 Pro Max (White Titanium, 256 GB)" [ref=e389] [cursor=pointer]
+            - generic [ref=e390]:
+              - link "Apple iPhone 16 Pro Max (White Titanium, 256 GB)" [ref=e392] [cursor=pointer]:
+                - /url: /apple-iphone-16-pro-max-white-titanium-256-gb/p/itm78c52ab1c6488?pid=MOBH4JCVDHY68JZV&lid=LSTMOBH4JCVDHY68JZV0JXTK4&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4JCVDHY68JZV&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_4_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2BMax%2B%2528White%2BTitanium%252C%2B256%2BGB%2529_mobile-phones-store_MOBH4JCVDHY68JZV_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH4JCVDHY68JZV
+              - generic [ref=e393]:
+                - generic [ref=e395]:
+                  - text: "4.7"
+                  - img [ref=e396]
+                - generic [ref=e397]: (11,483)
+              - generic [ref=e400]: ₹1,34,900
+            - img [ref=e403] [cursor=pointer]
+          - generic [ref=e407]:
+            - link "Apple iPhone 16 Pro (Natural Titanium, 128 GB)" [ref=e408] [cursor=pointer]:
+              - /url: /apple-iphone-16-pro-natural-titanium-128-gb/p/itm4397c54ec56b7?pid=MOBH4DQFX4FR2HYZ&lid=LSTMOBH4DQFX4FR2HYZAOPCDX&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFX4FR2HYZ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_5_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2B%2528Natural%2BTitanium%252C%2B128%2BGB%2529_mobile-phones-store_MOBH4DQFX4FR2HYZ_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBH4DQFX4FR2HYZ
+              - img "Apple iPhone 16 Pro (Natural Titanium, 128 GB)" [ref=e412] [cursor=pointer]
+            - generic [ref=e413]:
+              - link "Apple iPhone 16 Pro (Natural Titanium, 128 GB)" [ref=e415] [cursor=pointer]:
+                - /url: /apple-iphone-16-pro-natural-titanium-128-gb/p/itm4397c54ec56b7?pid=MOBH4DQFX4FR2HYZ&lid=LSTMOBH4DQFX4FR2HYZAOPCDX&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFX4FR2HYZ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_5_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2BPro%2B%2528Natural%2BTitanium%252C%2B128%2BGB%2529_mobile-phones-store_MOBH4DQFX4FR2HYZ_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBH4DQFX4FR2HYZ
+              - generic [ref=e416]:
+                - generic [ref=e418]:
+                  - text: "4.7"
+                  - img [ref=e419]
+                - generic [ref=e420]: (21,186)
+              - generic [ref=e423]: ₹1,09,900
+            - img [ref=e426] [cursor=pointer]
+          - generic [ref=e430]:
+            - link "Apple iPhone 16 (Teal, 128 GB)" [ref=e431] [cursor=pointer]:
+              - /url: /apple-iphone-16-teal-128-gb/p/itmce4bb3f55cc2f?pid=MOBH4DQFSY9ETDUU&lid=LSTMOBH4DQFSY9ETDUUI6AN3O&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFSY9ETDUU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_6_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2B%2528Teal%252C%2B128%2BGB%2529_mobile-phones-store_MOBH4DQFSY9ETDUU_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBH4DQFSY9ETDUU
+              - img "Apple iPhone 16 (Teal, 128 GB)" [ref=e435] [cursor=pointer]
+            - generic [ref=e436]:
+              - link "Apple iPhone 16 (Teal, 128 GB)" [ref=e438] [cursor=pointer]:
+                - /url: /apple-iphone-16-teal-128-gb/p/itmce4bb3f55cc2f?pid=MOBH4DQFSY9ETDUU&lid=LSTMOBH4DQFSY9ETDUUI6AN3O&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_19_QBM1SMZJ3K19_MC.MOBH4DQFSY9ETDUU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Apple%2BSmartphones_6_19.productCard.PMU_V2_Apple%2BiPhone%2B16%2B%2528Teal%252C%2B128%2BGB%2529_mobile-phones-store_MOBH4DQFSY9ETDUU_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Apple%2BSmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBH4DQFSY9ETDUU
+              - generic [ref=e439]:
+                - generic [ref=e441]:
+                  - text: "4.6"
+                  - img [ref=e442]
+                - generic [ref=e443]: (1,36,634)
+              - generic [ref=e446]: ₹69,900
+            - img [ref=e449] [cursor=pointer]
+        - img [ref=e452] [cursor=pointer]
+        - img [ref=e455] [cursor=pointer]
+    - generic [ref=e458]:
+      - generic [ref=e459]:
+        - heading "Motorola smartphones" [level=2] [ref=e461]
+        - link "VIEW ALL" [ref=e463] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3DMOTOROLA&param=19873&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIk1vdG9yb2xhIHNtYXJ0cGhvbmVzIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D&bu=MOBILE&wid=20.productCard.PMU_V2_18
+          - generic [ref=e464] [cursor=pointer]: VIEW ALL
+      - generic [ref=e467]:
+        - generic [ref=e469]:
+          - generic [ref=e472]:
+            - link "MOTOROLA g35 5G (Leaf Green, 128 GB)" [ref=e473] [cursor=pointer]:
+              - /url: /motorola-g35-5g-leaf-green-128-gb/p/itma3ca32cc93927?pid=MOBH3YGPQHRSNQED&lid=LSTMOBH3YGPQHRSNQEDLDGOMQ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH3YGPQHRSNQED&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_1_20.productCard.PMU_V2_MOTOROLA%2Bg35%2B5G%2B%2528Leaf%2BGreen%252C%2B128%2BGB%2529_mobile-phones-store_MOBH3YGPQHRSNQED_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBH3YGPQHRSNQED
+              - img "MOTOROLA g35 5G (Leaf Green, 128 GB)" [ref=e477] [cursor=pointer]
+            - generic [ref=e478]:
+              - link "MOTOROLA g35 5G (Leaf Green, 128 GB)" [ref=e480] [cursor=pointer]:
+                - /url: /motorola-g35-5g-leaf-green-128-gb/p/itma3ca32cc93927?pid=MOBH3YGPQHRSNQED&lid=LSTMOBH3YGPQHRSNQEDLDGOMQ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH3YGPQHRSNQED&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_1_20.productCard.PMU_V2_MOTOROLA%2Bg35%2B5G%2B%2528Leaf%2BGreen%252C%2B128%2BGB%2529_mobile-phones-store_MOBH3YGPQHRSNQED_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBH3YGPQHRSNQED
+              - generic [ref=e481]:
+                - generic [ref=e483]:
+                  - text: "4.2"
+                  - img [ref=e484]
+                - generic [ref=e485]: (90,059)
+              - generic [ref=e487]:
+                - generic [ref=e488]: ₹8,999
+                - generic [ref=e489]: ₹12,499
+                - generic [ref=e491]: 28% off
+            - img [ref=e494] [cursor=pointer]
+          - generic [ref=e498]:
+            - link "Motorola g45 5G (Brilliant Blue, 128 GB)" [ref=e499] [cursor=pointer]:
+              - /url: /motorola-g45-5g-brilliant-blue-128-gb/p/itmc45105311348e?pid=MOBH3YKQT2HEAPAM&lid=LSTMOBH3YKQT2HEAPAMTX4TTX&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH3YKQT2HEAPAM&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_2_20.productCard.PMU_V2_Motorola%2Bg45%2B5G%2B%2528Brilliant%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBH3YKQT2HEAPAM_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBH3YKQT2HEAPAM
+              - img "Motorola g45 5G (Brilliant Blue, 128 GB)" [ref=e503] [cursor=pointer]
+            - generic [ref=e504]:
+              - link "Motorola g45 5G (Brilliant Blue, 128 GB)" [ref=e506] [cursor=pointer]:
+                - /url: /motorola-g45-5g-brilliant-blue-128-gb/p/itmc45105311348e?pid=MOBH3YKQT2HEAPAM&lid=LSTMOBH3YKQT2HEAPAMTX4TTX&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH3YKQT2HEAPAM&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_2_20.productCard.PMU_V2_Motorola%2Bg45%2B5G%2B%2528Brilliant%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBH3YKQT2HEAPAM_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBH3YKQT2HEAPAM
+              - generic [ref=e507]:
+                - generic [ref=e509]:
+                  - text: "4.3"
+                  - img [ref=e510]
+                - generic [ref=e511]: (2,29,765)
+              - generic [ref=e513]:
+                - generic [ref=e514]: ₹11,999
+                - generic [ref=e515]: ₹14,999
+                - generic [ref=e517]: 20% off
+            - img [ref=e520] [cursor=pointer]
+          - generic [ref=e524]:
+            - link "MOTOROLA Edge 60 Pro (Pantone Shadow, 256 GB)" [ref=e525] [cursor=pointer]:
+              - /url: /motorola-edge-60-pro-pantone-shadow-256-gb/p/itm3823c3f8f3cc9?pid=MOBH9C9JEHCZYHF2&lid=LSTMOBH9C9JEHCZYHF2YESB5E&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH9C9JEHCZYHF2&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_3_20.productCard.PMU_V2_MOTOROLA%2BEdge%2B60%2BPro%2B%2528Pantone%2BShadow%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9C9JEHCZYHF2_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH9C9JEHCZYHF2
+              - img "MOTOROLA Edge 60 Pro (Pantone Shadow, 256 GB)" [ref=e529] [cursor=pointer]
+            - generic [ref=e530]:
+              - link "MOTOROLA Edge 60 Pro (Pantone Shadow, 256 GB)" [ref=e532] [cursor=pointer]:
+                - /url: /motorola-edge-60-pro-pantone-shadow-256-gb/p/itm3823c3f8f3cc9?pid=MOBH9C9JEHCZYHF2&lid=LSTMOBH9C9JEHCZYHF2YESB5E&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH9C9JEHCZYHF2&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_3_20.productCard.PMU_V2_MOTOROLA%2BEdge%2B60%2BPro%2B%2528Pantone%2BShadow%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9C9JEHCZYHF2_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH9C9JEHCZYHF2
+              - generic [ref=e533]:
+                - generic [ref=e535]:
+                  - text: "4.3"
+                  - img [ref=e536]
+                - generic [ref=e537]: (28,512)
+              - generic [ref=e539]:
+                - generic [ref=e540]: ₹26,999
+                - generic [ref=e541]: ₹36,999
+                - generic [ref=e543]: 27% off
+            - img [ref=e546] [cursor=pointer]
+          - generic [ref=e550]:
+            - link "MOTOROLA Edge 60 Fusion 5G (PANTONE Amazonite, 256 GB)" [ref=e551] [cursor=pointer]:
+              - /url: /motorola-edge-60-fusion-5g-pantone-amazonite-256-gb/p/itm9218b12ff853f?pid=MOBH9ARFPVNU7QNU&lid=LSTMOBH9ARFPVNU7QNUJKQDKH&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH9ARFPVNU7QNU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_4_20.productCard.PMU_V2_MOTOROLA%2BEdge%2B60%2BFusion%2B5G%2B%2528PANTONE%2BAmazonite%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9ARFPVNU7QNU_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH9ARFPVNU7QNU
+              - img "MOTOROLA Edge 60 Fusion 5G (PANTONE Amazonite, 256 GB)" [ref=e555] [cursor=pointer]
+            - generic [ref=e556]:
+              - link "MOTOROLA Edge 60 Fusion 5G (PANTONE Amazonite, 256 GB)" [ref=e558] [cursor=pointer]:
+                - /url: /motorola-edge-60-fusion-5g-pantone-amazonite-256-gb/p/itm9218b12ff853f?pid=MOBH9ARFPVNU7QNU&lid=LSTMOBH9ARFPVNU7QNUJKQDKH&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH9ARFPVNU7QNU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_4_20.productCard.PMU_V2_MOTOROLA%2BEdge%2B60%2BFusion%2B5G%2B%2528PANTONE%2BAmazonite%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9ARFPVNU7QNU_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH9ARFPVNU7QNU
+              - generic [ref=e559]:
+                - generic [ref=e561]:
+                  - text: "4.5"
+                  - img [ref=e562]
+                - generic [ref=e563]: (79,416)
+              - generic [ref=e565]:
+                - generic [ref=e566]: ₹20,999
+                - generic [ref=e567]: ₹25,999
+                - generic [ref=e569]: 19% off
+            - img [ref=e572] [cursor=pointer]
+          - generic [ref=e576]:
+            - link "MOTOROLA g05 (Forest Green, 64 GB)" [ref=e577] [cursor=pointer]:
+              - /url: /motorola-g05-forest-green-64-gb/p/itme5ed06a5943b9?pid=MOBH5F3Q2SGMAFHR&lid=LSTMOBH5F3Q2SGMAFHRNOV05B&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH5F3Q2SGMAFHR&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_5_20.productCard.PMU_V2_MOTOROLA%2Bg05%2B%2528Forest%2BGreen%252C%2B64%2BGB%2529_mobile-phones-store_MOBH5F3Q2SGMAFHR_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBH5F3Q2SGMAFHR
+              - img "MOTOROLA g05 (Forest Green, 64 GB)" [ref=e581] [cursor=pointer]
+            - generic [ref=e582]:
+              - link "MOTOROLA g05 (Forest Green, 64 GB)" [ref=e584] [cursor=pointer]:
+                - /url: /motorola-g05-forest-green-64-gb/p/itme5ed06a5943b9?pid=MOBH5F3Q2SGMAFHR&lid=LSTMOBH5F3Q2SGMAFHRNOV05B&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBH5F3Q2SGMAFHR&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_5_20.productCard.PMU_V2_MOTOROLA%2Bg05%2B%2528Forest%2BGreen%252C%2B64%2BGB%2529_mobile-phones-store_MOBH5F3Q2SGMAFHR_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBH5F3Q2SGMAFHR
+              - generic [ref=e585]:
+                - generic [ref=e587]:
+                  - text: "4.2"
+                  - img [ref=e588]
+                - generic [ref=e589]: (61,327)
+              - generic [ref=e591]:
+                - generic [ref=e592]: ₹6,999
+                - generic [ref=e593]: ₹9,999
+                - generic [ref=e595]: 30% off
+            - img [ref=e598] [cursor=pointer]
+          - generic [ref=e602]:
+            - link "MOTOROLA G96 5G (Pantone Ashleigh Blue, 128 GB)" [ref=e603] [cursor=pointer]:
+              - /url: /motorola-g96-5g-pantone-ashleigh-blue-128-gb/p/itm93452c0761719?pid=MOBHB3SZ2ZUQQQ9U&lid=LSTMOBHB3SZ2ZUQQQ9U5BKC6D&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBHB3SZ2ZUQQQ9U&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_6_20.productCard.PMU_V2_MOTOROLA%2BG96%2B5G%2B%2528Pantone%2BAshleigh%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHB3SZ2ZUQQQ9U_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHB3SZ2ZUQQQ9U
+              - img "MOTOROLA G96 5G (Pantone Ashleigh Blue, 128 GB)" [ref=e607] [cursor=pointer]
+            - generic [ref=e608]:
+              - link "MOTOROLA G96 5G (Pantone Ashleigh Blue, 128 GB)" [ref=e610] [cursor=pointer]:
+                - /url: /motorola-g96-5g-pantone-ashleigh-blue-128-gb/p/itm93452c0761719?pid=MOBHB3SZ2ZUQQQ9U&lid=LSTMOBHB3SZ2ZUQQQ9U5BKC6D&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_20_AWE1529WOLK1_MC.MOBHB3SZ2ZUQQQ9U&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Motorola%2Bsmartphones_6_20.productCard.PMU_V2_MOTOROLA%2BG96%2B5G%2B%2528Pantone%2BAshleigh%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHB3SZ2ZUQQQ9U_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Motorola%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHB3SZ2ZUQQQ9U
+              - generic [ref=e611]:
+                - generic [ref=e613]:
+                  - text: "4.4"
+                  - img [ref=e614]
+                - generic [ref=e615]: (37,479)
+              - generic [ref=e617]:
+                - generic [ref=e618]: ₹15,999
+                - generic [ref=e619]: ₹20,999
+                - generic [ref=e621]: 23% off
+            - img [ref=e624] [cursor=pointer]
+        - img [ref=e627] [cursor=pointer]
+        - img [ref=e630] [cursor=pointer]
+    - generic [ref=e633]:
+      - generic [ref=e634]:
+        - heading "Samsung smartphones" [level=2] [ref=e636]
+        - link "VIEW ALL" [ref=e638] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.availability%255B%255D%3DExclude%2BOut%2Bof%2BStock&param=178819&p%5B%5D=facets.brand%255B%255D%3DSAMSUNG&p%5B%5D=facets.type%255B%255D%3DSmartphones&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlNhbXN1bmcgc21hcnRwaG9uZXMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19&bu=MOBILE&wid=21.productCard.PMU_V2_19
+          - generic [ref=e639] [cursor=pointer]: VIEW ALL
+      - generic [ref=e642]:
+        - generic [ref=e644]:
+          - generic [ref=e647]:
+            - link "Samsung Galaxy A35 5G (Awesome Lilac, 256 GB)" [ref=e648] [cursor=pointer]:
+              - /url: /samsung-galaxy-a35-5g-awesome-lilac-256-gb/p/itm8f49f29e842cc?pid=MOBGYT2HRXWTHACK&lid=LSTMOBGYT2HRXWTHACKF7KHON&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBGYT2HRXWTHACK&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_1_21.productCard.PMU_V2_Samsung%2BGalaxy%2BA35%2B5G%2B%2528Awesome%2BLilac%252C%2B256%2BGB%2529_mobile-phones-store_MOBGYT2HRXWTHACK_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBGYT2HRXWTHACK
+              - img "Samsung Galaxy A35 5G (Awesome Lilac, 256 GB)" [ref=e652] [cursor=pointer]
+            - generic [ref=e653]:
+              - link "Samsung Galaxy A35 5G (Awesome Lilac, 256 GB)" [ref=e655] [cursor=pointer]:
+                - /url: /samsung-galaxy-a35-5g-awesome-lilac-256-gb/p/itm8f49f29e842cc?pid=MOBGYT2HRXWTHACK&lid=LSTMOBGYT2HRXWTHACKF7KHON&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBGYT2HRXWTHACK&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_1_21.productCard.PMU_V2_Samsung%2BGalaxy%2BA35%2B5G%2B%2528Awesome%2BLilac%252C%2B256%2BGB%2529_mobile-phones-store_MOBGYT2HRXWTHACK_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBGYT2HRXWTHACK
+              - generic [ref=e656]:
+                - generic [ref=e658]:
+                  - text: "4.4"
+                  - img [ref=e659]
+                - generic [ref=e660]: (43,285)
+              - generic [ref=e662]:
+                - generic [ref=e663]: ₹23,999
+                - generic [ref=e664]: ₹36,999
+                - generic [ref=e666]: 35% off
+            - img [ref=e669] [cursor=pointer]
+          - generic [ref=e673]:
+            - link "Samsung Galaxy S24 5G Snapdragon (Cobalt Violet, 128 GB)" [ref=e674] [cursor=pointer]:
+              - /url: /samsung-galaxy-s24-5g-snapdragon-cobalt-violet-128-gb/p/itm994d8dcac3256?pid=MOBHDVFKTRZHMETK&lid=LSTMOBHDVFKTRZHMETKIJ2HY7&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBHDVFKTRZHMETK&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_2_21.productCard.PMU_V2_Samsung%2BGalaxy%2BS24%2B5G%2BSnapdragon%2B%2528Cobalt%2BViolet%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDVFKTRZHMETK_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHDVFKTRZHMETK
+              - img "Samsung Galaxy S24 5G Snapdragon (Cobalt Violet, 128 GB)" [ref=e678] [cursor=pointer]
+            - generic [ref=e679]:
+              - link "Samsung Galaxy S24 5G Snapdragon (Cobalt Violet, 128 GB)" [ref=e681] [cursor=pointer]:
+                - /url: /samsung-galaxy-s24-5g-snapdragon-cobalt-violet-128-gb/p/itm994d8dcac3256?pid=MOBHDVFKTRZHMETK&lid=LSTMOBHDVFKTRZHMETKIJ2HY7&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBHDVFKTRZHMETK&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_2_21.productCard.PMU_V2_Samsung%2BGalaxy%2BS24%2B5G%2BSnapdragon%2B%2528Cobalt%2BViolet%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDVFKTRZHMETK_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHDVFKTRZHMETK
+              - generic [ref=e682]:
+                - generic [ref=e684]:
+                  - text: "4.6"
+                  - img [ref=e685]
+                - generic [ref=e686]: (33,651)
+              - generic [ref=e688]:
+                - generic [ref=e689]: ₹64,999
+                - generic [ref=e690]: ₹74,999
+                - generic [ref=e692]: 13% off
+            - img [ref=e695] [cursor=pointer]
+          - generic [ref=e699]:
+            - link "Samsung Galaxy F06 5G (Bahama Blue, 128 GB)" [ref=e700] [cursor=pointer]:
+              - /url: /samsung-galaxy-f06-5g-bahama-blue-128-gb/p/itm58189fada62cb?pid=MOBH9AS47XHFRMJY&lid=LSTMOBH9AS47XHFRMJYWI8CRI&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBH9AS47XHFRMJY&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_3_21.productCard.PMU_V2_Samsung%2BGalaxy%2BF06%2B5G%2B%2528Bahama%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBH9AS47XHFRMJY_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH9AS47XHFRMJY
+              - img "Samsung Galaxy F06 5G (Bahama Blue, 128 GB)" [ref=e704] [cursor=pointer]
+            - generic [ref=e705]:
+              - link "Samsung Galaxy F06 5G (Bahama Blue, 128 GB)" [ref=e707] [cursor=pointer]:
+                - /url: /samsung-galaxy-f06-5g-bahama-blue-128-gb/p/itm58189fada62cb?pid=MOBH9AS47XHFRMJY&lid=LSTMOBH9AS47XHFRMJYWI8CRI&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBH9AS47XHFRMJY&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_3_21.productCard.PMU_V2_Samsung%2BGalaxy%2BF06%2B5G%2B%2528Bahama%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBH9AS47XHFRMJY_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH9AS47XHFRMJY
+              - generic [ref=e708]:
+                - generic [ref=e710]:
+                  - text: "4.1"
+                  - img [ref=e711]
+                - generic [ref=e712]: (27,108)
+              - generic [ref=e714]:
+                - generic [ref=e715]: ₹9,999
+                - generic [ref=e716]: ₹13,999
+                - generic [ref=e718]: 28% off
+            - img [ref=e721] [cursor=pointer]
+          - generic [ref=e725]:
+            - link "Samsung Galaxy A35 5G (Awesome Iceblue, 128 GB)" [ref=e726] [cursor=pointer]:
+              - /url: /samsung-galaxy-a35-5g-awesome-iceblue-128-gb/p/itm9684d2fe9201e?pid=MOBGYT2HEYWFCG8Q&lid=LSTMOBGYT2HEYWFCG8QSW6D6Y&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBGYT2HEYWFCG8Q&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_4_21.productCard.PMU_V2_Samsung%2BGalaxy%2BA35%2B5G%2B%2528Awesome%2BIceblue%252C%2B128%2BGB%2529_mobile-phones-store_MOBGYT2HEYWFCG8Q_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBGYT2HEYWFCG8Q
+              - img "Samsung Galaxy A35 5G (Awesome Iceblue, 128 GB)" [ref=e730] [cursor=pointer]
+            - generic [ref=e731]:
+              - link "Samsung Galaxy A35 5G (Awesome Iceblue, 128 GB)" [ref=e733] [cursor=pointer]:
+                - /url: /samsung-galaxy-a35-5g-awesome-iceblue-128-gb/p/itm9684d2fe9201e?pid=MOBGYT2HEYWFCG8Q&lid=LSTMOBGYT2HEYWFCG8QSW6D6Y&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBGYT2HEYWFCG8Q&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_4_21.productCard.PMU_V2_Samsung%2BGalaxy%2BA35%2B5G%2B%2528Awesome%2BIceblue%252C%2B128%2BGB%2529_mobile-phones-store_MOBGYT2HEYWFCG8Q_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBGYT2HEYWFCG8Q
+              - generic [ref=e734]:
+                - generic [ref=e736]:
+                  - text: "4.4"
+                  - img [ref=e737]
+                - generic [ref=e738]: (43,285)
+              - generic [ref=e740]:
+                - generic [ref=e741]: ₹21,999
+                - generic [ref=e742]: ₹33,999
+                - generic [ref=e744]: 35% off
+            - img [ref=e747] [cursor=pointer]
+          - generic [ref=e751]:
+            - link "Samsung Galaxy S24 5G Snapdragon (Marble Gray, 256 GB)" [ref=e752] [cursor=pointer]:
+              - /url: /samsung-galaxy-s24-5g-snapdragon-marble-gray-256-gb/p/itmc60e0c4fb63b7?pid=MOBHDVFKAWDVHJTU&lid=LSTMOBHDVFKAWDVHJTUK7PT9L&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBHDVFKAWDVHJTU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_5_21.productCard.PMU_V2_Samsung%2BGalaxy%2BS24%2B5G%2BSnapdragon%2B%2528Marble%2BGray%252C%2B256%2BGB%2529_mobile-phones-store_MOBHDVFKAWDVHJTU_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHDVFKAWDVHJTU
+              - img "Samsung Galaxy S24 5G Snapdragon (Marble Gray, 256 GB)" [ref=e756] [cursor=pointer]
+            - generic [ref=e757]:
+              - link "Samsung Galaxy S24 5G Snapdragon (Marble Gray, 256 GB)" [ref=e759] [cursor=pointer]:
+                - /url: /samsung-galaxy-s24-5g-snapdragon-marble-gray-256-gb/p/itmc60e0c4fb63b7?pid=MOBHDVFKAWDVHJTU&lid=LSTMOBHDVFKAWDVHJTUK7PT9L&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBHDVFKAWDVHJTU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_5_21.productCard.PMU_V2_Samsung%2BGalaxy%2BS24%2B5G%2BSnapdragon%2B%2528Marble%2BGray%252C%2B256%2BGB%2529_mobile-phones-store_MOBHDVFKAWDVHJTU_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHDVFKAWDVHJTU
+              - generic [ref=e760]:
+                - generic [ref=e762]:
+                  - text: "4.6"
+                  - img [ref=e763]
+                - generic [ref=e764]: (33,651)
+              - generic [ref=e766]:
+                - generic [ref=e767]: ₹70,999
+                - generic [ref=e768]: ₹79,999
+                - generic [ref=e770]: 11% off
+            - img [ref=e773] [cursor=pointer]
+          - generic [ref=e777]:
+            - link "Samsung Galaxy F06 5G (Bahama Blue, 64 GB)" [ref=e778] [cursor=pointer]:
+              - /url: /samsung-galaxy-f06-5g-bahama-blue-64-gb/p/itma2920c68b7fc8?pid=MOBHBF5JDCSG2TVD&lid=LSTMOBHBF5JDCSG2TVDYJZYLX&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBHBF5JDCSG2TVD&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_6_21.productCard.PMU_V2_Samsung%2BGalaxy%2BF06%2B5G%2B%2528Bahama%2BBlue%252C%2B64%2BGB%2529_mobile-phones-store_MOBHBF5JDCSG2TVD_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHBF5JDCSG2TVD
+              - img "Samsung Galaxy F06 5G (Bahama Blue, 64 GB)" [ref=e782] [cursor=pointer]
+            - generic [ref=e783]:
+              - link "Samsung Galaxy F06 5G (Bahama Blue, 64 GB)" [ref=e785] [cursor=pointer]:
+                - /url: /samsung-galaxy-f06-5g-bahama-blue-64-gb/p/itma2920c68b7fc8?pid=MOBHBF5JDCSG2TVD&lid=LSTMOBHBF5JDCSG2TVDYJZYLX&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_21_42OTAAY8KIGZ_MC.MOBHBF5JDCSG2TVD&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Samsung%2Bsmartphones_6_21.productCard.PMU_V2_Samsung%2BGalaxy%2BF06%2B5G%2B%2528Bahama%2BBlue%252C%2B64%2BGB%2529_mobile-phones-store_MOBHBF5JDCSG2TVD_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Samsung%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHBF5JDCSG2TVD
+              - generic [ref=e786]:
+                - generic [ref=e788]:
+                  - text: "4.1"
+                  - img [ref=e789]
+                - generic [ref=e790]: (27,108)
+              - generic [ref=e792]:
+                - generic [ref=e793]: ₹8,999
+                - generic [ref=e794]: ₹12,499
+                - generic [ref=e796]: 28% off
+            - img [ref=e799] [cursor=pointer]
+        - img [ref=e802] [cursor=pointer]
+        - img [ref=e805] [cursor=pointer]
+    - generic [ref=e808]:
+      - generic [ref=e809]:
+        - heading "Vivo smartphones" [level=2] [ref=e811]
+        - link "VIEW ALL" [ref=e813] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3Dvivo&param=1811&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlZpdm8gc21hcnRwaG9uZXMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19&bu=MOBILE&wid=22.productCard.PMU_V2_20
+          - generic [ref=e814] [cursor=pointer]: VIEW ALL
+      - generic [ref=e817]:
+        - generic [ref=e819]:
+          - generic [ref=e822]:
+            - link "vivo T4x 5G (Glacial Teal, 128 GB)" [ref=e823] [cursor=pointer]:
+              - /url: /vivo-t4x-5g-glacial-teal-128-gb/p/itm017656bdd097b?pid=MOBHFEWD3TGGW63X&lid=LSTMOBHFEWD3TGGW63XLBXC2N&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHFEWD3TGGW63X&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_1_22.productCard.PMU_V2_vivo%2BT4x%2B5G%2B%2528Glacial%2BTeal%252C%2B128%2BGB%2529_mobile-phones-store_MOBHFEWD3TGGW63X_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHFEWD3TGGW63X
+              - img "vivo T4x 5G (Glacial Teal, 128 GB)" [ref=e827] [cursor=pointer]
+            - generic [ref=e828]:
+              - link "vivo T4x 5G (Glacial Teal, 128 GB)" [ref=e830] [cursor=pointer]:
+                - /url: /vivo-t4x-5g-glacial-teal-128-gb/p/itm017656bdd097b?pid=MOBHFEWD3TGGW63X&lid=LSTMOBHFEWD3TGGW63XLBXC2N&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHFEWD3TGGW63X&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_1_22.productCard.PMU_V2_vivo%2BT4x%2B5G%2B%2528Glacial%2BTeal%252C%2B128%2BGB%2529_mobile-phones-store_MOBHFEWD3TGGW63X_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHFEWD3TGGW63X
+              - generic [ref=e831]:
+                - generic [ref=e833]:
+                  - text: "4.4"
+                  - img [ref=e834]
+                - generic [ref=e835]: (1,49,496)
+              - generic [ref=e837]:
+                - generic [ref=e838]: ₹13,499
+                - generic [ref=e839]: ₹17,999
+                - generic [ref=e841]: 25% off
+            - img [ref=e844] [cursor=pointer]
+          - generic [ref=e848]:
+            - link "vivo T4 5G (Phantom Grey, 128 GB)" [ref=e849] [cursor=pointer]:
+              - /url: /vivo-t4-5g-phantom-grey-128-gb/p/itmc2634fd4daeb9?pid=MOBHATXZS3WN8FZ2&lid=LSTMOBHATXZS3WN8FZ2QVICHA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHATXZS3WN8FZ2&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_2_22.productCard.PMU_V2_vivo%2BT4%2B5G%2B%2528Phantom%2BGrey%252C%2B128%2BGB%2529_mobile-phones-store_MOBHATXZS3WN8FZ2_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHATXZS3WN8FZ2
+              - img "vivo T4 5G (Phantom Grey, 128 GB)" [ref=e853] [cursor=pointer]
+            - generic [ref=e854]:
+              - link "vivo T4 5G (Phantom Grey, 128 GB)" [ref=e856] [cursor=pointer]:
+                - /url: /vivo-t4-5g-phantom-grey-128-gb/p/itmc2634fd4daeb9?pid=MOBHATXZS3WN8FZ2&lid=LSTMOBHATXZS3WN8FZ2QVICHA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHATXZS3WN8FZ2&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_2_22.productCard.PMU_V2_vivo%2BT4%2B5G%2B%2528Phantom%2BGrey%252C%2B128%2BGB%2529_mobile-phones-store_MOBHATXZS3WN8FZ2_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHATXZS3WN8FZ2
+              - generic [ref=e857]:
+                - generic [ref=e859]:
+                  - text: "4.5"
+                  - img [ref=e860]
+                - generic [ref=e861]: (65,746)
+              - generic [ref=e863]:
+                - generic [ref=e864]: ₹20,999
+                - generic [ref=e865]: ₹25,999
+                - generic [ref=e867]: 19% off
+            - img [ref=e870] [cursor=pointer]
+          - generic [ref=e874]:
+            - link "vivo T4 Lite 5G Charger in the Box (Prism Blue, 128 GB)" [ref=e875] [cursor=pointer]:
+              - /url: /vivo-t4-lite-5g-charger-box-prism-blue-128-gb/p/itm9886d6e522c4b?pid=MOBHDY9FCZV9HPM9&lid=LSTMOBHDY9FCZV9HPM9WHT3DR&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHDY9FCZV9HPM9&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_3_22.productCard.PMU_V2_vivo%2BT4%2BLite%2B5G%2BCharger%2Bin%2Bthe%2BBox%2B%2528Prism%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDY9FCZV9HPM9_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHDY9FCZV9HPM9
+              - img "vivo T4 Lite 5G Charger in the Box (Prism Blue, 128 GB)" [ref=e879] [cursor=pointer]
+            - generic [ref=e880]:
+              - link "vivo T4 Lite 5G Charger in the Box (Prism Blue, 128 GB)" [ref=e882] [cursor=pointer]:
+                - /url: /vivo-t4-lite-5g-charger-box-prism-blue-128-gb/p/itm9886d6e522c4b?pid=MOBHDY9FCZV9HPM9&lid=LSTMOBHDY9FCZV9HPM9WHT3DR&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHDY9FCZV9HPM9&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_3_22.productCard.PMU_V2_vivo%2BT4%2BLite%2B5G%2BCharger%2Bin%2Bthe%2BBox%2B%2528Prism%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDY9FCZV9HPM9_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHDY9FCZV9HPM9
+              - generic [ref=e883]:
+                - generic [ref=e885]:
+                  - text: "4.4"
+                  - img [ref=e886]
+                - generic [ref=e887]: (26,612)
+              - generic [ref=e889]:
+                - generic [ref=e890]: ₹9,999
+                - generic [ref=e891]: ₹13,999
+                - generic [ref=e893]: 28% off
+            - img [ref=e896] [cursor=pointer]
+          - generic [ref=e900]:
+            - link "vivo T4 Lite 5G Charger in the Box (Titanium Gold, 256 GB)" [ref=e901] [cursor=pointer]:
+              - /url: /vivo-t4-lite-5g-charger-box-titanium-gold-256-gb/p/itm9886d6e522c4b?pid=MOBHDY9FNTHSYQCV&lid=LSTMOBHDY9FNTHSYQCVKD0GFP&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHDY9FNTHSYQCV&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_4_22.productCard.PMU_V2_vivo%2BT4%2BLite%2B5G%2BCharger%2Bin%2Bthe%2BBox%2B%2528Titanium%2BGold%252C%2B256%2BGB%2529_mobile-phones-store_MOBHDY9FNTHSYQCV_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHDY9FNTHSYQCV
+              - img "vivo T4 Lite 5G Charger in the Box (Titanium Gold, 256 GB)" [ref=e905] [cursor=pointer]
+            - generic [ref=e906]:
+              - link "vivo T4 Lite 5G Charger in the Box (Titanium Gold, 256 GB)" [ref=e908] [cursor=pointer]:
+                - /url: /vivo-t4-lite-5g-charger-box-titanium-gold-256-gb/p/itm9886d6e522c4b?pid=MOBHDY9FNTHSYQCV&lid=LSTMOBHDY9FNTHSYQCVKD0GFP&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHDY9FNTHSYQCV&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_4_22.productCard.PMU_V2_vivo%2BT4%2BLite%2B5G%2BCharger%2Bin%2Bthe%2BBox%2B%2528Titanium%2BGold%252C%2B256%2BGB%2529_mobile-phones-store_MOBHDY9FNTHSYQCV_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHDY9FNTHSYQCV
+              - generic [ref=e909]:
+                - generic [ref=e911]:
+                  - text: "4.3"
+                  - img [ref=e912]
+                - generic [ref=e913]: (11,733)
+              - generic [ref=e915]:
+                - generic [ref=e916]: ₹12,999
+                - generic [ref=e917]: ₹16,999
+                - generic [ref=e919]: 23% off
+            - img [ref=e922] [cursor=pointer]
+          - generic [ref=e926]:
+            - link "vivo T4 5G (Emerald Blaze, 256 GB)" [ref=e927] [cursor=pointer]:
+              - /url: /vivo-t4-5g-emerald-blaze-256-gb/p/itmc2634fd4daeb9?pid=MOBHATXZRTQ465X9&lid=LSTMOBHATXZRTQ465X9GYZRWI&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHATXZRTQ465X9&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_5_22.productCard.PMU_V2_vivo%2BT4%2B5G%2B%2528Emerald%2BBlaze%252C%2B256%2BGB%2529_mobile-phones-store_MOBHATXZRTQ465X9_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHATXZRTQ465X9
+              - img "vivo T4 5G (Emerald Blaze, 256 GB)" [ref=e931] [cursor=pointer]
+            - generic [ref=e932]:
+              - link "vivo T4 5G (Emerald Blaze, 256 GB)" [ref=e934] [cursor=pointer]:
+                - /url: /vivo-t4-5g-emerald-blaze-256-gb/p/itmc2634fd4daeb9?pid=MOBHATXZRTQ465X9&lid=LSTMOBHATXZRTQ465X9GYZRWI&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBHATXZRTQ465X9&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_5_22.productCard.PMU_V2_vivo%2BT4%2B5G%2B%2528Emerald%2BBlaze%252C%2B256%2BGB%2529_mobile-phones-store_MOBHATXZRTQ465X9_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHATXZRTQ465X9
+              - generic [ref=e935]:
+                - generic [ref=e937]:
+                  - text: "4.5"
+                  - img [ref=e938]
+                - generic [ref=e939]: (65,746)
+              - generic [ref=e941]:
+                - generic [ref=e942]: ₹22,999
+                - generic [ref=e943]: ₹27,999
+                - generic [ref=e945]: 17% off
+            - img [ref=e948] [cursor=pointer]
+          - generic [ref=e952]:
+            - link "vivo T4x 5G (Pronto Purple, 128 GB)" [ref=e953] [cursor=pointer]:
+              - /url: /vivo-t4x-5g-pronto-purple-128-gb/p/itm017656bdd097b?pid=MOBH9JUSZFBNVDXM&lid=LSTMOBH9JUSZFBNVDXMQY4SVC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBH9JUSZFBNVDXM&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_6_22.productCard.PMU_V2_vivo%2BT4x%2B5G%2B%2528Pronto%2BPurple%252C%2B128%2BGB%2529_mobile-phones-store_MOBH9JUSZFBNVDXM_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBH9JUSZFBNVDXM
+              - img "vivo T4x 5G (Pronto Purple, 128 GB)" [ref=e957] [cursor=pointer]
+            - generic [ref=e958]:
+              - link "vivo T4x 5G (Pronto Purple, 128 GB)" [ref=e960] [cursor=pointer]:
+                - /url: /vivo-t4x-5g-pronto-purple-128-gb/p/itm017656bdd097b?pid=MOBH9JUSZFBNVDXM&lid=LSTMOBH9JUSZFBNVDXMQY4SVC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_22_EPL4PODYDFZ5_MC.MOBH9JUSZFBNVDXM&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Vivo%2Bsmartphones_6_22.productCard.PMU_V2_vivo%2BT4x%2B5G%2B%2528Pronto%2BPurple%252C%2B128%2BGB%2529_mobile-phones-store_MOBH9JUSZFBNVDXM_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Vivo%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBH9JUSZFBNVDXM
+              - generic [ref=e961]:
+                - generic [ref=e963]:
+                  - text: "4.4"
+                  - img [ref=e964]
+                - generic [ref=e965]: (1,49,496)
+              - generic [ref=e967]:
+                - generic [ref=e968]: ₹13,499
+                - generic [ref=e969]: ₹17,999
+                - generic [ref=e971]: 25% off
+            - img [ref=e974] [cursor=pointer]
+        - img [ref=e977] [cursor=pointer]
+        - img [ref=e980] [cursor=pointer]
+    - generic [ref=e983]:
+      - generic [ref=e984]:
+        - heading "Realme smartphones" [level=2] [ref=e986]
+        - link "VIEW ALL" [ref=e988] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3DRealme&param=1112&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlJlYWxtZSBzbWFydHBob25lcyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D&bu=MOBILE&wid=23.productCard.PMU_V2_21
+          - generic [ref=e989] [cursor=pointer]: VIEW ALL
+      - generic [ref=e992]:
+        - generic [ref=e994]:
+          - generic [ref=e997]:
+            - link "realme 15T 5G (Flowing Silver, 128 GB)" [ref=e998] [cursor=pointer]:
+              - /url: /realme-15t-5g-flowing-silver-128-gb/p/itm3f28d98da183c?pid=MOBHF57JJMC4PF7U&lid=LSTMOBHF57JJMC4PF7UPXAOHA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHF57JJMC4PF7U&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_1_23.productCard.PMU_V2_realme%2B15T%2B5G%2B%2528Flowing%2BSilver%252C%2B128%2BGB%2529_mobile-phones-store_MOBHF57JJMC4PF7U_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHF57JJMC4PF7U
+              - img "realme 15T 5G (Flowing Silver, 128 GB)" [ref=e1002] [cursor=pointer]
+            - generic [ref=e1003]:
+              - link "realme 15T 5G (Flowing Silver, 128 GB)" [ref=e1005] [cursor=pointer]:
+                - /url: /realme-15t-5g-flowing-silver-128-gb/p/itm3f28d98da183c?pid=MOBHF57JJMC4PF7U&lid=LSTMOBHF57JJMC4PF7UPXAOHA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHF57JJMC4PF7U&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_1_23.productCard.PMU_V2_realme%2B15T%2B5G%2B%2528Flowing%2BSilver%252C%2B128%2BGB%2529_mobile-phones-store_MOBHF57JJMC4PF7U_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHF57JJMC4PF7U
+              - generic [ref=e1006]:
+                - generic [ref=e1008]:
+                  - text: "4.3"
+                  - img [ref=e1009]
+                - generic [ref=e1010]: (1,930)
+              - generic [ref=e1012]:
+                - generic [ref=e1013]: ₹20,999
+                - generic [ref=e1014]: ₹22,999
+                - generic [ref=e1016]: 8% off
+            - img [ref=e1019] [cursor=pointer]
+          - generic [ref=e1023]:
+            - link "realme P4 5G (Steel Grey, 128 GB)" [ref=e1024] [cursor=pointer]:
+              - /url: /realme-p4-5g-steel-grey-128-gb/p/itmf836e6de035a5?pid=MOBHERXF2RUHQMXE&lid=LSTMOBHERXF2RUHQMXERDGMNE&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHERXF2RUHQMXE&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_2_23.productCard.PMU_V2_realme%2BP4%2B5G%2B%2528Steel%2BGrey%252C%2B128%2BGB%2529_mobile-phones-store_MOBHERXF2RUHQMXE_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHERXF2RUHQMXE
+              - img "realme P4 5G (Steel Grey, 128 GB)" [ref=e1028] [cursor=pointer]
+            - generic [ref=e1029]:
+              - link "realme P4 5G (Steel Grey, 128 GB)" [ref=e1031] [cursor=pointer]:
+                - /url: /realme-p4-5g-steel-grey-128-gb/p/itmf836e6de035a5?pid=MOBHERXF2RUHQMXE&lid=LSTMOBHERXF2RUHQMXERDGMNE&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHERXF2RUHQMXE&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_2_23.productCard.PMU_V2_realme%2BP4%2B5G%2B%2528Steel%2BGrey%252C%2B128%2BGB%2529_mobile-phones-store_MOBHERXF2RUHQMXE_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHERXF2RUHQMXE
+              - generic [ref=e1032]:
+                - generic [ref=e1034]:
+                  - text: "4.4"
+                  - img [ref=e1035]
+                - generic [ref=e1036]: (7,751)
+              - generic [ref=e1038]:
+                - generic [ref=e1039]: ₹18,499
+                - generic [ref=e1040]: ₹20,999
+                - generic [ref=e1042]: 11% off
+            - img [ref=e1045] [cursor=pointer]
+          - generic [ref=e1049]:
+            - link "realme 15x 5G (Maroon Red, 128 GB)" [ref=e1050] [cursor=pointer]:
+              - /url: /realme-15x-5g-maroon-red-128-gb/p/itmcf22f2a57724f?pid=MOBHFW57NZJHJUP4&lid=LSTMOBHFW57NZJHJUP4ZSO0GC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHFW57NZJHJUP4&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_3_23.productCard.PMU_V2_realme%2B15x%2B5G%2B%2528Maroon%2BRed%252C%2B128%2BGB%2529_mobile-phones-store_MOBHFW57NZJHJUP4_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHFW57NZJHJUP4
+              - img "realme 15x 5G (Maroon Red, 128 GB)" [ref=e1054] [cursor=pointer]
+            - generic [ref=e1055]:
+              - link "realme 15x 5G (Maroon Red, 128 GB)" [ref=e1057] [cursor=pointer]:
+                - /url: /realme-15x-5g-maroon-red-128-gb/p/itmcf22f2a57724f?pid=MOBHFW57NZJHJUP4&lid=LSTMOBHFW57NZJHJUP4ZSO0GC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHFW57NZJHJUP4&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_3_23.productCard.PMU_V2_realme%2B15x%2B5G%2B%2528Maroon%2BRed%252C%2B128%2BGB%2529_mobile-phones-store_MOBHFW57NZJHJUP4_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHFW57NZJHJUP4
+              - generic [ref=e1058]:
+                - generic [ref=e1060]:
+                  - text: "4.3"
+                  - img [ref=e1061]
+                - generic [ref=e1062]: (63)
+              - generic [ref=e1064]:
+                - generic [ref=e1065]: ₹16,999
+                - generic [ref=e1066]: ₹18,999
+                - generic [ref=e1068]: 10% off
+            - img [ref=e1071] [cursor=pointer]
+          - generic [ref=e1075]:
+            - link "realme P4 Pro 5G (Birch Wood, 128 GB)" [ref=e1076] [cursor=pointer]:
+              - /url: /realme-p4-pro-5g-birch-wood-128-gb/p/itme41a54752cc21?pid=MOBHERXKZCGAA4QC&lid=LSTMOBHERXKZCGAA4QC8MGB6B&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHERXKZCGAA4QC&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_4_23.productCard.PMU_V2_realme%2BP4%2BPro%2B5G%2B%2528Birch%2BWood%252C%2B128%2BGB%2529_mobile-phones-store_MOBHERXKZCGAA4QC_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHERXKZCGAA4QC
+              - img "realme P4 Pro 5G (Birch Wood, 128 GB)" [ref=e1080] [cursor=pointer]
+            - generic [ref=e1081]:
+              - link "realme P4 Pro 5G (Birch Wood, 128 GB)" [ref=e1083] [cursor=pointer]:
+                - /url: /realme-p4-pro-5g-birch-wood-128-gb/p/itme41a54752cc21?pid=MOBHERXKZCGAA4QC&lid=LSTMOBHERXKZCGAA4QC8MGB6B&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHERXKZCGAA4QC&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_4_23.productCard.PMU_V2_realme%2BP4%2BPro%2B5G%2B%2528Birch%2BWood%252C%2B128%2BGB%2529_mobile-phones-store_MOBHERXKZCGAA4QC_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHERXKZCGAA4QC
+              - generic [ref=e1084]:
+                - generic [ref=e1086]:
+                  - text: "4.4"
+                  - img [ref=e1087]
+                - generic [ref=e1088]: (7,611)
+              - generic [ref=e1090]:
+                - generic [ref=e1091]: ₹24,999
+                - generic [ref=e1092]: ₹28,999
+                - generic [ref=e1094]: 13% off
+            - img [ref=e1097] [cursor=pointer]
+          - generic [ref=e1101]:
+            - link "realme C71 (Sea Blue, 128 GB)" [ref=e1102] [cursor=pointer]:
+              - /url: /realme-c71-sea-blue-128-gb/p/itm920c5c8761871?pid=MOBHDFVJGDDJ2MAX&lid=LSTMOBHDFVJGDDJ2MAX9EHA4E&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHDFVJGDDJ2MAX&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_5_23.productCard.PMU_V2_realme%2BC71%2B%2528Sea%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDFVJGDDJ2MAX_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHDFVJGDDJ2MAX
+              - img "realme C71 (Sea Blue, 128 GB)" [ref=e1106] [cursor=pointer]
+            - generic [ref=e1107]:
+              - link "realme C71 (Sea Blue, 128 GB)" [ref=e1109] [cursor=pointer]:
+                - /url: /realme-c71-sea-blue-128-gb/p/itm920c5c8761871?pid=MOBHDFVJGDDJ2MAX&lid=LSTMOBHDFVJGDDJ2MAX9EHA4E&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHDFVJGDDJ2MAX&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_5_23.productCard.PMU_V2_realme%2BC71%2B%2528Sea%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDFVJGDDJ2MAX_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHDFVJGDDJ2MAX
+              - generic [ref=e1110]:
+                - generic [ref=e1112]:
+                  - text: "4.2"
+                  - img [ref=e1113]
+                - generic [ref=e1114]: (3,027)
+              - generic [ref=e1116]:
+                - generic [ref=e1117]: ₹8,699
+                - generic [ref=e1118]: ₹10,999
+                - generic [ref=e1120]: 20% off
+            - img [ref=e1123] [cursor=pointer]
+          - generic [ref=e1127]:
+            - link "realme 15x 5G (Marine Blue, 128 GB)" [ref=e1128] [cursor=pointer]:
+              - /url: /realme-15x-5g-marine-blue-128-gb/p/itmcf22f2a57724f?pid=MOBHFW57GWCMDERJ&lid=LSTMOBHFW57GWCMDERJFM8OCP&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHFW57GWCMDERJ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_6_23.productCard.PMU_V2_realme%2B15x%2B5G%2B%2528Marine%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHFW57GWCMDERJ_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHFW57GWCMDERJ
+              - img "realme 15x 5G (Marine Blue, 128 GB)" [ref=e1132] [cursor=pointer]
+            - generic [ref=e1133]:
+              - link "realme 15x 5G (Marine Blue, 128 GB)" [ref=e1135] [cursor=pointer]:
+                - /url: /realme-15x-5g-marine-blue-128-gb/p/itmcf22f2a57724f?pid=MOBHFW57GWCMDERJ&lid=LSTMOBHFW57GWCMDERJFM8OCP&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_23_VKQAC8JJSL3T_MC.MOBHFW57GWCMDERJ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Realme%2Bsmartphones_6_23.productCard.PMU_V2_realme%2B15x%2B5G%2B%2528Marine%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHFW57GWCMDERJ_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Realme%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHFW57GWCMDERJ
+              - generic [ref=e1136]:
+                - generic [ref=e1138]:
+                  - text: "4.3"
+                  - img [ref=e1139]
+                - generic [ref=e1140]: (63)
+              - generic [ref=e1142]:
+                - generic [ref=e1143]: ₹16,999
+                - generic [ref=e1144]: ₹18,999
+                - generic [ref=e1146]: 10% off
+            - img [ref=e1149] [cursor=pointer]
+        - img [ref=e1152] [cursor=pointer]
+        - img [ref=e1155] [cursor=pointer]
+    - generic [ref=e1158]:
+      - generic [ref=e1159]:
+        - heading "Oppo smartphones" [level=2] [ref=e1161]
+        - link "VIEW ALL" [ref=e1163] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3DOPPO&param=1001&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIk9wcG8gc21hcnRwaG9uZXMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19&bu=MOBILE&wid=24.productCard.PMU_V2_22
+          - generic [ref=e1164] [cursor=pointer]: VIEW ALL
+      - generic [ref=e1167]:
+        - generic [ref=e1169]:
+          - generic [ref=e1172]:
+            - link "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Breeze Blue, 128 GB)" [ref=e1173] [cursor=pointer]:
+              - /url: /oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-breeze-blue-128-gb/p/itm62b2e62fbb43e?pid=MOBHF523JZJSVZWU&lid=LSTMOBHF523JZJSVZWUHAHGHY&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHF523JZJSVZWU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_1_24.productCard.PMU_V2_OPPO%2BK13x%2B5G%2B6000mAh%2Band%2B45W%2BSUPERVOOC%2BCharger%2B%2526%2BAI%2B%2528Breeze%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHF523JZJSVZWU_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHF523JZJSVZWU
+              - img "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Breeze Blue, 128 GB)" [ref=e1177] [cursor=pointer]
+            - generic [ref=e1178]:
+              - link "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Breeze Blue,..." [ref=e1180] [cursor=pointer]:
+                - /url: /oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-breeze-blue-128-gb/p/itm62b2e62fbb43e?pid=MOBHF523JZJSVZWU&lid=LSTMOBHF523JZJSVZWUHAHGHY&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHF523JZJSVZWU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_1_24.productCard.PMU_V2_OPPO%2BK13x%2B5G%2B6000mAh%2Band%2B45W%2BSUPERVOOC%2BCharger%2B%2526%2BAI%2B%2528Breeze%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHF523JZJSVZWU_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHF523JZJSVZWU
+              - generic [ref=e1181]:
+                - generic [ref=e1183]:
+                  - text: "4.5"
+                  - img [ref=e1184]
+                - generic [ref=e1185]: (47,734)
+              - generic [ref=e1187]:
+                - generic [ref=e1188]: ₹12,999
+                - generic [ref=e1189]: ₹16,999
+                - generic [ref=e1191]: 23% off
+            - img [ref=e1194] [cursor=pointer]
+          - generic [ref=e1198]:
+            - link "OPPO K13 Turbo 5G (Purple Phantom, 256 GB)" [ref=e1199] [cursor=pointer]:
+              - /url: /oppo-k13-turbo-5g-purple-phantom-256-gb/p/itm3692362cd3df3?pid=MOBHEP9WP6PVXMEM&lid=LSTMOBHEP9WP6PVXMEMCSD74C&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHEP9WP6PVXMEM&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_2_24.productCard.PMU_V2_OPPO%2BK13%2BTurbo%2B5G%2B%2528Purple%2BPhantom%252C%2B256%2BGB%2529_mobile-phones-store_MOBHEP9WP6PVXMEM_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHEP9WP6PVXMEM
+              - img "OPPO K13 Turbo 5G (Purple Phantom, 256 GB)" [ref=e1203] [cursor=pointer]
+            - generic [ref=e1204]:
+              - link "OPPO K13 Turbo 5G (Purple Phantom, 256 GB)" [ref=e1206] [cursor=pointer]:
+                - /url: /oppo-k13-turbo-5g-purple-phantom-256-gb/p/itm3692362cd3df3?pid=MOBHEP9WP6PVXMEM&lid=LSTMOBHEP9WP6PVXMEMCSD74C&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHEP9WP6PVXMEM&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_2_24.productCard.PMU_V2_OPPO%2BK13%2BTurbo%2B5G%2B%2528Purple%2BPhantom%252C%2B256%2BGB%2529_mobile-phones-store_MOBHEP9WP6PVXMEM_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHEP9WP6PVXMEM
+              - generic [ref=e1207]:
+                - generic [ref=e1209]:
+                  - text: "4.6"
+                  - img [ref=e1210]
+                - generic [ref=e1211]: (2,482)
+              - generic [ref=e1213]:
+                - generic [ref=e1214]: ₹29,999
+                - generic [ref=e1215]: ₹35,999
+                - generic [ref=e1217]: 16% off
+            - img [ref=e1220] [cursor=pointer]
+          - generic [ref=e1224]:
+            - link "OPPO K13 Turbo 5G (White Knight, 128 GB)" [ref=e1225] [cursor=pointer]:
+              - /url: /oppo-k13-turbo-5g-white-knight-128-gb/p/itm3692362cd3df3?pid=MOBHEP9WZVESSHVP&lid=LSTMOBHEP9WZVESSHVPTTJMZB&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHEP9WZVESSHVP&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_3_24.productCard.PMU_V2_OPPO%2BK13%2BTurbo%2B5G%2B%2528White%2BKnight%252C%2B128%2BGB%2529_mobile-phones-store_MOBHEP9WZVESSHVP_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHEP9WZVESSHVP
+              - img "OPPO K13 Turbo 5G (White Knight, 128 GB)" [ref=e1229] [cursor=pointer]
+            - generic [ref=e1230]:
+              - link "OPPO K13 Turbo 5G (White Knight, 128 GB)" [ref=e1232] [cursor=pointer]:
+                - /url: /oppo-k13-turbo-5g-white-knight-128-gb/p/itm3692362cd3df3?pid=MOBHEP9WZVESSHVP&lid=LSTMOBHEP9WZVESSHVPTTJMZB&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHEP9WZVESSHVP&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_3_24.productCard.PMU_V2_OPPO%2BK13%2BTurbo%2B5G%2B%2528White%2BKnight%252C%2B128%2BGB%2529_mobile-phones-store_MOBHEP9WZVESSHVP_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHEP9WZVESSHVP
+              - generic [ref=e1233]:
+                - generic [ref=e1235]:
+                  - text: "4.6"
+                  - img [ref=e1236]
+                - generic [ref=e1237]: (2,482)
+              - generic [ref=e1239]:
+                - generic [ref=e1240]: ₹27,999
+                - generic [ref=e1241]: ₹33,999
+                - generic [ref=e1243]: 17% off
+            - img [ref=e1246] [cursor=pointer]
+          - generic [ref=e1250]:
+            - link "OPPO A3x 5G (Starlight White, 64 GB)" [ref=e1251] [cursor=pointer]:
+              - /url: /oppo-a3x-5g-starlight-white-64-gb/p/itmb2b7c683d72a8?pid=MOBH3YHWBFQ9CQAH&lid=LSTMOBH3YHWBFQ9CQAHVLZDGC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBH3YHWBFQ9CQAH&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_4_24.productCard.PMU_V2_OPPO%2BA3x%2B5G%2B%2528Starlight%2BWhite%252C%2B64%2BGB%2529_mobile-phones-store_MOBH3YHWBFQ9CQAH_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH3YHWBFQ9CQAH
+              - img "OPPO A3x 5G (Starlight White, 64 GB)" [ref=e1255] [cursor=pointer]
+            - generic [ref=e1256]:
+              - link "OPPO A3x 5G (Starlight White, 64 GB)" [ref=e1258] [cursor=pointer]:
+                - /url: /oppo-a3x-5g-starlight-white-64-gb/p/itmb2b7c683d72a8?pid=MOBH3YHWBFQ9CQAH&lid=LSTMOBH3YHWBFQ9CQAHVLZDGC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBH3YHWBFQ9CQAH&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_4_24.productCard.PMU_V2_OPPO%2BA3x%2B5G%2B%2528Starlight%2BWhite%252C%2B64%2BGB%2529_mobile-phones-store_MOBH3YHWBFQ9CQAH_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH3YHWBFQ9CQAH
+              - generic [ref=e1259]:
+                - generic [ref=e1261]:
+                  - text: "4.2"
+                  - img [ref=e1262]
+                - generic [ref=e1263]: (3,967)
+              - generic [ref=e1265]:
+                - generic [ref=e1266]: ₹9,829
+                - generic [ref=e1267]: ₹14,999
+                - generic [ref=e1269]: 34% off
+            - img [ref=e1272] [cursor=pointer]
+          - generic [ref=e1276]:
+            - link "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Sunset Peach, 128 GB)" [ref=e1277] [cursor=pointer]:
+              - /url: /oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-sunset-peach-128-gb/p/itm62b2e62fbb43e?pid=MOBHDY9PFEUDUVBH&lid=LSTMOBHDY9PFEUDUVBH9J1IMA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHDY9PFEUDUVBH&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_5_24.productCard.PMU_V2_OPPO%2BK13x%2B5G%2B6000mAh%2Band%2B45W%2BSUPERVOOC%2BCharger%2B%2526%2BAI%2B%2528Sunset%2BPeach%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDY9PFEUDUVBH_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHDY9PFEUDUVBH
+              - img "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Sunset Peach, 128 GB)" [ref=e1281] [cursor=pointer]
+            - generic [ref=e1282]:
+              - link "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Sunset Peach..." [ref=e1284] [cursor=pointer]:
+                - /url: /oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-sunset-peach-128-gb/p/itm62b2e62fbb43e?pid=MOBHDY9PFEUDUVBH&lid=LSTMOBHDY9PFEUDUVBH9J1IMA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHDY9PFEUDUVBH&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_5_24.productCard.PMU_V2_OPPO%2BK13x%2B5G%2B6000mAh%2Band%2B45W%2BSUPERVOOC%2BCharger%2B%2526%2BAI%2B%2528Sunset%2BPeach%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDY9PFEUDUVBH_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHDY9PFEUDUVBH
+              - generic [ref=e1285]:
+                - generic [ref=e1287]:
+                  - text: "4.5"
+                  - img [ref=e1288]
+                - generic [ref=e1289]: (12,635)
+              - generic [ref=e1291]:
+                - generic [ref=e1292]: ₹11,999
+                - generic [ref=e1293]: ₹15,999
+                - generic [ref=e1295]: 25% off
+            - img [ref=e1298] [cursor=pointer]
+          - generic [ref=e1302]:
+            - link "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Midnight Violet, 128 GB)" [ref=e1303] [cursor=pointer]:
+              - /url: /oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-midnight-violet-128-gb/p/itm62b2e62fbb43e?pid=MOBHDY9PMWDRYDAS&lid=LSTMOBHDY9PMWDRYDAS8RILF5&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHDY9PMWDRYDAS&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_6_24.productCard.PMU_V2_OPPO%2BK13x%2B5G%2B6000mAh%2Band%2B45W%2BSUPERVOOC%2BCharger%2B%2526%2BAI%2B%2528Midnight%2BViolet%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDY9PMWDRYDAS_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHDY9PMWDRYDAS
+              - img "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Midnight Violet, 128 GB)" [ref=e1307] [cursor=pointer]
+            - generic [ref=e1308]:
+              - link "OPPO K13x 5G 6000mAh and 45W SUPERVOOC Charger & AI (Midnight Vio..." [ref=e1310] [cursor=pointer]:
+                - /url: /oppo-k13x-5g-6000mah-45w-supervooc-charger-ai-midnight-violet-128-gb/p/itm62b2e62fbb43e?pid=MOBHDY9PMWDRYDAS&lid=LSTMOBHDY9PMWDRYDAS8RILF5&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_24_4K7UO67RB4TQ_MC.MOBHDY9PMWDRYDAS&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Oppo%2Bsmartphones_6_24.productCard.PMU_V2_OPPO%2BK13x%2B5G%2B6000mAh%2Band%2B45W%2BSUPERVOOC%2BCharger%2B%2526%2BAI%2B%2528Midnight%2BViolet%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDY9PMWDRYDAS_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Oppo%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHDY9PMWDRYDAS
+              - generic [ref=e1311]:
+                - generic [ref=e1313]:
+                  - text: "4.5"
+                  - img [ref=e1314]
+                - generic [ref=e1315]: (8,515)
+              - generic [ref=e1317]:
+                - generic [ref=e1318]: ₹14,999
+                - generic [ref=e1319]: ₹18,999
+                - generic [ref=e1321]: 21% off
+            - img [ref=e1324] [cursor=pointer]
+        - img [ref=e1327] [cursor=pointer]
+        - img [ref=e1330] [cursor=pointer]
+    - generic [ref=e1333]:
+      - generic [ref=e1334]:
+        - heading "Google smartphones" [level=2] [ref=e1336]
+        - link "VIEW ALL" [ref=e1338] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3DGoogle&param=16161&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIkdvb2dsZSBzbWFydHBob25lcyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D&bu=MOBILE&wid=25.productCard.PMU_V2_23
+          - generic [ref=e1339] [cursor=pointer]: VIEW ALL
+      - generic [ref=e1342]:
+        - generic [ref=e1344]:
+          - generic [ref=e1347]:
+            - link "Google Pixel 8a (Obsidian, 128 GB)" [ref=e1348] [cursor=pointer]:
+              - /url: /google-pixel-8a-obsidian-128-gb/p/itm5c791e407a330?pid=MOBGYQ2MNHZWXRNY&lid=LSTMOBGYQ2MNHZWXRNYGSN6LA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBGYQ2MNHZWXRNY&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_1_25.productCard.PMU_V2_Google%2BPixel%2B8a%2B%2528Obsidian%252C%2B128%2BGB%2529_mobile-phones-store_MOBGYQ2MNHZWXRNY_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBGYQ2MNHZWXRNY
+              - img "Google Pixel 8a (Obsidian, 128 GB)" [ref=e1352] [cursor=pointer]
+            - generic [ref=e1353]:
+              - link "Google Pixel 8a (Obsidian, 128 GB)" [ref=e1355] [cursor=pointer]:
+                - /url: /google-pixel-8a-obsidian-128-gb/p/itm5c791e407a330?pid=MOBGYQ2MNHZWXRNY&lid=LSTMOBGYQ2MNHZWXRNYGSN6LA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBGYQ2MNHZWXRNY&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_1_25.productCard.PMU_V2_Google%2BPixel%2B8a%2B%2528Obsidian%252C%2B128%2BGB%2529_mobile-phones-store_MOBGYQ2MNHZWXRNY_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBGYQ2MNHZWXRNY
+              - generic [ref=e1356]:
+                - generic [ref=e1358]:
+                  - text: "4.3"
+                  - img [ref=e1359]
+                - generic [ref=e1360]: (9,611)
+              - generic [ref=e1362]:
+                - generic [ref=e1363]: ₹37,999
+                - generic [ref=e1364]: ₹52,999
+                - generic [ref=e1366]: 28% off
+            - img [ref=e1369] [cursor=pointer]
+          - generic [ref=e1373]:
+            - link "Google Pixel 8a (Porcelain, 128 GB)" [ref=e1374] [cursor=pointer]:
+              - /url: /google-pixel-8a-porcelain-128-gb/p/itm619c078bd72f7?pid=MOBGYQ2MYWFSA3XU&lid=LSTMOBGYQ2MYWFSA3XUKOBOBJ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBGYQ2MYWFSA3XU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_2_25.productCard.PMU_V2_Google%2BPixel%2B8a%2B%2528Porcelain%252C%2B128%2BGB%2529_mobile-phones-store_MOBGYQ2MYWFSA3XU_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBGYQ2MYWFSA3XU
+              - img "Google Pixel 8a (Porcelain, 128 GB)" [ref=e1378] [cursor=pointer]
+            - generic [ref=e1379]:
+              - link "Google Pixel 8a (Porcelain, 128 GB)" [ref=e1381] [cursor=pointer]:
+                - /url: /google-pixel-8a-porcelain-128-gb/p/itm619c078bd72f7?pid=MOBGYQ2MYWFSA3XU&lid=LSTMOBGYQ2MYWFSA3XUKOBOBJ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBGYQ2MYWFSA3XU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_2_25.productCard.PMU_V2_Google%2BPixel%2B8a%2B%2528Porcelain%252C%2B128%2BGB%2529_mobile-phones-store_MOBGYQ2MYWFSA3XU_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBGYQ2MYWFSA3XU
+              - generic [ref=e1382]:
+                - generic [ref=e1384]:
+                  - text: "4.3"
+                  - img [ref=e1385]
+                - generic [ref=e1386]: (9,611)
+              - generic [ref=e1388]:
+                - generic [ref=e1389]: ₹37,999
+                - generic [ref=e1390]: ₹52,999
+                - generic [ref=e1392]: 28% off
+            - img [ref=e1395] [cursor=pointer]
+          - generic [ref=e1399]:
+            - link "Google Pixel 9A (Porcelain, 256 GB)" [ref=e1400] [cursor=pointer]:
+              - /url: /google-pixel-9a-porcelain-256-gb/p/itmfe749ceddac9a?pid=MOBH9YME35EYPV4K&lid=LSTMOBH9YME35EYPV4K5K7UZW&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH9YME35EYPV4K&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_3_25.productCard.PMU_V2_Google%2BPixel%2B9A%2B%2528Porcelain%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9YME35EYPV4K_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH9YME35EYPV4K
+              - img "Google Pixel 9A (Porcelain, 256 GB)" [ref=e1404] [cursor=pointer]
+            - generic [ref=e1405]:
+              - link "Google Pixel 9A (Porcelain, 256 GB)" [ref=e1407] [cursor=pointer]:
+                - /url: /google-pixel-9a-porcelain-256-gb/p/itmfe749ceddac9a?pid=MOBH9YME35EYPV4K&lid=LSTMOBH9YME35EYPV4K5K7UZW&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH9YME35EYPV4K&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_3_25.productCard.PMU_V2_Google%2BPixel%2B9A%2B%2528Porcelain%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9YME35EYPV4K_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH9YME35EYPV4K
+              - generic [ref=e1408]:
+                - generic [ref=e1410]:
+                  - text: "4.4"
+                  - img [ref=e1411]
+                - generic [ref=e1412]: (2,799)
+              - generic [ref=e1414]:
+                - generic [ref=e1415]: ₹44,999
+                - generic [ref=e1416]: ₹49,999
+                - generic [ref=e1418]: 10% off
+            - img [ref=e1421] [cursor=pointer]
+          - generic [ref=e1425]:
+            - link "Google Pixel 9A (Obsidian, 256 GB)" [ref=e1426] [cursor=pointer]:
+              - /url: /google-pixel-9a-obsidian-256-gb/p/itmf9d1fcfa566cf?pid=MOBH9YMEQUGCHPHN&lid=LSTMOBH9YMEQUGCHPHNSFHZNA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH9YMEQUGCHPHN&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_4_25.productCard.PMU_V2_Google%2BPixel%2B9A%2B%2528Obsidian%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9YMEQUGCHPHN_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH9YMEQUGCHPHN
+              - img "Google Pixel 9A (Obsidian, 256 GB)" [ref=e1430] [cursor=pointer]
+            - generic [ref=e1431]:
+              - link "Google Pixel 9A (Obsidian, 256 GB)" [ref=e1433] [cursor=pointer]:
+                - /url: /google-pixel-9a-obsidian-256-gb/p/itmf9d1fcfa566cf?pid=MOBH9YMEQUGCHPHN&lid=LSTMOBH9YMEQUGCHPHNSFHZNA&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH9YMEQUGCHPHN&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_4_25.productCard.PMU_V2_Google%2BPixel%2B9A%2B%2528Obsidian%252C%2B256%2BGB%2529_mobile-phones-store_MOBH9YMEQUGCHPHN_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBH9YMEQUGCHPHN
+              - generic [ref=e1434]:
+                - generic [ref=e1436]:
+                  - text: "4.4"
+                  - img [ref=e1437]
+                - generic [ref=e1438]: (2,799)
+              - generic [ref=e1440]:
+                - generic [ref=e1441]: ₹44,999
+                - generic [ref=e1442]: ₹49,999
+                - generic [ref=e1444]: 10% off
+            - img [ref=e1447] [cursor=pointer]
+          - generic [ref=e1451]:
+            - link "Google Pixel 9 (Wintergreen, 256 GB)" [ref=e1452] [cursor=pointer]:
+              - /url: /google-pixel-9-wintergreen-256-gb/p/itmcead5185c21a8?pid=MOBH2HJG6KBBMPRF&lid=LSTMOBH2HJG6KBBMPRFSGWY5B&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH2HJG6KBBMPRF&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_5_25.productCard.PMU_V2_Google%2BPixel%2B9%2B%2528Wintergreen%252C%2B256%2BGB%2529_mobile-phones-store_MOBH2HJG6KBBMPRF_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBH2HJG6KBBMPRF
+              - img "Google Pixel 9 (Wintergreen, 256 GB)" [ref=e1456] [cursor=pointer]
+            - generic [ref=e1457]:
+              - link "Google Pixel 9 (Wintergreen, 256 GB)" [ref=e1459] [cursor=pointer]:
+                - /url: /google-pixel-9-wintergreen-256-gb/p/itmcead5185c21a8?pid=MOBH2HJG6KBBMPRF&lid=LSTMOBH2HJG6KBBMPRFSGWY5B&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH2HJG6KBBMPRF&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_5_25.productCard.PMU_V2_Google%2BPixel%2B9%2B%2528Wintergreen%252C%2B256%2BGB%2529_mobile-phones-store_MOBH2HJG6KBBMPRF_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBH2HJG6KBBMPRF
+              - generic [ref=e1460]:
+                - generic [ref=e1462]:
+                  - text: "4.6"
+                  - img [ref=e1463]
+                - generic [ref=e1464]: (14,217)
+              - generic [ref=e1466]:
+                - generic [ref=e1467]: ₹54,999
+                - generic [ref=e1468]: ₹79,999
+                - generic [ref=e1470]: 31% off
+            - img [ref=e1473] [cursor=pointer]
+          - generic [ref=e1477]:
+            - link "Google Pixel 9 (Obsidian, 256 GB)" [ref=e1478] [cursor=pointer]:
+              - /url: /google-pixel-9-obsidian-256-gb/p/itm330ed8ebeefe1?pid=MOBH2HJGP3FGTECW&lid=LSTMOBH2HJGP3FGTECWIRLKP1&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH2HJGP3FGTECW&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_6_25.productCard.PMU_V2_Google%2BPixel%2B9%2B%2528Obsidian%252C%2B256%2BGB%2529_mobile-phones-store_MOBH2HJGP3FGTECW_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBH2HJGP3FGTECW
+              - img "Google Pixel 9 (Obsidian, 256 GB)" [ref=e1482] [cursor=pointer]
+            - generic [ref=e1483]:
+              - link "Google Pixel 9 (Obsidian, 256 GB)" [ref=e1485] [cursor=pointer]:
+                - /url: /google-pixel-9-obsidian-256-gb/p/itm330ed8ebeefe1?pid=MOBH2HJGP3FGTECW&lid=LSTMOBH2HJGP3FGTECWIRLKP1&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_25_VAPFSVIRI72Z_MC.MOBH2HJGP3FGTECW&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Google%2Bsmartphones_6_25.productCard.PMU_V2_Google%2BPixel%2B9%2B%2528Obsidian%252C%2B256%2BGB%2529_mobile-phones-store_MOBH2HJGP3FGTECW_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Google%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBH2HJGP3FGTECW
+              - generic [ref=e1486]:
+                - generic [ref=e1488]:
+                  - text: "4.6"
+                  - img [ref=e1489]
+                - generic [ref=e1490]: (14,217)
+              - generic [ref=e1492]:
+                - generic [ref=e1493]: ₹54,999
+                - generic [ref=e1494]: ₹79,999
+                - generic [ref=e1496]: 31% off
+            - img [ref=e1499] [cursor=pointer]
+        - img [ref=e1502] [cursor=pointer]
+        - img [ref=e1505] [cursor=pointer]
+    - generic [ref=e1508]:
+      - generic [ref=e1509]:
+        - heading "Infinix smartphones" [level=2] [ref=e1511]
+        - link "VIEW ALL" [ref=e1513] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3DInfinix&param=9872&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIkluZmluaXggc21hcnRwaG9uZXMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19&bu=MOBILE&wid=26.productCard.PMU_V2_24
+          - generic [ref=e1514] [cursor=pointer]: VIEW ALL
+      - generic [ref=e1517]:
+        - generic [ref=e1519]:
+          - generic [ref=e1522]:
+            - link "Infinix Note 50s 5G+ (Marine Drift, 128 GB)" [ref=e1523] [cursor=pointer]:
+              - /url: /infinix-note-50s-5g-marine-drift-128-gb/p/itmfbc62747a37e7?pid=MOBHD6FJZUNDB3KG&lid=LSTMOBHD6FJZUNDB3KGZFU37R&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHD6FJZUNDB3KG&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_1_26.productCard.PMU_V2_Infinix%2BNote%2B50s%2B5G%252B%2B%2528Marine%2BDrift%252C%2B128%2BGB%2529_mobile-phones-store_MOBHD6FJZUNDB3KG_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHD6FJZUNDB3KG
+              - img "Infinix Note 50s 5G+ (Marine Drift, 128 GB)" [ref=e1527] [cursor=pointer]
+            - generic [ref=e1528]:
+              - link "Infinix Note 50s 5G+ (Marine Drift, 128 GB)" [ref=e1530] [cursor=pointer]:
+                - /url: /infinix-note-50s-5g-marine-drift-128-gb/p/itmfbc62747a37e7?pid=MOBHD6FJZUNDB3KG&lid=LSTMOBHD6FJZUNDB3KGZFU37R&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHD6FJZUNDB3KG&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_1_26.productCard.PMU_V2_Infinix%2BNote%2B50s%2B5G%252B%2B%2528Marine%2BDrift%252C%2B128%2BGB%2529_mobile-phones-store_MOBHD6FJZUNDB3KG_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHD6FJZUNDB3KG
+              - generic [ref=e1531]:
+                - generic [ref=e1533]:
+                  - text: "4.4"
+                  - img [ref=e1534]
+                - generic [ref=e1535]: (4,546)
+              - generic [ref=e1537]:
+                - generic [ref=e1538]: ₹14,999
+                - generic [ref=e1539]: ₹19,999
+                - generic [ref=e1541]: 25% off
+            - img [ref=e1544] [cursor=pointer]
+          - generic [ref=e1548]:
+            - link "Infinix GT 30 5G+ Pulse Green 128 (Pulse Green, 128 GB)" [ref=e1549] [cursor=pointer]:
+              - /url: /infinix-gt-30-5g-pulse-green-128-pulse-green-gb/p/itm666aa01d8a89d?pid=MOBHDQFAY7XQDHNK&lid=LSTMOBHDQFAY7XQDHNKJVNAJR&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHDQFAY7XQDHNK&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_2_26.productCard.PMU_V2_Infinix%2BGT%2B30%2B5G%252B%2BPulse%2BGreen%2B128%2B%2528Pulse%2BGreen%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDQFAY7XQDHNK_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHDQFAY7XQDHNK
+              - img "Infinix GT 30 5G+ Pulse Green 128 (Pulse Green, 128 GB)" [ref=e1553] [cursor=pointer]
+            - generic [ref=e1554]:
+              - link "Infinix GT 30 5G+ Pulse Green 128 (Pulse Green, 128 GB)" [ref=e1556] [cursor=pointer]:
+                - /url: /infinix-gt-30-5g-pulse-green-128-pulse-green-gb/p/itm666aa01d8a89d?pid=MOBHDQFAY7XQDHNK&lid=LSTMOBHDQFAY7XQDHNKJVNAJR&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHDQFAY7XQDHNK&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_2_26.productCard.PMU_V2_Infinix%2BGT%2B30%2B5G%252B%2BPulse%2BGreen%2B128%2B%2528Pulse%2BGreen%252C%2B128%2BGB%2529_mobile-phones-store_MOBHDQFAY7XQDHNK_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBHDQFAY7XQDHNK
+              - generic [ref=e1557]:
+                - generic [ref=e1559]:
+                  - text: "4.4"
+                  - img [ref=e1560]
+                - generic [ref=e1561]: (153)
+              - generic [ref=e1563]:
+                - generic [ref=e1564]: ₹19,499
+                - generic [ref=e1565]: ₹24,999
+                - generic [ref=e1567]: 22% off
+            - img [ref=e1570] [cursor=pointer]
+          - generic [ref=e1574]:
+            - link "Infinix Note 50x 5G+ 45W Charger In the Box & AI (Enchanted Purple, 128 GB)" [ref=e1575] [cursor=pointer]:
+              - /url: /infinix-note-50x-5g-45w-charger-box-ai-enchanted-purple-128-gb/p/itm012aed121baec?pid=MOBHAYMDWKHTQ4US&lid=LSTMOBHAYMDWKHTQ4USZANA5I&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHAYMDWKHTQ4US&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_3_26.productCard.PMU_V2_Infinix%2BNote%2B50x%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Enchanted%2BPurple%252C%2B128%2BGB%2529_mobile-phones-store_MOBHAYMDWKHTQ4US_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHAYMDWKHTQ4US
+              - img "Infinix Note 50x 5G+ 45W Charger In the Box & AI (Enchanted Purple, 128 GB)" [ref=e1579] [cursor=pointer]
+            - generic [ref=e1580]:
+              - link "Infinix Note 50x 5G+ 45W Charger In the Box & AI (Enchanted Purpl..." [ref=e1582] [cursor=pointer]:
+                - /url: /infinix-note-50x-5g-45w-charger-box-ai-enchanted-purple-128-gb/p/itm012aed121baec?pid=MOBHAYMDWKHTQ4US&lid=LSTMOBHAYMDWKHTQ4USZANA5I&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHAYMDWKHTQ4US&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_3_26.productCard.PMU_V2_Infinix%2BNote%2B50x%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Enchanted%2BPurple%252C%2B128%2BGB%2529_mobile-phones-store_MOBHAYMDWKHTQ4US_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBHAYMDWKHTQ4US
+              - generic [ref=e1583]:
+                - generic [ref=e1585]:
+                  - text: "4.3"
+                  - img [ref=e1586]
+                - generic [ref=e1587]: (13,178)
+              - generic [ref=e1589]:
+                - generic [ref=e1590]: ₹11,499
+                - generic [ref=e1591]: ₹14,999
+                - generic [ref=e1593]: 23% off
+            - img [ref=e1596] [cursor=pointer]
+          - generic [ref=e1600]:
+            - link "Infinix NOTE 50s 5G+ 45W Charger In the Box & AI (Mystic Plum, 128 GB)" [ref=e1601] [cursor=pointer]:
+              - /url: /infinix-note-50s-5g-45w-charger-box-ai-mystic-plum-128-gb/p/itm0efca3ec732ba?pid=MOBHF74GNUDHSAPU&lid=LSTMOBHF74GNUDHSAPUHC4ONO&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHF74GNUDHSAPU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_4_26.productCard.PMU_V2_Infinix%2BNOTE%2B50s%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Mystic%2BPlum%252C%2B128%2BGB%2529_mobile-phones-store_MOBHF74GNUDHSAPU_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHF74GNUDHSAPU
+              - img "Infinix NOTE 50s 5G+ 45W Charger In the Box & AI (Mystic Plum, 128 GB)" [ref=e1605] [cursor=pointer]
+            - generic [ref=e1606]:
+              - link "Infinix NOTE 50s 5G+ 45W Charger In the Box & AI (Mystic Plum, 12..." [ref=e1608] [cursor=pointer]:
+                - /url: /infinix-note-50s-5g-45w-charger-box-ai-mystic-plum-128-gb/p/itm0efca3ec732ba?pid=MOBHF74GNUDHSAPU&lid=LSTMOBHF74GNUDHSAPUHC4ONO&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHF74GNUDHSAPU&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_4_26.productCard.PMU_V2_Infinix%2BNOTE%2B50s%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Mystic%2BPlum%252C%2B128%2BGB%2529_mobile-phones-store_MOBHF74GNUDHSAPU_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHF74GNUDHSAPU
+              - generic [ref=e1609]:
+                - generic [ref=e1611]:
+                  - text: "4.4"
+                  - img [ref=e1612]
+                - generic [ref=e1613]: (4,546)
+              - generic [ref=e1616]: ₹19,999
+            - img [ref=e1619] [cursor=pointer]
+          - generic [ref=e1623]:
+            - link "Infinix Note 50s 5G+ 45W Charger In the Box & AI (Burgundy Red, 256 GB)" [ref=e1624] [cursor=pointer]:
+              - /url: /infinix-note-50s-5g-45w-charger-box-ai-burgundy-red-256-gb/p/itm0efca3ec732ba?pid=MOBHBYYEP8ADSFDX&lid=LSTMOBHBYYEP8ADSFDXBNJCJ2&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHBYYEP8ADSFDX&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_5_26.productCard.PMU_V2_Infinix%2BNote%2B50s%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Burgundy%2BRed%252C%2B256%2BGB%2529_mobile-phones-store_MOBHBYYEP8ADSFDX_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHBYYEP8ADSFDX
+              - img "Infinix Note 50s 5G+ 45W Charger In the Box & AI (Burgundy Red, 256 GB)" [ref=e1628] [cursor=pointer]
+            - generic [ref=e1629]:
+              - link "Infinix Note 50s 5G+ 45W Charger In the Box & AI (Burgundy Red, 2..." [ref=e1631] [cursor=pointer]:
+                - /url: /infinix-note-50s-5g-45w-charger-box-ai-burgundy-red-256-gb/p/itm0efca3ec732ba?pid=MOBHBYYEP8ADSFDX&lid=LSTMOBHBYYEP8ADSFDXBNJCJ2&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHBYYEP8ADSFDX&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_5_26.productCard.PMU_V2_Infinix%2BNote%2B50s%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Burgundy%2BRed%252C%2B256%2BGB%2529_mobile-phones-store_MOBHBYYEP8ADSFDX_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHBYYEP8ADSFDX
+              - generic [ref=e1632]:
+                - generic [ref=e1634]:
+                  - text: "4.4"
+                  - img [ref=e1635]
+                - generic [ref=e1636]: (21,332)
+              - generic [ref=e1638]:
+                - generic [ref=e1639]: ₹17,999
+                - generic [ref=e1640]: ₹24,999
+                - generic [ref=e1642]: 28% off
+            - img [ref=e1645] [cursor=pointer]
+          - generic [ref=e1649]:
+            - link "Infinix Note 50x 5G+ 45W Charger In the Box & AI (Titanium Grey, 128 GB)" [ref=e1650] [cursor=pointer]:
+              - /url: /infinix-note-50x-5g-45w-charger-box-ai-titanium-grey-128-gb/p/itm012aed121baec?pid=MOBHAYMD2FZ7HJFY&lid=LSTMOBHAYMD2FZ7HJFYRFXMHB&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHAYMD2FZ7HJFY&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_6_26.productCard.PMU_V2_Infinix%2BNote%2B50x%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Titanium%2BGrey%252C%2B128%2BGB%2529_mobile-phones-store_MOBHAYMD2FZ7HJFY_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHAYMD2FZ7HJFY
+              - img "Infinix Note 50x 5G+ 45W Charger In the Box & AI (Titanium Grey, 128 GB)" [ref=e1654] [cursor=pointer]
+            - generic [ref=e1655]:
+              - link "Infinix Note 50x 5G+ 45W Charger In the Box & AI (Titanium Grey, ..." [ref=e1657] [cursor=pointer]:
+                - /url: /infinix-note-50x-5g-45w-charger-box-ai-titanium-grey-128-gb/p/itm012aed121baec?pid=MOBHAYMD2FZ7HJFY&lid=LSTMOBHAYMD2FZ7HJFYRFXMHB&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_26_CGFUJCCNDQXJ_MC.MOBHAYMD2FZ7HJFY&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Infinix%2Bsmartphones_6_26.productCard.PMU_V2_Infinix%2BNote%2B50x%2B5G%252B%2B45W%2BCharger%2BIn%2Bthe%2BBox%2B%2526%2BAI%2B%2528Titanium%2BGrey%252C%2B128%2BGB%2529_mobile-phones-store_MOBHAYMD2FZ7HJFY_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Infinix%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHAYMD2FZ7HJFY
+              - generic [ref=e1658]:
+                - generic [ref=e1660]:
+                  - text: "4.3"
+                  - img [ref=e1661]
+                - generic [ref=e1662]: (13,178)
+              - generic [ref=e1664]:
+                - generic [ref=e1665]: ₹11,499
+                - generic [ref=e1666]: ₹14,999
+                - generic [ref=e1668]: 23% off
+            - img [ref=e1671] [cursor=pointer]
+        - img [ref=e1674] [cursor=pointer]
+        - img [ref=e1677] [cursor=pointer]
+    - generic [ref=e1680]:
+      - generic [ref=e1681]:
+        - heading "Poco smartphones" [level=2] [ref=e1683]
+        - link "VIEW ALL" [ref=e1685] [cursor=pointer]:
+          - /url: /mobiles/pr?sid=tyy%2C4io&p%5B%5D=facets.brand%255B%255D%3DPOCO&param=0001&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlBvY28gc21hcnRwaG9uZXMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19fX19&bu=MOBILE&wid=27.productCard.PMU_V2_25
+          - generic [ref=e1686] [cursor=pointer]: VIEW ALL
+      - generic [ref=e1689]:
+        - generic [ref=e1691]:
+          - generic [ref=e1694]:
+            - link "POCO C71 - Locked with Airtel Prepaid (Desert Gold, 64 GB)" [ref=e1695] [cursor=pointer]:
+              - /url: /poco-c71-locked-airtel-prepaid-desert-gold-64-gb/p/itmb0bb5af15d090?pid=MOBHAFVJ5QYQMBRV&lid=LSTMOBHAFVJ5QYQMBRVX1X4P4&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHAFVJ5QYQMBRV&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_1_27.productCard.PMU_V2_POCO%2BC71%2B%2B-%2BLocked%2Bwith%2BAirtel%2BPrepaid%2B%2528Desert%2BGold%252C%2B64%2BGB%2529_mobile-phones-store_MOBHAFVJ5QYQMBRV_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHAFVJ5QYQMBRV
+              - img "POCO C71 - Locked with Airtel Prepaid (Desert Gold, 64 GB)" [ref=e1699] [cursor=pointer]
+            - generic [ref=e1700]:
+              - link "POCO C71 - Locked with Airtel Prepaid (Desert Gold, 64 GB)" [ref=e1702] [cursor=pointer]:
+                - /url: /poco-c71-locked-airtel-prepaid-desert-gold-64-gb/p/itmb0bb5af15d090?pid=MOBHAFVJ5QYQMBRV&lid=LSTMOBHAFVJ5QYQMBRVX1X4P4&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHAFVJ5QYQMBRV&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_1_27.productCard.PMU_V2_POCO%2BC71%2B%2B-%2BLocked%2Bwith%2BAirtel%2BPrepaid%2B%2528Desert%2BGold%252C%2B64%2BGB%2529_mobile-phones-store_MOBHAFVJ5QYQMBRV_neo%2Fmerchandising_0&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_1_NA_view-all&cid=MOBHAFVJ5QYQMBRV
+              - generic [ref=e1703]:
+                - generic [ref=e1705]:
+                  - text: "3.9"
+                  - img [ref=e1706]
+                - generic [ref=e1707]: (37,270)
+              - generic [ref=e1709]:
+                - generic [ref=e1710]: ₹5,699
+                - generic [ref=e1711]: ₹8,999
+                - generic [ref=e1713]: 36% off
+            - img [ref=e1716] [cursor=pointer]
+          - generic [ref=e1720]:
+            - link "POCO M7 5G (Ocean Blue, 128 GB)" [ref=e1721] [cursor=pointer]:
+              - /url: /poco-m7-5g-ocean-blue-128-gb/p/itm9a7884b76b50f?pid=MOBH9HFJPK4N84VF&lid=LSTMOBH9HFJPK4N84VFWI8TWT&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBH9HFJPK4N84VF&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_2_27.productCard.PMU_V2_POCO%2BM7%2B5G%2B%2528Ocean%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBH9HFJPK4N84VF_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBH9HFJPK4N84VF
+              - img "POCO M7 5G (Ocean Blue, 128 GB)" [ref=e1725] [cursor=pointer]
+            - generic [ref=e1726]:
+              - link "POCO M7 5G (Ocean Blue, 128 GB)" [ref=e1728] [cursor=pointer]:
+                - /url: /poco-m7-5g-ocean-blue-128-gb/p/itm9a7884b76b50f?pid=MOBH9HFJPK4N84VF&lid=LSTMOBH9HFJPK4N84VFWI8TWT&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBH9HFJPK4N84VF&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_2_27.productCard.PMU_V2_POCO%2BM7%2B5G%2B%2528Ocean%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBH9HFJPK4N84VF_neo%2Fmerchandising_1&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_2_NA_view-all&cid=MOBH9HFJPK4N84VF
+              - generic [ref=e1729]:
+                - generic [ref=e1731]:
+                  - text: "4.1"
+                  - img [ref=e1732]
+                - generic [ref=e1733]: (41,934)
+              - generic [ref=e1735]:
+                - generic [ref=e1736]: ₹8,699
+                - generic [ref=e1737]: ₹12,999
+                - generic [ref=e1739]: 33% off
+            - img [ref=e1742] [cursor=pointer]
+          - generic [ref=e1746]:
+            - link "POCO C75 5G (Aqua Bliss, 64 GB)" [ref=e1747] [cursor=pointer]:
+              - /url: /poco-c75-5g-aqua-bliss-64-gb/p/itm10b3f6f1bc616?pid=MOBH7443MMBCWPPG&lid=LSTMOBH7443MMBCWPPGVOR2LC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBH7443MMBCWPPG&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_3_27.productCard.PMU_V2_POCO%2BC75%2B5G%2B%2528Aqua%2BBliss%252C%2B64%2BGB%2529_mobile-phones-store_MOBH7443MMBCWPPG_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH7443MMBCWPPG
+              - img "POCO C75 5G (Aqua Bliss, 64 GB)" [ref=e1751] [cursor=pointer]
+            - generic [ref=e1752]:
+              - link "POCO C75 5G (Aqua Bliss, 64 GB)" [ref=e1754] [cursor=pointer]:
+                - /url: /poco-c75-5g-aqua-bliss-64-gb/p/itm10b3f6f1bc616?pid=MOBH7443MMBCWPPG&lid=LSTMOBH7443MMBCWPPGVOR2LC&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBH7443MMBCWPPG&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_3_27.productCard.PMU_V2_POCO%2BC75%2B5G%2B%2528Aqua%2BBliss%252C%2B64%2BGB%2529_mobile-phones-store_MOBH7443MMBCWPPG_neo%2Fmerchandising_2&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_3_NA_view-all&cid=MOBH7443MMBCWPPG
+              - generic [ref=e1755]:
+                - generic [ref=e1757]:
+                  - text: "4.2"
+                  - img [ref=e1758]
+                - generic [ref=e1759]: (1,15,939)
+              - generic [ref=e1761]:
+                - generic [ref=e1762]: ₹7,499
+                - generic [ref=e1763]: ₹10,999
+                - generic [ref=e1765]: 31% off
+            - img [ref=e1768] [cursor=pointer]
+          - generic [ref=e1772]:
+            - link "POCO C75 5G (Aqua Bliss, 128 GB)" [ref=e1773] [cursor=pointer]:
+              - /url: /poco-c75-5g-aqua-bliss-128-gb/p/itmc8ac71aacc115?pid=MOBHBC3WFGTCNDD7&lid=LSTMOBHBC3WFGTCNDD7MLABCF&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHBC3WFGTCNDD7&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_4_27.productCard.PMU_V2_POCO%2BC75%2B5G%2B%2528Aqua%2BBliss%252C%2B128%2BGB%2529_mobile-phones-store_MOBHBC3WFGTCNDD7_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHBC3WFGTCNDD7
+              - img "POCO C75 5G (Aqua Bliss, 128 GB)" [ref=e1777] [cursor=pointer]
+            - generic [ref=e1778]:
+              - link "POCO C75 5G (Aqua Bliss, 128 GB)" [ref=e1780] [cursor=pointer]:
+                - /url: /poco-c75-5g-aqua-bliss-128-gb/p/itmc8ac71aacc115?pid=MOBHBC3WFGTCNDD7&lid=LSTMOBHBC3WFGTCNDD7MLABCF&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHBC3WFGTCNDD7&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_4_27.productCard.PMU_V2_POCO%2BC75%2B5G%2B%2528Aqua%2BBliss%252C%2B128%2BGB%2529_mobile-phones-store_MOBHBC3WFGTCNDD7_neo%2Fmerchandising_3&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_4_NA_view-all&cid=MOBHBC3WFGTCNDD7
+              - generic [ref=e1781]:
+                - generic [ref=e1783]:
+                  - text: "4.2"
+                  - img [ref=e1784]
+                - generic [ref=e1785]: (1,15,939)
+              - generic [ref=e1787]:
+                - generic [ref=e1788]: ₹8,299
+                - generic [ref=e1789]: ₹11,499
+                - generic [ref=e1791]: 27% off
+            - img [ref=e1794] [cursor=pointer]
+          - generic [ref=e1798]:
+            - link "POCO C71 - Locked with Airtel Prepaid (Power Black, 64 GB)" [ref=e1799] [cursor=pointer]:
+              - /url: /poco-c71-locked-airtel-prepaid-power-black-64-gb/p/itm24887c72b7130?pid=MOBHAFVJMF328YYJ&lid=LSTMOBHAFVJMF328YYJBDTRPK&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHAFVJMF328YYJ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_5_27.productCard.PMU_V2_POCO%2BC71%2B%2B-%2BLocked%2Bwith%2BAirtel%2BPrepaid%2B%2528Power%2BBlack%252C%2B64%2BGB%2529_mobile-phones-store_MOBHAFVJMF328YYJ_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHAFVJMF328YYJ
+              - img "POCO C71 - Locked with Airtel Prepaid (Power Black, 64 GB)" [ref=e1803] [cursor=pointer]
+            - generic [ref=e1804]:
+              - link "POCO C71 - Locked with Airtel Prepaid (Power Black, 64 GB)" [ref=e1806] [cursor=pointer]:
+                - /url: /poco-c71-locked-airtel-prepaid-power-black-64-gb/p/itm24887c72b7130?pid=MOBHAFVJMF328YYJ&lid=LSTMOBHAFVJMF328YYJBDTRPK&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHAFVJMF328YYJ&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_5_27.productCard.PMU_V2_POCO%2BC71%2B%2B-%2BLocked%2Bwith%2BAirtel%2BPrepaid%2B%2528Power%2BBlack%252C%2B64%2BGB%2529_mobile-phones-store_MOBHAFVJMF328YYJ_neo%2Fmerchandising_4&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_5_NA_view-all&cid=MOBHAFVJMF328YYJ
+              - generic [ref=e1807]:
+                - generic [ref=e1809]:
+                  - text: "3.9"
+                  - img [ref=e1810]
+                - generic [ref=e1811]: (37,270)
+              - generic [ref=e1813]:
+                - generic [ref=e1814]: ₹5,699
+                - generic [ref=e1815]: ₹8,999
+                - generic [ref=e1817]: 36% off
+            - img [ref=e1820] [cursor=pointer]
+          - generic [ref=e1824]:
+            - link "POCO C71 (Cool Blue, 128 GB)" [ref=e1825] [cursor=pointer]:
+              - /url: /poco-c71-cool-blue-128-gb/p/itmfb10bdbf02c6e?pid=MOBHAFVJURDB9QYR&lid=LSTMOBHAFVJURDB9QYRYNBHTJ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHAFVJURDB9QYR&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_6_27.productCard.PMU_V2_POCO%2BC71%2B%2528Cool%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHAFVJURDB9QYR_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHAFVJURDB9QYR
+              - img "POCO C71 (Cool Blue, 128 GB)" [ref=e1829] [cursor=pointer]
+            - generic [ref=e1830]:
+              - link "POCO C71 (Cool Blue, 128 GB)" [ref=e1832] [cursor=pointer]:
+                - /url: /poco-c71-cool-blue-128-gb/p/itmfb10bdbf02c6e?pid=MOBHAFVJURDB9QYR&lid=LSTMOBHAFVJURDB9QYRYNBHTJ&marketplace=FLIPKART&fm=neo%2Fmerchandising&iid=M_9d5de01d-7318-4f79-a08e-0853e84cdb15_27_Z7D3CY70LPX3_MC.MOBHAFVJURDB9QYR&ppt=hp&ppn=homepage&ssid=zyuze4naxs0000001759993740710&otracker=clp_pmu_v2_Poco%2Bsmartphones_6_27.productCard.PMU_V2_POCO%2BC71%2B%2528Cool%2BBlue%252C%2B128%2BGB%2529_mobile-phones-store_MOBHAFVJURDB9QYR_neo%2Fmerchandising_5&otracker1=clp_pmu_v2_PINNED_neo%2Fmerchandising_Poco%2Bsmartphones_LIST_productCard_cc_6_NA_view-all&cid=MOBHAFVJURDB9QYR
+              - generic [ref=e1833]:
+                - generic [ref=e1835]:
+                  - text: "4.1"
+                  - img [ref=e1836]
+                - generic [ref=e1837]: (19,097)
+              - generic [ref=e1839]:
+                - generic [ref=e1840]: ₹6,999
+                - generic [ref=e1841]: ₹9,999
+                - generic [ref=e1843]: 30% off
+            - img [ref=e1846] [cursor=pointer]
+        - img [ref=e1849] [cursor=pointer]
+        - img [ref=e1852] [cursor=pointer]
+  - contentinfo [ref=e1854]:
+    - generic [ref=e1855]:
+      - generic [ref=e1859]:
+        - heading "Mobile Phones- Buy mobile phones online at best prices in India" [level=2] [ref=e1860]
+        - generic [ref=e1861]:
+          - text: Mobile phone, also called a cell phone owing to it using a cellular network architecture, have seen a tremendous growth in terms of technology and size over the years. On Flipkart, we have a diverse collection of iOS and Android mobiles ranging from basic mobiles, low-range and mid-range phones to very high-end smartphones that
+          - link "Realme P1 5G" [ref=e1862] [cursor=pointer]:
+            - /url: /realme-p1-5g-peacock-green-128-gb/p/itmae4447062b5b5
+          - text: "|"
+          - link "vivo T3 Pro 5G" [ref=e1863] [cursor=pointer]:
+            - /url: /vivo-t3-pro-5g-emerald-green-128-gb/p/itmcf52c1fcffbf3
+          - text: "|"
+          - link "POCO C75 5G" [ref=e1864] [cursor=pointer]:
+            - /url: /poco-c75-5g/p/itm10b3f6f1bc616
+          - text: "|"
+          - link "Realme 14x 5G" [ref=e1865] [cursor=pointer]:
+            - /url: /realme-14x-5g-crystal-black-128-gb/p/itmb45ae2fd70ae9
+          - text: "|"
+          - link "Realme 12x 5G" [ref=e1866] [cursor=pointer]:
+            - /url: /realme-12x-5g-twilight-purple-128-gb/p/itmaa3401e5370b5
+          - text: "|"
+          - link "Vivo T3 Ultra 5G" [ref=e1867] [cursor=pointer]:
+            - /url: /vivo-t3-ultra-frost-green-128-gb/p/itme360ff5b7dbab
+          - text: "|"
+          - link "POCO M7 Pro 5G" [ref=e1868] [cursor=pointer]:
+            - /url: /poco-m7-pro-5g-lunar-dust-128-gb/p/itm59a079d57519a
+          - text: "|"
+          - link "Motorola G64 5G" [ref=e1869] [cursor=pointer]:
+            - /url: /motorola-g64-5g-ambrosia-128-gb/p/itm6dfa6fef0e50a
+          - heading "iPhone 17" [level=2] [ref=e1870]
+          - text: Introducing the new iPhone 17. This marvel enters with a sleek design that performs. With thinner borders and Super Retina XDR display,
+          - link "iPhone 17" [ref=e1871] [cursor=pointer]:
+            - /url: /apple-iphone-17-black-256-gb/p/itm6eb39da622cdd
+          - text: offers you more screen in the same size and pulls you into movies, games, and images with a brighter, limitless view. Its contoured edges sit naturally in your hand with a perfect grip. Scratches are common. But resistance is rare. And you get the rarest of rare features with iPhone 17. Feel unstoppable with the impact that Ceramic Shield 2 front brings to your experience. Whether you drop your phone on the road, keep it facing down on a rugged surface, or toss it into your bag with coins, your iPhone 17 screen just looks brand new because this time it has been made three times tougher. Make the most out of our crazy deals and offers to claim this luxury phone today.
+          - heading "iPhone 17 Pro" [level=2] [ref=e1872]
+          - text: The
+          - link "iPhone 17 Pro" [ref=e1873] [cursor=pointer]:
+            - /url: /apple-iphone-17-pro-cosmic-orange-256-gb/p/itm76fe37ca9ea8c
+          - text: "is exceptional in its smart design, impeccable performance, and new-generation fusion camera features. Its best-ever battery offers you three extra hours per full charge compared to the iPhone 15 Pro Max. You get everything more in this Pro version: more binge watching, more gaming, more multitasking, and more time to capture moments on the go. Features like 50% charge in 20 minutes get you back to action instantly. With record-breaking features like the 31 hours of video playback, you can record your adventures, play AAA gaming titles, and edit videos all day. Experience flawless multitasking at your fingertips with cutting-edge technology like a 6-core CPU, which powers through demanding apps 40% faster than before, and a 2 times faster 6-core GPU, which makes the pace smooth for immersive graphics, gaming, etc. The iPhone 17 Pro helps you focus on productivity, not the low battery pop-ups."
+          - heading "iPhone 17 Pro Max" [level=2] [ref=e1874]
+          - text: Stay powered all day with iPhone 17 Pro Max. It offers up to 37 hours of video playback and MagSafe wireless charging. Comes with storage capacity options of 256GB, 512GB, 1TB, and 2TB. Choose from three new beautiful colours like Cosmic Orange, Deep Blue, and Silver. Run by the latest A19 Pro Chip and a 16-core Neural Engine, it ensures smoother and faster performance, perfect for multitasking. The 6.9” Super Retina XDR display with ProMotion and Always-On Display is the perfect balance of beauty and efficiency. Made with a durable aluminium unibody, it comes with a Ceramic Shield 2 front and back that makes it scratch-resistant. You get three 48MP Pro Fusion camera system along with 18MP Center Stage front camera in the front.
+          - link "iPhone 17 Pro Max" [ref=e1875] [cursor=pointer]:
+            - /url: /apple-iphone-17-pro-max-cosmic-orange-256-gb/p/itmd38e30731883a
+          - text: is also water-resistant up to 6m for 30 minutes. If you are looking for seamless performance, a powerful processor, and a high-tech camera system, this is it.
+          - heading "iPhone Air" [level=2] [ref=e1876]
+          - text: Meet Apple’s slimmest phone ever-
+          - link "iPhone Air" [ref=e1877] [cursor=pointer]:
+            - /url: /apple-iphone-air-space-black-256-gb/p/itm98092611013dd
+          - text: . Designed with Grade 5 Titanium, it has a high-gloss mirror finish that looks and feels premium. Pick from four stunning colours- Space Black, Cloud White, Light Gold, and Sky Blue, and let the phone do the flexing. Despite its slim design, the device is built with a titanium frame and Ceramic Shield 2 front and back, it is three times more scratch-resistant, along with water-resistant up to 6m for 30 min. Enjoy its pro-level performance with its A19 Pro Chip that ensures lightning-fast speed and multitasking. It also has a 6-core CPU, 5-core GPU, and 16-core Neural Engine that ensures fast performance with smooth graphics. The 6.5-inch Super Retina XDR display with ProMotion makes sure every frame is vibrant and fluid. Take super high-resolution photos and portraits with its 48MP Fusion Camera System, while the 18MP Center Stage front camera makes sure your selfies and video calls are seamless. With ultra-stabilisation and dual capture, capture breathtaking views even if you are on the move.
+          - heading "iPhone 16" [level=2] [ref=e1878]
+          - text: Enjoy the blend of smooth performance and stylish designs with the
+          - link "iPhone 16" [ref=e1879] [cursor=pointer]:
+            - /url: /apple-iphone-16-white-128-gb/p/itm7c0281cd247be
+          - text: . This device comes with an A18 chip that features smart camera control. It also has an action button that provides seamless access to useful features, making your work easier. Whether you are in an important meeting or frequently travelling, this device can come in handy. The iPhone 16 in India helps you to enjoy the easy-to-use artificial intelligence system. Built for Apple Intelligence, the device can appeal to the tech-head in you. Additionally, the iPhone 16 offers a 48 MP + 12 MP primary camera so that you can click vibrant photos and record engaging videos. You also get a 12 MP front camera, allowing you to click selfies and group pictures. The camera of the iPhone 16 can, thus, enable you to relive life’s precious memories. Moreover, with systemwide writing tools built into the iOS, you can rewrite, proofread, and summarise text with ease. These tools help you with mail, notes, and third-party apps. Before adding this device to your shopping cart, check the iPhone 16’s price and the unique features it offers.
+          - heading "iPhone 16 Plus" [level=2] [ref=e1880]
+          - text: Enjoy the seamless performance of the iPhone 16 Plus while playing games or multitasking on several applications. It has features with advanced technology to deliver exceptional experience while navigating through it. Equipped with an A18 chip and a 6-core processor, this iPhone 16 Plus offers seamless performance whether you are working or streaming. You can also enjoy watching videos on its wide 17.02 cm screen. The screen has a Super Retina XDR Display that makes the visuals appealing with stunning colour schemes and exceptional clarity. You can have a cinematic experience while watching videos or playing games on the phone. Additionally, this iPhone 16 Plus in India has a built-in stereo speaker that produces high-quality audio that elevates your media experience. You can also enjoy your passion for photography and videography on the iPhone 16 Plus with its dual camera setup. It has an ultra-wide 48 MP lens on the front camera and a 12 MP secondary camera. You can capture macro shots and intimate moments in the selfie mode with family and friends. The iPhone 16 Plus price is also an attractive feature, considering its advanced features.
+          - heading "iPhone 16 Pro" [level=2] [ref=e1881]
+          - text: "Shake up your tech life and day-to-day style with the stunning Apple iPhone 16 Pro. This smartphone's gorgeous 16 cm (6.3) Super Retina XDR display performs an amazing job of preserving all the colours and intricacies of the images displayed on the screen. This smartphone has a three-camera set-up: a 48 MP Ultra Wide camera, a 48 MP Fusion Camera, and a 12 MP 5X telephoto camera. Its fun three-camera setup is ideal for capturing the minute details in the images you click. Additionally, a 12 MP front camera is included for taking selfies, making calls, and other activities. There is dual SIM functionality available with the iPhone 16 Pro (India). Depending on your mode of payment you can get access to additional iPhone 16 Pro offers while purchasing your iPhone 16 Pro online. You can also trade in your old to make the iPhone 16 Pro’s price more favourable. You can also check out the ratings and reviews left by other customers to help you make up your mind."
+          - heading "iPhone 16 Pro Max" [level=2] [ref=e1882]
+          - text: "With the Apple iPhone 16 Pro Max, you can get your hands on the next generation of smartphones. The phone has a 17.53 cm (6.9) Super Retina XDR display, which provides clear details and realistic colors. The iPhone 16 Pro Max (India) comes with Dual SIM support to let you stay connected wherever you are. Additionally, it has a three-camera configuration that produces incredibly detailed images with a resolution of up to 4K. With ease, high-resolution images and films may be captured with the three cameras in this setup: a 12 MP 5X telephoto, a 48 MP Ultra Wide, and a 48 MP Fusion camera. It also has a 12 MP front camera, which allows you to take pictures and participate in calls. The phone's 256 GB of internal storage, which makes it simple to save movies, images, and any other data you would want to keep private, is also helpful. Flipkart offers a price check for the iPhone 16 Pro Max online. A wide range of iPhone 16 Pro Max deals and discounts are available to you, contingent upon your preferred payment method. Purchasing an iPhone 16 Pro Max online is made simple by all of these deals and the availability of free EMIs."
+          - heading "iPhone 16e" [level=2] [ref=e1883]
+          - text: Get your hands on one of Apple’s latest offerings the
+          - link "iPhone 16e" [ref=e1884] [cursor=pointer]:
+            - /url: /apple-iphone-16e-white-128-gb/p/itm7971f594b0906
+          - text: to upgrade your phone. The iPhone 16e (India) comes with a large 15.49 cm (6.1) Super Retina XDR display that lets you view visuals and images in crystal clear clarity. It also comes with a 48 MP + 12 MP camera to capture images and videos in high resolution. The phone also features a 12 MP front camera to enable video calls and capturing selfies. The A18 chip that powers this phone is more than enough when it comes to handling multiple processes and tasks, making this phone ideal for people who tend to get a lot done while they're on the move. The iPhone 16e prices can vary slightly depending on your method of payment. You can get various iPhone 16e offers and discounts depending on the card you are paying with. You can also exchange your old phone in return for a new one to get an additional discount on your new phone.
+          - heading "Google Pixel 10" [level=2] [ref=e1885]
+          - text: Give your productivity a boost with the
+          - link "Google Pixel 10" [ref=e1886] [cursor=pointer]:
+            - /url: /google-pixel-10-obsidian-256-gb/p/itm06bd3add90074
+          - text: . Powered by the Google Tensor G5 chip, this device offers optimal performance to streamline your workflow to a significant extent. The chip is custom-built for an all-day battery life. Therefore, you can continue multitasking, juggling different apps, or even play games on your smartphone without worrying about excessive power drainage. Moreover, the chip is also compatible with Google’s AI, harnessing the power of artificial intelligence to simplify your personal and professional projects. The chip also enables you to click high-definition pictures and record 4K footage seamlessly on your device. Moreover, this chip also enhances the overall computing power of the phone substantially. In addition to this chip, the Magic Cue feature of this phone can also appeal to the tech-head in you. By proactively offering relevant information while you use the phone, this feature can improve your digital life.
+          - heading "Google Pixel 10 Pro" [level=2] [ref=e1887]
+          - text: Redefine how you consume multimedia content on your phone with the
+          - link "Google Pixel 10 Pro" [ref=e1888] [cursor=pointer]:
+            - /url: /google-pixel-10-pro-obsidian-256-gb/p/itm112fb88d1f5a3
+          - text: . This device has a QHD+ display, offering bold and prominent picture quality for the films and series you watch. In addition, due to its 16 cm (6.3) screen size, the phone can offer an immersive experience during your binge-watching sessions. With a peak brightness of 3300 nits, the phone ensures optimal visibility in various lighting conditions. Notably, the phone is equipped with stereo speakers and can offer spatial audio output. As a result, your movie-watching experience can feel even more engaging. In addition, you can also play your favourite games on this phone. The device is designed to support HD games, catering to your preferences. It also has an upto 120 Hz refresh rate, which can contribute to a lag-free gaming experience.
+          - heading "Google Pixel 10 Pro XL" [level=2] [ref=e1889]
+          - text: The numerous and dynamic user-friendly features of the
+          - link "Google Pixel 10 Pro XL" [ref=e1890] [cursor=pointer]:
+            - /url: /google-pixel-10-pro-xl-obsidian-256-gb/p/itmc94b4a1845747
+          - text: can make it a suitable choice for you. Its 17.27 cm (6.8) screen size offers you an immersive feeling, whether you are watching a film or streaming a series. Thanks to the QHD+ Super Actua display, you can get stunning picture quality for an engaging viewing experience. In addition, the phone also has a 3300-nit peak brightness, delivering high-quality visual output with vivid clarity. The device is also equipped with stereo speakers and spatial audio output capabilities, further reshaping how you consume multimedia content. On the other hand, this device also has a Magic Cue feature that can proactively supply you with relevant information to simplify your tasks. It can access your emails or calendars to extract the necessary data for seamless communication.
+          - heading "Samsung Galaxy Z Flip 7" [level=2] [ref=e1891]
+          - text: With its numerous user-friendly features and foldable design, the
+          - link "Samsung Galaxy Z Flip7" [ref=e1892] [cursor=pointer]:
+            - /url: /samsung-galaxy-z-flip7-5g-black-512-gb/p/itmc200512d5867d
+          - text: can combine style with substance. The sleek construction of the phone makes it aesthetically appealing and easy to carry. Moreover, the device also keeps you up-to-date with personalised briefings, using the Galaxy AI. Furthermore, the phone also features the Now Bar, allowing you to access music, live notifications, and more directly from the cover screen. Additionally, the device is equipped with a 4300 mAh battery. Therefore, it can provide you with prolonged screen-on time without needing frequent charging. Notably, the phone uses Samsung’s Mobile Digital Natural Image engine, or mDNIe, to ensure enhanced display quality while optimising power consumption. So, you can watch films or play games for hours on your smartphone without any unwarranted interruptions. This phone is also easy to pair with other Samsung products, such as smartwatches, for hassle-free use.
+          - heading "vivo X Fold 5 5G" [level=2] [ref=e1893]
+          - text: The
+          - link "vivo X Fold5" [ref=e1894] [cursor=pointer]:
+            - /url: /vivo-x-fold5-titanium-gray-512-gb/p/itm7a261c3ce8590
+          - text: enables you to take stunning photos with its 50 MP + 50 MP + 50 MP rear camera setup. Powered by advanced ZEISS imaging technology, the telephoto camera captures images from a distance with vivid clarity. Features like ultra-wide-angle, autofocus, and multifocal portrait can appeal to the photography enthusiast in you. The smartphone also supports a dual display preview when taking a picture. This offers a real-time preview on the device’s cover screen. The device also has 16 GB of RAM, ensuring fast system performance. Its 512 GB ROM allows you to store apps, multimedia files, and more, without running out of space.
+          - heading "vivo X200 FE" [level=2] [ref=e1895]
+          - text: The
+          - link "vivo X200 FE" [ref=e1896] [cursor=pointer]:
+            - /url: /vivo-x200-fe-amber-yellow-256-gb/p/itmbb40443b79937
+          - text: is powered by the MediaTek Dimensity 9300+ processor. Therefore, it offers a fast system response time, allowing you to multitask and juggle different apps with ease. The device also has high clock speeds, ensuring you can have a glitch-free gaming experience. In addition, the smartphone also has a battery capacity of 6500 mAh. So, you do not have to worry about rapid power drainage. Its military-grade drop resistance also protects this phone from accidental damage. Moreover, the device has IP68 and IP69 ratings for substantial dust and water resistance. All these different attributes can make the vivo X200 FE a suitable option for you.
+          - heading "Motorola Edge 60" [level=2] [ref=e1897]
+          - text: Take a look at the
+          - link "Moto edge 60" [ref=e1898] [cursor=pointer]:
+            - /url: /motorola-edge-60-5g-pantone-gibraltar-sea-256-gb/p/itmc7ab8f1263d42
+          - text: ", which combines style and substance! With its sleek design, the phone can become a part of your fashion statement. In addition, the numerous user-friendly features of the device can streamline both your professional and leisure activities. Thanks to its 5G connectivity, you can join virtual meetings and online conferences without any hassle. Moreover, the fast internet connection also enables you to stream your favourite films and series with ease. This mobile has a quad-curved display with a high screen-to-body ratio. Additionally, the device also has stereo speakers with Dolby Atmos technology. Therefore, your multimedia consumption experience can reach a whole new level with this phone. This device is also equipped with an anti-fingerprint coating, keeping the display smudge-free. Moreover, the device has an IP68 rating for underwater protection and an IP69 rating for protection against high water pressure. Therefore, it can resist wear and tear to remain useful in the long run. Additionally, this smartphone features 12 GB of RAM and 256 GB of ROM. Therefore, you can store numerous files and applications on your phone and also multitask without lagging. Furthermore, you can also connect this device to your TV using AI."
+          - heading "CMF by Nothing Phone 2 Pro" [level=2] [ref=e1899]
+          - text: Have a look at the
+          - link "CMF Phone 2 Pro" [ref=e1900] [cursor=pointer]:
+            - /url: /cmf-nothing-phone-2-pro-5g-black-128-gb/p/itmf32457aeff519
+          - text: that can appeal to the tech enthusiast in you. Powered by a MediaTek Dimensity 7300 Pro 5G processor, the mobile offers accelerated CPU performance and improved graphics output. Moreover, the processor also supports enhanced AI computing. Therefore, the phone can utilise artificial intelligence to organise your notes, voice notes, reminders, and even offer personalised summaries. Moreover, this device is also notable for its camera setup. Its triple rear-camera design allows you to click stunning pictures to capture the special moments of your life. With a 50 MP main camera, a 50 MP telephoto camera, and an 8 MP ultra-wide camera, the CMF Phone 2 Pro can redefine how you take your shots. Thanks to the AI-driven image processing system called TrueLens Engine 3, the camera’s performance can be elevated to a new level. In addition to that, the phone also has a 16 MP front camera. Therefore, you can click spontaneous self-portraits in style. Moreover, the phone also allows you to record videos in Full HD resolution. Thus, the captured footage can get a professional and cinematic touch.
+          - heading "Nothing Phone 3" [level=2] [ref=e1901]
+          - text: Enjoy the benefits of optimal performance for a prolonged period with the
+          - link "Nothing phone (3)" [ref=e1902] [cursor=pointer]:
+            - /url: /nothing-phone-3-white-256-gb/p/itm0c32a18b0df8a
+          - text: . This smartphone is equipped with a 5500 mAh battery, offering you extended screen-on time. Therefore, you do not have to worry about frequent recharging requirements. Furthermore, the device is powered by the Snapdragon 8s Gen 4 mobile platform. Consequently, it is equipped with an ARM-based Qualcomm Kryo CPU architecture. Thanks to this, this device can offer improved efficiency in image processing and handling graphics. Furthermore, the processor of this device can also provide a smooth gaming experience. Thanks to the high refresh rate and clock speeds, you can participate in intense gaming sessions without excessive glitches or lag. Moreover, this device also offers a fast cooling performance, ensuring the phone does not overheat during long periods of gaming. This way, the device can prevent damage and remain functional in the long run. Interestingly, this device also uses artificial intelligence to level up your user experience. With the help of AI, you can easily find your notes, get audio transcribed, create groups, sort and catalogue data, and more. Additionally, the device also has an IP68 rating, resisting water and dust damage for convenient use.
+          - heading "Samsung Galaxy S25" [level=2] [ref=e1903]
+          - text: Are you looking for a new smartphone to cater to your diverse needs? If so, you can have a look at the
+          - link "Samsung Galaxy S25" [ref=e1904] [cursor=pointer]:
+            - /url: /samsung-galaxy-s25-5g-icyblue-256-gb/p/itm859ebd4b08d31
+          - text: . With its sleek look and numerous practical features, this device effectively combines style with substance. The 15.75 cm (6.2) screen size ensures that you can stream your favourite films or play online games on your mobile with ease. The Full HD+ display can provide crystal-clear visuals, making the viewing experience even more immersive. So, check out the Samsung Galaxy S25 online and read the product description carefully to learn more about its specifications. Equipped with Galaxy AI, the smartphone can streamline your professional and personal projects. Moreover, the device also has an Audio Eraser, helping you to remove unwanted noise from your videos. With a 4000 mAh battery capacity, the mobile can ensure hours of screen-on time. Therefore, you do not have to worry about unwarranted interruptions or the need for frequent recharging. Thanks to the aluminium frame and Corning Gorilla Glass, the Samsung Galaxy S25 can also stay protected from rapid wear.
+          - heading "Samsung Galaxy S25 Plus" [level=2] [ref=e1905]
+          - text: Are you looking for a smartphone that can help you get stunning pictures and videos? If s, you can have a look at the
+          - link "Samsung Galaxy S25 Plus" [ref=e1906] [cursor=pointer]:
+            - /url: /samsung-galaxy-s25-plus-5g-silver-shadow-256-gb/p/itm8d76a9b476932
+          - text: . This mobile phone is equipped with a 50 MP + 10 MP + 12 MP rear camera setup, helping you get crystal-clear clicks. Moreover, the device also has a 12 MP front camera so that you can get spontaneous self-portraits. You can refer to the specifications of the Samsung Galaxy S25 Plus online to learn more about its photography and videography capabilities. The ultra-wide angle and optical zooming feature of the device can provide a professional touch to your pictures. Moreover, the device is also powered by the ProVisual Engine. As a result, you can click and edit pictures with enhanced precision. Furthermore, the Samsung Galaxy S25 Plus allows you to shoot in an improved 10-bit HDR to capture lifelike footage. In addition, the phone also has an advanced AP that can remove excess noise from the footage and improve nighttime videography. Moreover, you can also use the Audio Eraser feature, which utilises artificial intelligence to remove unwanted background sound from the recorded videos. So, check the Samsung Galaxy S25 Plus’s price and attributes at your convenience.
+          - heading "Samsung Galaxy S25 Ultra" [level=2] [ref=e1907]
+          - text: If you are considering buying a new smartphone, the
+          - link "Samsung Galaxy S25 Ultra" [ref=e1908] [cursor=pointer]:
+            - /url: /samsung-galaxy-s25-ultra-5g-titanium-black-512-gb/p/itmc5f14b041aa5b
+          - text: can come in handy for you. The 17.53 cm (6.9) display size of the device can offer an engaging feel, whether you are gaming online or streaming a series. With a significantly higher primary clock speed of 4.47 GHz, this phone can process and execute instructions seamlessly. When you are shopping for the Samsung Galaxy S25 Ultra online, you can check the specifications to learn more about the device’s attributes. If you use graphics-intensive applications, then this device can have an additional appeal to you. Equipped with an Adreno 830 GPU, the Samsung Galaxy S25 Ultra can ensure an enhanced user experience. The device is also powered by Galaxy AI, helping you with everyday tasks. Moreover, the device also has an S-pen, so you can take notes or draw with ease. In addition, If you edit videos on your phone, this device’s Audio Eraser feature can be especially useful. It uses artificial intelligence to detect unwanted noise in your video and can remove it adequately. So, check the Samsung Galaxy S25 Ultra’s price and features, and place your order.
+          - heading "OPPO Reno 12" [level=2] [ref=e1909]
+          - text: Are you looking for a new smartphone to suit all your tech needs and requirements? If yes, then the
+          - link "OPPO Reno 12" [ref=e1910] [cursor=pointer]:
+            - /url: /oppo-reno-12-5g-astro-silver-256-gb/p/itmaa6baddef2662
+          - text: can be an ideal option for you. The smartphone is available with expandable memory of upto 1 TB to fit all your files and memories safely. Additionally, it is also enabled with BeaconLink. This feature allows you to make voice calls even when there's no mobile signal. Also, the smart technology used in this phone boosts Bluetooth power, so you can still reach out to those nearby. Moreover, this smartphone is incorporated with 5G as well as a 5000 mAh battery to add functionality. If you are a photography lover, the device with a 50 MP main camera OIS and a 32 MP selfie camera will be an ideal option. In addition, the smartphone’s exterior body has a 3D fluid design that mimics the look of waves, giving it a stellar appearance. To add more to the device’s neverending features, the smartphone also has various AI functions. It includes AI Eraser 2.0, AI Best Face, AI Clear Face, AI Studio, AI Smart Image Matting 2.0, AI Recording Summary, and more. Buy OPPO Reno 12 online and enjoy its various futuristic features and benefits.
+          - heading "iPhone 15" [level=2] [ref=e1911]
+          - text: Are you looking to buy a new phone from Apple? If yes, then you can have a look at the
+          - link "iPhone 15" [ref=e1912] [cursor=pointer]:
+            - /url: /apple-iphone-15-black-128-gb/p/itm6ac6485515ae4
+          - text: . Made of aerospace-grade aluminium and infused glass, the design of this phone has a robust finish, ensuring you can use the device securely. Featuring 128 GB ROM, the device can offer faster response and processing capacity, ensuring you have a smooth and hassle-free digital experience. The iPhone is also well-equipped with a 15.49 cm (6.1) Super Retina XDR display that can ensure an immersive experience when watching a film or series or participating in an online gaming session. If you are interested in photography, this phone can also become your go-to choice. With a 48 MP main camera, the device allows you to click crystal-clear pictures with absolute ease. The device also has a 12 MP front camera that makes sure that you can click stunning selfies that can capture your special moments. This device is also compatible with USB-C, ensuring that phone charging becomes a breeze.
+          - heading "Redmi Note 13 Pro Plus" [level=2] [ref=e1913]
+          - text: Redefine your photography skills with the help of
+          - link "Redmi Note 13 Pro+" [ref=e1914] [cursor=pointer]:
+            - /url: /redmi-note-13-pro-5g-fusion-purple-256-gb/p/itmb1aa74d7307e2
+          - text: . With the help of the stunning camera settings of the device, you can capture the special moments of your life with absolute ease. The phone is well-equipped with a rear camera setting of 200 MP (OIS) + 8 MP + 2 MP that allows you to take crystal clear photos without any additional hassle. Features like depth control and long exposure can also help you to get sharp clicks with your smartphone. Moreover, if you are someone who enjoys taking self-portraits, this device can also come in handy for you. With its 16 MP front camera, you can click remarkable selfies. In addition to photography, the device might have added appeal to you if you also enjoy videography. The camera settings of the phone allow video recording up to 4 K resolution, giving them an unmatched cinematic feel. You also do not have to worry about running out of phone memory when it comes to storing these videos and photos taken. The mobile has a storage capacity of 256 GB, ensuring that your multimedia files can be saved easily.
+          - heading "Samsung Galaxy Z Fold 5" [level=2] [ref=e1915]
+          - text: Get ready to unfold a new chapter in smartphone technology with the Samsung Galaxy Z Fold 5. Crafted with precision, the device exudes sophistication with its sleek design and premium materials. Whether you're watching your favourite movies, multitasking with multiple apps, or diving into the latest mobile games, the foldable display effortlessly adapts to your needs. The immersive visuals are complemented by a buttery-smooth 120 Hz refresh rate, ensuring every swipe and scroll is as fluid as it is mesmerising. Furthermore, the device boasts a robust yet lightweight frame that effortlessly folds and unfolds, making it a suitable companion for those who demand versatility without compromising on style. The Gorilla Glass Victus on the cover and display ensures durability, while the sleek aluminium frame adds a touch of sophistication. The Multi-active Window feature allows you to run multiple apps simultaneously, transforming your device into a powerful productivity tool. Be it working on a presentation, responding to emails, or conducting a video call, the
+          - link "Samsung Z Fold 5" [ref=e1916] [cursor=pointer]:
+            - /url: /samsung-galaxy-z-fold5-icy-blue-512-gb/p/itm066a0714a4f3c
+          - text: adapts to your workflow, making every task a breeze. So shop online now and unfold a world of infinite possibilities to elevate your mobile experience like never before!
+          - heading "Oppo Find N2 Flip" [level=2] [ref=e1917]
+          - paragraph [ref=e1918]: Get the Oppo Find N2 Flip mobile phone to bring home a whole range of exciting features. Fitted with a Flexion Hinge the Oppo Find N2 folds in half to let you view calls, notifications, reminders, and more on a 8.28 cm (3.26) screen. When not using the cover screen, this phone uses its 17.27 cm (6.8) Full HD display for visuals. Made using high-grade steel and a polymer, the hinge can be folded around 400,000 times without wearing out. The phone is powered by a 4300 mAh battery that offers backup for up to 20 hours of video playback, 6 hours of video calling, and around 16 hours of internet browsing. This powerful battery can be charged to up to 50% in just 23 minutes thanks to the 44 W SUPERVOOC Flash Charge. All of these features are tied together by the MediaTek Dimensity 9000+ processor that is more than able to handle multiple operations simultaneously. The phone runs on ColorOS that compliments the aesthetic design of the phone and makes the UI clean and intuitive.
+        - heading "Mobile Brands:" [level=2] [ref=e1919]: "Mobile Brands:"
+        - table [ref=e1920]:
+          - rowgroup [ref=e1921]:
+            - row "Asus Mobile Realme Mobile iPhone Lenovo Mobile Google Pixel Mobile" [ref=e1922]:
+              - cell "Asus Mobile" [ref=e1923]:
+                - link "Asus Mobile" [ref=e1924] [cursor=pointer]:
+                  - /url: /mobiles/asus~brand/pr?sid=tyy,4io
+              - cell "Realme Mobile" [ref=e1925]:
+                - link "Realme Mobile" [ref=e1926] [cursor=pointer]:
+                  - /url: /mobiles/realme~brand/pr?sid=tyy,4io
+              - cell "iPhone" [ref=e1927]:
+                - link "iPhone" [ref=e1928] [cursor=pointer]:
+                  - /url: /mobiles/apple~brand/pr?sid=tyy,4io
+              - cell "Lenovo Mobile" [ref=e1929]:
+                - link "Lenovo Mobile" [ref=e1930] [cursor=pointer]:
+                  - /url: /lenovo-mobile-phones-store
+              - cell "Google Pixel Mobile" [ref=e1931]:
+                - link "Google Pixel Mobile" [ref=e1932] [cursor=pointer]:
+                  - /url: /mobiles/~pixel-phones/pr?sid=tyy%2C4io
+            - row "Poco Mobile HTC Mobile Mi Mobile Motorola Mobile LG Mobile" [ref=e1933]:
+              - cell "Poco Mobile" [ref=e1934]:
+                - link "Poco Mobile" [ref=e1935] [cursor=pointer]:
+                  - /url: /mobiles/poco~brand/pr?sid=tyy%2C4io
+              - cell "HTC Mobile" [ref=e1936]:
+                - link "HTC Mobile" [ref=e1937] [cursor=pointer]:
+                  - /url: /htc-mobile-phones-store
+              - cell "Mi Mobile" [ref=e1938]:
+                - link "Mi Mobile" [ref=e1939] [cursor=pointer]:
+                  - /url: /mobiles/mi~brand/pr?sid=tyy,4io
+              - cell "Motorola Mobile" [ref=e1940]:
+                - link "Motorola Mobile" [ref=e1941] [cursor=pointer]:
+                  - /url: /motorola-mobile-phones-store
+              - cell "LG Mobile" [ref=e1942]:
+                - link "LG Mobile" [ref=e1943] [cursor=pointer]:
+                  - /url: /lg-mobile-phones-store
+            - row "Nokia Mobile Iqoo Mobile Panasonic Mobile Samsung Mobile Micromax Mobile" [ref=e1944]:
+              - cell "Nokia Mobile" [ref=e1945]:
+                - link "Nokia Mobile" [ref=e1946] [cursor=pointer]:
+                  - /url: /nokia-mobile-phones-store
+              - cell "Iqoo Mobile" [ref=e1947]:
+                - link "Iqoo Mobile" [ref=e1948] [cursor=pointer]:
+                  - /url: /mobiles/iqoo~brand/pr?sid=tyy%2C4io
+              - cell "Panasonic Mobile" [ref=e1949]:
+                - link "Panasonic Mobile" [ref=e1950] [cursor=pointer]:
+                  - /url: /panasonic-mobile-phones-store
+              - cell "Samsung Mobile" [ref=e1951]:
+                - link "Samsung Mobile" [ref=e1952] [cursor=pointer]:
+                  - /url: /samsung-mobile-store
+              - cell "Micromax Mobile" [ref=e1953]:
+                - link "Micromax Mobile" [ref=e1954] [cursor=pointer]:
+                  - /url: /micromax-mobile-phones-store
+            - row "Oneplus Mobile Gionee Mobile Vivo Mobile Nothing Phone Oppo Mobile" [ref=e1955]:
+              - cell "Oneplus Mobile" [ref=e1956]:
+                - link "Oneplus Mobile" [ref=e1957] [cursor=pointer]:
+                  - /url: /mobiles/oneplus~brand/pr?sid=tyy,4io
+              - cell "Gionee Mobile" [ref=e1958]:
+                - link "Gionee Mobile" [ref=e1959] [cursor=pointer]:
+                  - /url: /gionee-mobile-phones-store
+              - cell "Vivo Mobile" [ref=e1960]:
+                - link "Vivo Mobile" [ref=e1961] [cursor=pointer]:
+                  - /url: /vivo-mobile-phones-store
+              - cell "Nothing Phone" [ref=e1962]:
+                - link "Nothing Phone" [ref=e1963] [cursor=pointer]:
+                  - /url: /mobiles/nothing~brand/pr?sid=tyy%2C4io
+              - cell "Oppo Mobile" [ref=e1964]:
+                - link "Oppo Mobile" [ref=e1965] [cursor=pointer]:
+                  - /url: /oppo-mobile-phones-store
+        - list
+        - heading "Mobiles By Screen Sizes:" [level=2] [ref=e1966]
+        - table [ref=e1967]:
+          - rowgroup [ref=e1968]:
+            - row "4 Inch Mobiles 5.5 inch Mobiles 4.5 Inch Mobiles 5.2 Inch Mobiles" [ref=e1969]:
+              - cell "4 Inch Mobiles" [ref=e1970]:
+                - link "4 Inch Mobiles" [ref=e1971] [cursor=pointer]:
+                  - /url: /mobiles/~4-inch-mobiles/pr?sid=tyy,4io
+              - cell "5.5 inch Mobiles" [ref=e1972]:
+                - link "5.5 inch Mobiles" [ref=e1973] [cursor=pointer]:
+                  - /url: /mobiles/~5-5-inch-mobiles/pr?sid=tyy,4io
+              - cell "4.5 Inch Mobiles" [ref=e1974]:
+                - link "4.5 Inch Mobiles" [ref=e1975] [cursor=pointer]:
+                  - /url: /mobiles/~4-5-inch-mobiles/pr?sid=tyy,4io
+              - cell "5.2 Inch Mobiles" [ref=e1976]:
+                - link "5.2 Inch Mobiles" [ref=e1977] [cursor=pointer]:
+                  - /url: /mobiles/~5-2-inch-mobiles/pr?sid=tyy,4io
+            - row "3.5 inch Mobiles 6 inch Mobiles 3 inch Mobiles 5 inch Mobiles" [ref=e1978]:
+              - cell "3.5 inch Mobiles" [ref=e1979]:
+                - link "3.5 inch Mobiles" [ref=e1980] [cursor=pointer]:
+                  - /url: /mobiles/~3-5-inch-mobiles/pr?sid=tyy%2C4io
+              - cell "6 inch Mobiles" [ref=e1981]:
+                - link "6 inch Mobiles" [ref=e1982] [cursor=pointer]:
+                  - /url: /mobiles/~6-inch-mobiles/pr?sid=tyy,4io
+              - cell "3 inch Mobiles" [ref=e1983]:
+                - link "3 inch Mobiles" [ref=e1984] [cursor=pointer]:
+                  - /url: /mobiles/~3-inch-mobiles/pr?sid=tyy,4io
+              - cell "5 inch Mobiles" [ref=e1985]:
+                - link "5 inch Mobiles" [ref=e1986] [cursor=pointer]:
+                  - /url: /mobiles/~5-inch-mobiles/pr?sid=tyy,4io
+        - heading "Mobiles By RAM:" [level=2] [ref=e1987]:
+          - generic [ref=e1988]: "Mobiles By RAM:"
+        - table [ref=e1989]:
+          - rowgroup [ref=e1990]:
+            - row "3 GB RAM Mobiles 2 GB RAM Mobiles 4 GB RAM Mobiles 1 GB RAM Mobiles" [ref=e1991]:
+              - cell "3 GB RAM Mobiles" [ref=e1992]:
+                - link "3 GB RAM Mobiles" [ref=e1993] [cursor=pointer]:
+                  - /url: /mobiles/~3-gb-ram-mobiles/pr?sid=tyy,4io
+              - cell "2 GB RAM Mobiles" [ref=e1994]:
+                - link "2 GB RAM Mobiles" [ref=e1995] [cursor=pointer]:
+                  - /url: /mobiles/~2-gb-ram-mobiles/pr?sid=tyy,4io
+              - cell "4 GB RAM Mobiles" [ref=e1996]:
+                - link "4 GB RAM Mobiles" [ref=e1997] [cursor=pointer]:
+                  - /url: /mobiles/~4-gb-ram-mobiles/pr?sid=tyy,4io
+              - cell "1 GB RAM Mobiles" [ref=e1998]:
+                - link "1 GB RAM Mobiles" [ref=e1999] [cursor=pointer]:
+                  - /url: /mobiles/~1-gb-ram-mobiles/pr?sid=tyy%2C4io
+            - row "6 GB RAM Mobiles" [ref=e2000]:
+              - cell "6 GB RAM Mobiles" [ref=e2001]:
+                - link "6 GB RAM Mobiles" [ref=e2002] [cursor=pointer]:
+                  - /url: /mobiles/~6-gb-ram-mobiles/pr?sid=tyy,4io
+        - heading "Apple iPhones" [level=2] [ref=e2003]
+        - table [ref=e2004]:
+          - rowgroup [ref=e2005]:
+            - row "iPhone 17 iPhone Air iPhone 17 Pro iPhone 17 Pro Max" [ref=e2006]:
+              - cell "iPhone 17" [ref=e2007]:
+                - link "iPhone 17" [ref=e2008] [cursor=pointer]:
+                  - /url: /apple-iphone-17-black-256-gb/p/itm6eb39da622cdd
+              - cell "iPhone Air" [ref=e2009]:
+                - link "iPhone Air" [ref=e2010] [cursor=pointer]:
+                  - /url: /apple-iphone-air-space-black-256-gb/p/itm98092611013dd
+              - cell "iPhone 17 Pro" [ref=e2011]:
+                - link "iPhone 17 Pro" [ref=e2012] [cursor=pointer]:
+                  - /url: /apple-iphone-17-pro-cosmic-orange-256-gb/p/itm76fe37ca9ea8c
+              - cell "iPhone 17 Pro Max" [ref=e2013]:
+                - link "iPhone 17 Pro Max" [ref=e2014] [cursor=pointer]:
+                  - /url: /apple-iphone-17-pro-max-cosmic-orange-256-gb/p/itmd38e30731883a
+            - row "iPhone 16 iPhone 16 Plus iPhone 16 Pro iPhone 16 Pro Max" [ref=e2015]:
+              - cell "iPhone 16" [ref=e2016]:
+                - link "iPhone 16" [ref=e2017] [cursor=pointer]:
+                  - /url: /apple-iphone-16-white-128-gb/p/itm7c0281cd247be
+              - cell "iPhone 16 Plus" [ref=e2018]:
+                - link "iPhone 16 Plus" [ref=e2019] [cursor=pointer]:
+                  - /url: /apple-iphone-16-plus-teal-128-gb/p/itmfa939eebe8adf
+              - cell "iPhone 16 Pro" [ref=e2020]:
+                - link "iPhone 16 Pro" [ref=e2021] [cursor=pointer]:
+                  - /url: /apple-iphone-16-pro-white-titanium-128-gb/p/itm50f720fdcec51
+              - cell "iPhone 16 Pro Max" [ref=e2022]:
+                - link "iPhone 16 Pro Max" [ref=e2023] [cursor=pointer]:
+                  - /url: /apple-iphone-16-pro-max-natural-titanium-256-gb/p/itm05ad8e674782a
+            - row "iPhone 15 iPhone 15 Plus iPhone 15 Pro iPhone 15 Pro Max" [ref=e2024]:
+              - cell "iPhone 15" [ref=e2025]:
+                - link "iPhone 15" [ref=e2026] [cursor=pointer]:
+                  - /url: /apple-iphone-15-black-128-gb/p/itm6ac6485515ae4
+              - cell "iPhone 15 Plus" [ref=e2027]:
+                - link "iPhone 15 Plus" [ref=e2028] [cursor=pointer]:
+                  - /url: /apple-iphone-15-plus-blue-128-gb/p/itm4022c14383050
+              - cell "iPhone 15 Pro" [ref=e2029]:
+                - link "iPhone 15 Pro" [ref=e2030] [cursor=pointer]:
+                  - /url: /apple-iphone-15-pro-blue-titanium-128-gb/p/itmcba9124f132a8
+              - cell "iPhone 15 Pro Max" [ref=e2031]:
+                - link "iPhone 15 Pro Max" [ref=e2032] [cursor=pointer]:
+                  - /url: /apple-iphone-15-pro-max-black-titanium-256-gb/p/itmd170cfc1dec9e
+            - row "iPhone 14 iPhone 14 Plus iPhone 14 Pro iPhone 14 Pro Max" [ref=e2033]:
+              - cell "iPhone 14" [ref=e2034]:
+                - link "iPhone 14" [ref=e2035] [cursor=pointer]:
+                  - /url: /apple-iphone-14-blue-128-gb/p/itmdb77f40da6b6d
+              - cell "iPhone 14 Plus" [ref=e2036]:
+                - link "iPhone 14 Plus" [ref=e2037] [cursor=pointer]:
+                  - /url: /apple-iphone-14-plus-blue-128-gb/p/itmac8385391b02b
+              - cell "iPhone 14 Pro" [ref=e2038]:
+                - link "iPhone 14 Pro" [ref=e2039] [cursor=pointer]:
+                  - /url: /apple-iphone-14-pro-silver-128-gb/p/itm6933eb5fb30fb
+              - cell "iPhone 14 Pro Max" [ref=e2040]:
+                - link "iPhone 14 Pro Max" [ref=e2041] [cursor=pointer]:
+                  - /url: /apple-iphone-14-pro-max-deep-purple-128-gb/p/itm5256789ae40c7
+            - row "iPhone 13 iPhone 13 Mini iPhone 13 Pro iPhone 13 Pro Max" [ref=e2042]:
+              - cell "iPhone 13" [ref=e2043]:
+                - link "iPhone 13" [ref=e2044] [cursor=pointer]:
+                  - /url: /apple-iphone-13-pink-128-gb/p/itm6e30c6ee045d2
+              - cell "iPhone 13 Mini" [ref=e2045]:
+                - link "iPhone 13 Mini" [ref=e2046] [cursor=pointer]:
+                  - /url: /apple-iphone-13-mini-starlight-128-gb/p/itmcb65606f21fd3
+              - cell "iPhone 13 Pro" [ref=e2047]:
+                - link "iPhone 13 Pro" [ref=e2048] [cursor=pointer]:
+                  - /url: /apple-iphone-13-pro-silver-128-gb/p/itm273b7a40dcf8b
+              - cell "iPhone 13 Pro Max" [ref=e2049]:
+                - link "iPhone 13 Pro Max" [ref=e2050] [cursor=pointer]:
+                  - /url: /apple-iphone-13-pro-max-sierra-blue-128-gb/p/itm5ede69d71530a
+            - row "iPhone 12 iPhone 12 Mini iPhone 12 Pro iPhone 12 Pro Max" [ref=e2051]:
+              - cell "iPhone 12" [ref=e2052]:
+                - link "iPhone 12" [ref=e2053] [cursor=pointer]:
+                  - /url: /apple-iphone-12-white-64-gb/p/itm8b88bdc03cd79
+              - cell "iPhone 12 Mini" [ref=e2054]:
+                - link "iPhone 12 Mini" [ref=e2055] [cursor=pointer]:
+                  - /url: /apple-iphone-12-mini-blue-64-gb/p/itm2883104474448
+              - cell "iPhone 12 Pro" [ref=e2056]:
+                - link "iPhone 12 Pro" [ref=e2057] [cursor=pointer]:
+                  - /url: /apple-iphone-12-pro-graphite-128-gb/p/itm03e5f2595d843
+              - cell "iPhone 12 Pro Max" [ref=e2058]:
+                - link "iPhone 12 Pro Max" [ref=e2059] [cursor=pointer]:
+                  - /url: /apple-iphone-12-pro-max-silver-128-gb/p/itm5a51ba742a17e
+        - text: Looking to upgrade? Easily
+        - link "sell old phone" [ref=e2060] [cursor=pointer]:
+          - /url: /reset-sell-store
+        - text: and switch to the latest models on Flipkart
+        - link "sale" [ref=e2061] [cursor=pointer]:
+          - /url: /offers-store
+        - text: .
+      - generic [ref=e2065]:
+        - heading "Question and Answers" [level=2] [ref=e2066]:
+          - generic [ref=e2067]: Question and Answers
+        - list [ref=e2068]:
+          - listitem [ref=e2069]:
+            - generic [ref=e2071]: Q.What are the different display options available on smartphones?
+            - generic [ref=e2073]: A.Capacitive touchscreen LCD, IPS-LCD, AMOLED, OLED, and Super AMOLED are the different display types available in smart mobile phones.
+          - listitem [ref=e2074]:
+            - generic [ref=e2076]: Q.What are the best display resolutions available on smartphones?
+            - generic [ref=e2078]: A.You can find smartphones with HD, FHD, and HD+ resolutions. The higher the display resolution, the sharper the displayed content will appear on the screen.
+          - listitem [ref=e2079]:
+            - generic [ref=e2081]: Q.What are the best quad-camera mobile phones available in India?
+            - generic [ref=e2083]: A.Redmi Note 10S, Samsung Galaxy M32, POCO X3 Pro, vivo X70 Pro, and realme 8 are some of the best mobile phones with a quad-camera setup.
+          - listitem [ref=e2084]:
+            - generic [ref=e2086]: Q.What is the benefit of fast charging in mobile phones?
+            - generic [ref=e2088]: A.Fast charging enables the mobile phone to charge faster than the current charging standard, and it can significantly reduce the time you would typically require to charge your phone.
+          - listitem [ref=e2089]:
+            - generic [ref=e2091]: Q.What are some important features to consider when buying a mobile phone?
+            - generic [ref=e2093]: A.Before purchasing a mobile phone, you must ensure that you consider features and specifications such as the battery capacity, screen size, display type, camera quality, operating system, and SIM compatibility to ensure you purchase a variant that meets all your requirements.
+          - listitem [ref=e2094]:
+            - generic [ref=e2096]: Q.What are the latest mobile models in 2025?
+            - generic [ref=e2098]:
+              - text: A.
+              - paragraph [ref=e2099]:
+                - text: iPhone 17, iPhone Air, iPhone 17 Pro, iPhone 17 Pro Max, Moto G05,
+                - generic [ref=e2100]: Oppo Reno13 pro,
+                - generic [ref=e2101]: Oppo Reno13,
+                - generic [ref=e2102]: POCO X7 pro,
+                - generic [ref=e2103]: Poco X7,
+                - generic [ref=e2104]: realme 14 Pro,
+                - generic [ref=e2105]: realme 14 Pro Plus,
+                - generic [ref=e2106]: Infinix Smart 9 HD,
+                - generic [ref=e2107]: samsung galaxy s25 5g,
+                - generic [ref=e2108]: samsung galaxy s25 plus 5g,
+                - generic [ref=e2109]: samsung galaxy s25 ultra 5g
+          - listitem [ref=e2110]:
+            - generic [ref=e2112]: Q.Which are the best mobile phone brands available in India?
+            - generic [ref=e2114]: A.Samsung, iPhone, Redmi, Realme, and POCO are some of the best mobile phone brands available in the Indian market.
+          - listitem [ref=e2115]:
+            - generic [ref=e2117]: Q.What is the minimum RAM capacity needed for a smartphone?
+            - generic [ref=e2119]: A.4 GB of RAM is considered the bare minimum for a smartphone
+          - listitem [ref=e2120]:
+            - generic [ref=e2122]: Q.What influences the speed of a mobile phone?
+            - generic [ref=e2124]: A.The number of processor cores and the higher clock speed of the processor cores can influence the speed of the mobile phone.
+          - listitem [ref=e2125]:
+            - generic [ref=e2127]: Q.What are the best feature phones available in India?
+            - generic [ref=e2129]: A.Nokia 6310, Nokia 105 SS 2021, Samsung Guru Music 2, and Samsung Metro 350 are some of the best feature phones available in India.
+          - listitem [ref=e2130]:
+            - generic [ref=e2132]: Q.How much storage capacity can I expect in a mobile phone?
+            - generic [ref=e2134]: A.Most smartphones come with an inbuilt storage capacity of 32 GB, 64 GB, and 128 GB. A few high-end models also feature 256 GB or 512 GB of storage capacity.
+      - generic [ref=e2135]:
+        - generic [ref=e2136]:
+          - generic [ref=e2137]:
+            - generic [ref=e2138]: ABOUT
+            - link "Contact Us" [ref=e2139] [cursor=pointer]:
+              - /url: /helpcentre?otracker=footer_navlinks
+            - link "About Us" [ref=e2140] [cursor=pointer]:
+              - /url: https://corporate.flipkart.net/corporate-home
+            - link "Careers" [ref=e2141] [cursor=pointer]:
+              - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+            - link "Flipkart Stories" [ref=e2142] [cursor=pointer]:
+              - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+            - link "Press" [ref=e2143] [cursor=pointer]:
+              - /url: http://stories.flipkart.com/category/top-stories/news/
+            - link "Corporate Information" [ref=e2144] [cursor=pointer]:
+              - /url: /corporate-information
+          - generic [ref=e2145]:
+            - generic [ref=e2146]: GROUP COMPANIES
+            - link "Myntra" [ref=e2147] [cursor=pointer]:
+              - /url: https://www.myntra.com/
+            - link "Cleartrip" [ref=e2148] [cursor=pointer]:
+              - /url: https://www.cleartrip.com/
+            - link "Shopsy" [ref=e2149] [cursor=pointer]:
+              - /url: https://www.shopsy.in/
+          - generic [ref=e2150]:
+            - generic [ref=e2151]: HELP
+            - link "Payments" [ref=e2152] [cursor=pointer]:
+              - /url: /pages/payments
+            - link "Shipping" [ref=e2153] [cursor=pointer]:
+              - /url: /pages/shipping
+            - link "Cancellation & Returns" [ref=e2154] [cursor=pointer]:
+              - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+            - link "FAQ" [ref=e2155] [cursor=pointer]:
+              - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+          - generic [ref=e2156]:
+            - generic [ref=e2157]: CONSUMER POLICY
+            - link "Cancellation & Returns" [ref=e2158] [cursor=pointer]:
+              - /url: /pages/returnpolicy?otracker=footer_navlinks
+            - link "Terms Of Use" [ref=e2159] [cursor=pointer]:
+              - /url: /pages/terms?otracker=footer_navlinks
+            - link "Security" [ref=e2160] [cursor=pointer]:
+              - /url: /pages/paymentsecurity?otracker=footer_navlinks
+            - link "Privacy" [ref=e2161] [cursor=pointer]:
+              - /url: /pages/privacypolicy?otracker=footer_navlinks
+            - link "Sitemap" [ref=e2162] [cursor=pointer]:
+              - /url: /sitemap?otracker=footer_navlinks
+            - link "Grievance Redressal" [ref=e2163] [cursor=pointer]:
+              - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+            - link "EPR Compliance" [ref=e2164] [cursor=pointer]:
+              - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+          - generic [ref=e2166]:
+            - generic [ref=e2168]: "Mail Us:"
+            - generic [ref=e2171]:
+              - paragraph [ref=e2172]: Flipkart Internet Private Limited,
+              - paragraph [ref=e2173]: Buildings Alyssa, Begonia &
+              - paragraph [ref=e2174]: Clove Embassy Tech Village,
+              - paragraph [ref=e2175]: Outer Ring Road, Devarabeesanahalli Village,
+              - paragraph [ref=e2176]: Bengaluru, 560103,
+              - paragraph [ref=e2177]: Karnataka, India
+            - generic [ref=e2178]: Social
+            - generic [ref=e2179]:
+              - link [ref=e2181] [cursor=pointer]:
+                - /url: https://www.facebook.com/flipkart
+                - img [ref=e2182] [cursor=pointer]
+              - link [ref=e2184] [cursor=pointer]:
+                - /url: https://www.twitter.com/flipkart
+                - img [ref=e2185] [cursor=pointer]
+              - link [ref=e2187] [cursor=pointer]:
+                - /url: https://www.youtube.com/flipkart
+                - img [ref=e2188] [cursor=pointer]
+              - link [ref=e2190] [cursor=pointer]:
+                - /url: https://www.instagram.com/flipkart
+                - img [ref=e2191] [cursor=pointer]
+          - generic [ref=e2193]:
+            - generic [ref=e2195]: "Registered Office Address:"
+            - generic [ref=e2198]:
+              - paragraph [ref=e2199]: Flipkart Internet Private Limited,
+              - paragraph [ref=e2200]: Buildings Alyssa, Begonia &
+              - paragraph [ref=e2201]: Clove Embassy Tech Village,
+              - paragraph [ref=e2202]: Outer Ring Road, Devarabeesanahalli Village,
+              - paragraph [ref=e2203]: Bengaluru, 560103,
+              - paragraph [ref=e2204]: Karnataka, India
+              - paragraph [ref=e2205]: "CIN : U51109KA2012PTC066107"
+              - paragraph [ref=e2206]:
+                - text: "Telephone:"
+                - link "044-45614700" [ref=e2207] [cursor=pointer]:
+                  - /url: tel:044-45614700
+                - text: /
+                - link "044-67415800" [ref=e2208] [cursor=pointer]:
+                  - /url: tel:044-67415800
+        - generic [ref=e2210]:
+          - generic [ref=e2211]:
+            - img [ref=e2212]
+            - link "Become a Seller" [ref=e2213] [cursor=pointer]:
+              - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+              - generic [ref=e2214] [cursor=pointer]: Become a Seller
+          - generic [ref=e2215]:
+            - img [ref=e2216]
+            - link "Advertise" [ref=e2217] [cursor=pointer]:
+              - /url: https://brands.flipkart.com
+              - generic [ref=e2218] [cursor=pointer]: Advertise
+          - generic [ref=e2219]:
+            - img [ref=e2220]
+            - link "Gift Cards" [ref=e2221] [cursor=pointer]:
+              - /url: /the-gift-card-store?otracker=footer_navlinks
+              - generic [ref=e2222] [cursor=pointer]: Gift Cards
+          - generic [ref=e2223]:
+            - img [ref=e2224]
+            - link "Help Center" [ref=e2225] [cursor=pointer]:
+              - /url: /helpcentre?otracker=footer_navlinks
+              - generic [ref=e2226] [cursor=pointer]: Help Center
+          - generic [ref=e2227]:
+            - text: © 2007-2025
+            - generic [ref=e2228]: Flipkart.com
+          - img [ref=e2229]
+```

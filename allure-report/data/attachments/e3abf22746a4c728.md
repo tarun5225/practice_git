@@ -1,0 +1,242 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+    - separator [ref=e8]
+  - banner [ref=e9]:
+    - navigation "Primary" [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - link "Amazon.in" [ref=e14] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to New Delhi 110002 Update location" [ref=e17] [cursor=pointer]:
+            - generic [ref=e19] [cursor=pointer]:
+              - generic [ref=e20] [cursor=pointer]: Delivering to New Delhi 110002
+              - generic [ref=e21] [cursor=pointer]: Update location
+        - search [ref=e24]:
+          - generic [ref=e27]:
+            - generic [ref=e29]: All
+            - combobox "Select the department you want to search in" [ref=e31] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Fresh Meat"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e34]: IPhone 17 Air
+          - button "Go" [ref=e38] [cursor=pointer]
+        - generic [ref=e40]:
+          - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e42] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+            - generic [ref=e45] [cursor=pointer]:
+              - img "India" [ref=e46] [cursor=pointer]
+              - generic [ref=e47] [cursor=pointer]: EN
+          - link "Hello, sign in Account & Lists" [ref=e49] [cursor=pointer]:
+            - /url: https://www.amazon.in/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%2Fref%3Dnb_sb_noss%2F%3F_encoding%3DUTF8%26field-keywords%3DIPhone%252017%2520Air%26url%3Dsearch-alias%253Daps%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+            - generic [ref=e51] [cursor=pointer]: Hello, sign in
+            - generic [ref=e52] [cursor=pointer]: Account & Lists
+          - link "Returns & Orders" [ref=e53] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e54] [cursor=pointer]: Returns
+            - generic [ref=e55] [cursor=pointer]: "& Orders"
+          - link "0 items in cart" [ref=e56] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e58] [cursor=pointer]: "0"
+            - generic [ref=e61] [cursor=pointer]: Cart
+      - generic [ref=e62]:
+        - button "Open All Categories Menu" [ref=e64] [cursor=pointer]:
+          - generic [ref=e66] [cursor=pointer]: All
+        - list [ref=e70]:
+          - listitem [ref=e71]:
+            - link "Fresh" [ref=e73] [cursor=pointer]:
+              - /url: /fresh?ref_=nav_cs_grocery
+              - generic [ref=e74] [cursor=pointer]: Fresh
+          - listitem [ref=e75]:
+            - link "MX Player" [ref=e77] [cursor=pointer]:
+              - /url: /minitv?ref_=nav_avod_desktop_topnav
+          - listitem [ref=e78]:
+            - link "Sell" [ref=e80] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e81]:
+            - link "Bestsellers" [ref=e83] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e84]:
+            - link "Today's Deals" [ref=e86] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e87]:
+            - link "Mobiles" [ref=e89] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e90]:
+            - link "Electronics" [ref=e92] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e93]:
+            - link "New Releases" [ref=e95] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e96]:
+            - link "Customer Service" [ref=e98] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e99]:
+            - link "Prime" [ref=e101] [cursor=pointer]:
+              - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - generic [ref=e102] [cursor=pointer]: Prime
+          - listitem [ref=e103]:
+            - link "Fashion" [ref=e105] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e106]:
+            - link "Home & Kitchen" [ref=e108] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e109]:
+            - link "Amazon Pay" [ref=e111] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e112]:
+            - link "Computers" [ref=e114] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e115]:
+            - link "Books" [ref=e117] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e118]:
+            - link "Home Improvement" [ref=e120] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e121]:
+            - link "Beauty & Personal Care" [ref=e123] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e124]:
+            - link "Car & Motorbike" [ref=e126] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e127]:
+            - link "Toys & Games" [ref=e129] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e130]:
+            - link "Gift Cards" [ref=e132] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e133]:
+            - link "Video Games" [ref=e135] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e136]:
+            - link "Sports, Fitness & Outdoors" [ref=e138] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e139]:
+            - link "Custom Products" [ref=e141] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e142]:
+            - link "Grocery & Gourmet Foods" [ref=e144] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e145]:
+            - link "Health, Household & Personal Care" [ref=e147] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e148]:
+            - link "Audible" [ref=e150] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e151]:
+            - link "Pet Supplies" [ref=e153] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e154]:
+            - link "AmazonBasics" [ref=e156] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e157]:
+            - link "Baby" [ref=e159] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e160]:
+            - link "Subscribe & Save" [ref=e162] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e163]:
+            - link "Gift Ideas" [ref=e165] [cursor=pointer]:
+              - /url: /gcx/-/gfhz/?ref_=nav_cs_giftfinder
+          - listitem [ref=e166]:
+            - link "Flights" [ref=e168] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+  - generic [ref=e175]:
+    - 'heading "1-16 of over 1,000 results for \"IPhone 17 Air\" Sort by: Featured" [level=1] [ref=e178]':
+      - generic [ref=e179]:
+        - heading "1-16 of over 1,000 results for \"IPhone 17 Air\"" [level=2] [ref=e184]:
+          - generic [ref=e185]: 1-16 of over 1,000 results for
+          - generic [ref=e187]: "\"IPhone 17 Air\""
+        - generic [ref=e192]:
+          - generic [ref=e193]: "Sort by:"
+          - combobox "Sort by:" [ref=e194]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [ref=e197] [cursor=pointer]:
+            - generic [ref=e198] [cursor=pointer]: "Sort by:"
+            - generic [ref=e199] [cursor=pointer]: Featured
+    - generic [ref=e205]:
+      - generic [ref=e209]:
+        - link "Sponsored ad from Apple India. \"Built for Apple Intelligence.\" Shop Apple India." [ref=e210] [cursor=pointer]:
+          - /url: https://aax-eu-zaz.amazon.in/x/c/JBsJQfzBOUDG2sAqbvhGw-IAAAGZvjJtiwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAhW64T/clv1_CEuOPUxokZA0iHrVdfgp6WT1bS1Cd7A8q7wf6Hmn_c8px38WplbBDv018HHz9hvVjq0yzpNb3X7OfU1nAmcAKFdnHWe0O5fKNksEeWppVh6MFqogskfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7r9aIsUYmef1aK1xkuNcA7FBIOT3_cq0eVrbNPflqGCAuKNCJhR791IZAUNja4VgvJ2HKEFxl57NxGW_yWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15OJFshzkYzIrNYDAleWUnhNom97UzNmgNQieGz15Chw__BMN33lwFjn5u9pIc_ssMDyyXAHMNzZvwKsne5P7mG3RQKgTikCHxZoxX_D1FzfQHSP29sKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFGqb64tXgFj8qxOsWvoMSRqUS8_ECT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fL5Qpnajjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjli4obxhGz8XCXP507zyKYXz9X3gjJgPXkHlvClysJWov4fYodu4IqKI29ghX4GvDYavhI2BAKpn5ANuD2Viu8DA2AJFgVA9aXc9O4Vtli-DeqMW_jehxddmjSPJBNJJ0T70Lk4FANh8NZ-px0nggHcvNvGkcaFc5B9W9IWeQCju7aCJkK62W4tnCOa5MjG09KMDkL-ZKUSrNdewMjIIjpkWVbQUaxhwzI3vtAmVuS3iCmASGPICW9i84skvxJdRAGePkQfCPYFXQ5jlvl1mZEkkFl1zxvyc/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=AUuG6vGTYi&ref_=sbx_be_s_sparkle_lsscd_bkgd&pd_rd_w=BLOiv&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=4EJDC2NQ1RS4BHCD61NY&pd_rd_wg=IjJpJ&pd_rd_r=04f23fd2-9950-488d-ab26-c1e13648a4e9
+        - generic:
+          - generic:
+            - link "Apple India" [ref=e211] [cursor=pointer]:
+              - /url: https://aax-eu-zaz.amazon.in/x/c/JBsJQfzBOUDG2sAqbvhGw-IAAAGZvjJtiwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAhW64T/clv1_CEuOPUxokZA0iHrVdfgp6WT1bS1Cd7A8q7wf6Hmn_c8px38WplbBDv018HHz9hvVjq0yzpNb3X7OfU1nAmcAKFdnHWe0O5fKNksEeWppVh6MFqogskfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7r9aIsUYmef1aK1xkuNcA7FBIOT3_cq0eVrbNPflqGCAuKNCJhR791IZAUNja4VgvJ2HKEFxl57NxGW_yWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15OJFshzkYzIrNYDAleWUnhNom97UzNmgNQieGz15Chw__BMN33lwFjn5u9pIc_ssMDyyXAHMNzZvwKsne5P7mG3RQKgTikCHxZoxX_D1FzfQHSP29sKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFGqb64tXgFj8qxOsWvoMSRqUS8_ECT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fL5Qpnajjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjli4obxhGz8XCXP507zyKYXz9X3gjJgPXkHlvClysJWov4fYodu4IqKI29ghX4GvDYavhI2BAKpn5ANuD2Viu8DA2AJFgVA9aXc9O4Vtli-DeqMW_jehxddmjSPJBNJJ0T70Lk4FANh8NZ-px0nggHcvNvGkcaFc5B9W9IWeQCju7aCJkK62W4tnCOa5MjG09KMDkL-ZKUSrNdewMjIIjpkWVbQUaxhwzI3vtAmVuS3iCmASGPICW9i84skvxJdRAGePkQfCPYFXQ5jlvl1mZEkkFl1zxvyc/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=AUuG6vGTYi&ref_=sbx_be_s_sparkle_lsscd_ls&pd_rd_w=BLOiv&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=4EJDC2NQ1RS4BHCD61NY&pd_rd_wg=IjJpJ&pd_rd_r=04f23fd2-9950-488d-ab26-c1e13648a4e9
+              - img "Apple India" [ref=e213] [cursor=pointer]
+            - generic:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JBsJQfzBOUDG2sAqbvhGw-IAAAGZvjJtiwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAhW64T/clv1_CEuOPUxokZA0iHrVdfgp6WT1bS1Cd7A8q7wf6Hmn_c8px38WplbBDv018HHz9hvVjq0yzpNb3X7OfU1nAmcAKFdnHWe0O5fKNksEeWppVh6MFqogskfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7r9aIsUYmef1aK1xkuNcA7FBIOT3_cq0eVrbNPflqGCAuKNCJhR791IZAUNja4VgvJ2HKEFxl57NxGW_yWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15OJFshzkYzIrNYDAleWUnhNom97UzNmgNQieGz15Chw__BMN33lwFjn5u9pIc_ssMDyyXAHMNzZvwKsne5P7mG3RQKgTikCHxZoxX_D1FzfQHSP29sKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFGqb64tXgFj8qxOsWvoMSRqUS8_ECT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fL5Qpnajjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjli4obxhGz8XCXP507zyKYXz9X3gjJgPXkHlvClysJWov4fYodu4IqKI29ghX4GvDYavhI2BAKpn5ANuD2Viu8DA2AJFgVA9aXc9O4Vtli-DeqMW_jehxddmjSPJBNJJ0T70Lk4FANh8NZ-px0nggHcvNvGkcaFc5B9W9IWeQCju7aCJkK62W4tnCOa5MjG09KMDkL-ZKUSrNdewMjIIjpkWVbQUaxhwzI3vtAmVuS3iCmASGPICW9i84skvxJdRAGePkQfCPYFXQ5jlvl1mZEkkFl1zxvyc/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=AUuG6vGTYi&ref_=sbx_be_s_sparkle_lsscd_ls&pd_rd_w=BLOiv&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=4EJDC2NQ1RS4BHCD61NY&pd_rd_wg=IjJpJ&pd_rd_r=04f23fd2-9950-488d-ab26-c1e13648a4e9
+                  - link "Apple India" [ref=e214] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JBsJQfzBOUDG2sAqbvhGw-IAAAGZvjJtiwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAhW64T/clv1_CEuOPUxokZA0iHrVdfgp6WT1bS1Cd7A8q7wf6Hmn_c8px38WplbBDv018HHz9hvVjq0yzpNb3X7OfU1nAmcAKFdnHWe0O5fKNksEeWppVh6MFqogskfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7r9aIsUYmef1aK1xkuNcA7FBIOT3_cq0eVrbNPflqGCAuKNCJhR791IZAUNja4VgvJ2HKEFxl57NxGW_yWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15OJFshzkYzIrNYDAleWUnhNom97UzNmgNQieGz15Chw__BMN33lwFjn5u9pIc_ssMDyyXAHMNzZvwKsne5P7mG3RQKgTikCHxZoxX_D1FzfQHSP29sKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFGqb64tXgFj8qxOsWvoMSRqUS8_ECT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fL5Qpnajjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjli4obxhGz8XCXP507zyKYXz9X3gjJgPXkHlvClysJWov4fYodu4IqKI29ghX4GvDYavhI2BAKpn5ANuD2Viu8DA2AJFgVA9aXc9O4Vtli-DeqMW_jehxddmjSPJBNJJ0T70Lk4FANh8NZ-px0nggHcvNvGkcaFc5B9W9IWeQCju7aCJkK62W4tnCOa5MjG09KMDkL-ZKUSrNdewMjIIjpkWVbQUaxhwzI3vtAmVuS3iCmASGPICW9i84skvxJdRAGePkQfCPYFXQ5jlvl1mZEkkFl1zxvyc/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=AUuG6vGTYi&ref_=sbx_be_s_sparkle_lsscd_logo&pd_rd_w=BLOiv&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=4EJDC2NQ1RS4BHCD61NY&pd_rd_wg=IjJpJ&pd_rd_r=04f23fd2-9950-488d-ab26-c1e13648a4e9
+                    - img "Apple India" [ref=e216] [cursor=pointer]
+                  - link "Built for Apple Intelligence." [ref=e217] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JBsJQfzBOUDG2sAqbvhGw-IAAAGZvjJtiwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAhW64T/clv1_CEuOPUxokZA0iHrVdfgp6WT1bS1Cd7A8q7wf6Hmn_c8px38WplbBDv018HHz9hvVjq0yzpNb3X7OfU1nAmcAKFdnHWe0O5fKNksEeWppVh6MFqogskfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7r9aIsUYmef1aK1xkuNcA7FBIOT3_cq0eVrbNPflqGCAuKNCJhR791IZAUNja4VgvJ2HKEFxl57NxGW_yWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15OJFshzkYzIrNYDAleWUnhNom97UzNmgNQieGz15Chw__BMN33lwFjn5u9pIc_ssMDyyXAHMNzZvwKsne5P7mG3RQKgTikCHxZoxX_D1FzfQHSP29sKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFGqb64tXgFj8qxOsWvoMSRqUS8_ECT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fL5Qpnajjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjli4obxhGz8XCXP507zyKYXz9X3gjJgPXkHlvClysJWov4fYodu4IqKI29ghX4GvDYavhI2BAKpn5ANuD2Viu8DA2AJFgVA9aXc9O4Vtli-DeqMW_jehxddmjSPJBNJJ0T70Lk4FANh8NZ-px0nggHcvNvGkcaFc5B9W9IWeQCju7aCJkK62W4tnCOa5MjG09KMDkL-ZKUSrNdewMjIIjpkWVbQUaxhwzI3vtAmVuS3iCmASGPICW9i84skvxJdRAGePkQfCPYFXQ5jlvl1mZEkkFl1zxvyc/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=AUuG6vGTYi&ref_=sbx_be_s_sparkle_lsscd_hl&pd_rd_w=BLOiv&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=4EJDC2NQ1RS4BHCD61NY&pd_rd_wg=IjJpJ&pd_rd_r=04f23fd2-9950-488d-ab26-c1e13648a4e9
+                    - generic [ref=e219] [cursor=pointer]: Built for Apple Intelligence.
+                  - link "Shop Apple India" [ref=e220] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JBsJQfzBOUDG2sAqbvhGw-IAAAGZvjJtiwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAhW64T/clv1_CEuOPUxokZA0iHrVdfgp6WT1bS1Cd7A8q7wf6Hmn_c8px38WplbBDv018HHz9hvVjq0yzpNb3X7OfU1nAmcAKFdnHWe0O5fKNksEeWppVh6MFqogskfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7r9aIsUYmef1aK1xkuNcA7FBIOT3_cq0eVrbNPflqGCAuKNCJhR791IZAUNja4VgvJ2HKEFxl57NxGW_yWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15OJFshzkYzIrNYDAleWUnhNom97UzNmgNQieGz15Chw__BMN33lwFjn5u9pIc_ssMDyyXAHMNzZvwKsne5P7mG3RQKgTikCHxZoxX_D1FzfQHSP29sKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFGqb64tXgFj8qxOsWvoMSRqUS8_ECT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fL5Qpnajjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjli4obxhGz8XCXP507zyKYXz9X3gjJgPXkHlvClysJWov4fYodu4IqKI29ghX4GvDYavhI2BAKpn5ANuD2Viu8DA2AJFgVA9aXc9O4Vtli-DeqMW_jehxddmjSPJBNJJ0T70Lk4FANh8NZ-px0nggHcvNvGkcaFc5B9W9IWeQCju7aCJkK62W4tnCOa5MjG09KMDkL-ZKUSrNdewMjIIjpkWVbQUaxhwzI3vtAmVuS3iCmASGPICW9i84skvxJdRAGePkQfCPYFXQ5jlvl1mZEkkFl1zxvyc/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=AUuG6vGTYi&ref_=sbx_be_s_sparkle_lsscd_cta&pd_rd_w=BLOiv&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=4EJDC2NQ1RS4BHCD61NY&pd_rd_wg=IjJpJ&pd_rd_r=04f23fd2-9950-488d-ab26-c1e13648a4e9
+                    - generic [ref=e223] [cursor=pointer]: Shop Apple India
+        - generic [ref=e224]:
+          - link [ref=e225] [cursor=pointer]:
+            - /url: https://aax-eu-zaz.amazon.in/x/c/JBsJQfzBOUDG2sAqbvhGw-IAAAGZvjJtiwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAhW64T/clv1_CEuOPUxokZA0iHrVdfgp6WT1bS1Cd7A8q7wf6Hmn_c8px38WplbBDv018HHz9hvVjq0yzpNb3X7OfU1nAmcAKFdnHWe0O5fKNksEeWppVh6MFqogskfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7r9aIsUYmef1aK1xkuNcA7FBIOT3_cq0eVrbNPflqGCAuKNCJhR791IZAUNja4VgvJ2HKEFxl57NxGW_yWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M15OJFshzkYzIrNYDAleWUnhNom97UzNmgNQieGz15Chw__BMN33lwFjn5u9pIc_ssMDyyXAHMNzZvwKsne5P7mG3RQKgTikCHxZoxX_D1FzfQHSP29sKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFGqb64tXgFj8qxOsWvoMSRqUS8_ECT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fL5Qpnajjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjli4obxhGz8XCXP507zyKYXz9X3gjJgPXkHlvClysJWov4fYodu4IqKI29ghX4GvDYavhI2BAKpn5ANuD2Viu8DA2AJFgVA9aXc9O4Vtli-DeqMW_jehxddmjSPJBNJJ0T70Lk4FANh8NZ-px0nggHcvNvGkcaFc5B9W9IWeQCju7aCJkK62W4tnCOa5MjG09KMDkL-ZKUSrNdewMjIIjpkWVbQUaxhwzI3vtAmVuS3iCmASGPICW9i84skvxJdRAGePkQfCPYFXQ5jlvl1mZEkkFl1zxvyc/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=AUuG6vGTYi&ref_=sbx_be_s_sparkle_lsscd_bkgd&pd_rd_w=BLOiv&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=4EJDC2NQ1RS4BHCD61NY&pd_rd_wg=IjJpJ&pd_rd_r=04f23fd2-9950-488d-ab26-c1e13648a4e9
+          - button "Leave feedback on Sponsored ad" [ref=e229] [cursor=pointer]: Sponsored
+      - heading "Results" [level=2] [ref=e236]
+```

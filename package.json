@@ -1,0 +1,23 @@
+{
+  "name": "playwright-ai-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.3.0",
+    "@zerostep/playwright": "^0.1.5",
+    "allure": "^3.0.0-beta.18",
+    "allure-playwright": "^3.4.2",
+    "playwright": "^1.55.0"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "allure-commandline": "^2.34.1",
+    "g": "^2.0.1"
+  }
+}

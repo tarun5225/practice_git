@@ -1,0 +1,2047 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "Results" [ref=e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+    - separator [ref=e10]
+    - heading "Keyboard shortcuts" [level=2] [ref=e11]
+    - list "Keyboard shortcuts" [ref=e12]:
+      - listitem [ref=e13]:
+        - link "Search, alt, forward slash" [ref=e14]:
+          - generic [ref=e15]:
+            - generic [ref=e16]: Search
+            - generic [ref=e17]:
+              - generic [ref=e18]: alt
+              - generic [ref=e19]: +
+              - generic [ref=e20]: /
+      - listitem [ref=e21]:
+        - link "Cart, shift, alt, c" [ref=e22]:
+          - generic [ref=e23]:
+            - generic [ref=e24]: Cart
+            - generic [ref=e25]:
+              - generic [ref=e26]: shift
+              - generic [ref=e27]: +
+              - generic [ref=e28]: alt
+              - generic [ref=e29]: +
+              - generic [ref=e30]: C
+      - listitem [ref=e31]:
+        - link "Home, shift, alt, h" [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]: Home
+            - generic [ref=e35]:
+              - generic [ref=e36]: shift
+              - generic [ref=e37]: +
+              - generic [ref=e38]: alt
+              - generic [ref=e39]: +
+              - generic [ref=e40]: H
+      - listitem [ref=e41]:
+        - link "Your orders, shift, alt, o" [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: Orders
+            - generic [ref=e45]:
+              - generic [ref=e46]: shift
+              - generic [ref=e47]: +
+              - generic [ref=e48]: alt
+              - generic [ref=e49]: +
+              - generic [ref=e50]: O
+      - listitem [ref=e51]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53] [cursor=pointer]:
+            - generic [ref=e54] [cursor=pointer]: Show/Hide shortcuts
+            - generic [ref=e55] [cursor=pointer]:
+              - generic [ref=e56] [cursor=pointer]: shift
+              - generic [ref=e57] [cursor=pointer]: +
+              - generic [ref=e58] [cursor=pointer]: alt
+              - generic [ref=e59] [cursor=pointer]: +
+              - generic [ref=e60] [cursor=pointer]: Z
+    - generic [ref=e67]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e68]:
+    - navigation "Primary" [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - link "Amazon.in" [ref=e73] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to New Delhi 110003 Update location" [ref=e76] [cursor=pointer]:
+            - generic [ref=e78] [cursor=pointer]:
+              - generic [ref=e79] [cursor=pointer]: Delivering to New Delhi 110003
+              - generic [ref=e80] [cursor=pointer]: Update location
+        - search [ref=e83]:
+          - generic [ref=e86]:
+            - generic [ref=e88]: All
+            - combobox "Select the department you want to search in" [ref=e90] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e93]: IPhone 17 Air
+          - button "Go" [ref=e97] [cursor=pointer]
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e101] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e104] [cursor=pointer]:
+                - img "India" [ref=e105] [cursor=pointer]
+                - generic [ref=e106] [cursor=pointer]: EN
+            - button "Expand to Change Language or Country" [ref=e107] [cursor=pointer]
+          - generic [ref=e108]:
+            - link "Hello, sign in Account & Lists" [ref=e109] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fs%3Fk%3DIPhone%2B17%2BAir%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e111] [cursor=pointer]: Hello, sign in
+              - generic [ref=e112] [cursor=pointer]: Account & Lists
+            - button "Expand Account and Lists" [ref=e113] [cursor=pointer]
+          - link "Returns & Orders" [ref=e114] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e115] [cursor=pointer]: Returns
+            - generic [ref=e116] [cursor=pointer]: "& Orders"
+          - link "0 items in cart" [ref=e117] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e119] [cursor=pointer]: "0"
+            - generic [ref=e122] [cursor=pointer]: Cart
+      - generic [ref=e123]:
+        - button "Open All Categories Menu" [ref=e125] [cursor=pointer]:
+          - generic [ref=e127] [cursor=pointer]: All
+        - list [ref=e131]:
+          - listitem [ref=e132]:
+            - link "Fresh" [ref=e134] [cursor=pointer]:
+              - /url: /fresh?ref_=nav_cs_fresh
+          - listitem [ref=e135]:
+            - link "MX Player" [ref=e137] [cursor=pointer]:
+              - /url: /minitv?ref_=nav_avod_desktop_topnav
+          - listitem [ref=e138]:
+            - link "Sell" [ref=e140] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e141]:
+            - link "Bestsellers" [ref=e143] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e144]:
+            - link "Today's Deals" [ref=e146] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e147]:
+            - link "Mobiles" [ref=e149] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e150]:
+            - link "Electronics" [ref=e152] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e153]:
+            - link "New Releases" [ref=e155] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e156]:
+            - link "Customer Service" [ref=e158] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e159]:
+            - generic [ref=e160]:
+              - link "Prime" [ref=e161] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+                - generic [ref=e162] [cursor=pointer]: Prime
+              - button "Prime Details" [ref=e163] [cursor=pointer]
+          - listitem [ref=e164]:
+            - link "Fashion" [ref=e166] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e167]:
+            - link "Home & Kitchen" [ref=e169] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e170]:
+            - link "Amazon Pay" [ref=e172] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e173]:
+            - link "Computers" [ref=e175] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e176]:
+            - link "Books" [ref=e178] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e179]:
+            - link "Home Improvement" [ref=e181] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e182]:
+            - link "Beauty & Personal Care" [ref=e184] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e185]:
+            - link "Car & Motorbike" [ref=e187] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e188]:
+            - link "Toys & Games" [ref=e190] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e191]:
+            - link "Gift Cards" [ref=e193] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e194]:
+            - link "Video Games" [ref=e196] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e197]:
+            - link "Sports, Fitness & Outdoors" [ref=e199] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e200]:
+            - link "Custom Products" [ref=e202] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e203]:
+            - link "Grocery & Gourmet Foods" [ref=e205] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e206]:
+            - link "Health, Household & Personal Care" [ref=e208] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e209]:
+            - link "Audible" [ref=e211] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e212]:
+            - link "Pet Supplies" [ref=e214] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e215]:
+            - link "AmazonBasics" [ref=e217] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e218]:
+            - link "Baby" [ref=e220] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e221]:
+            - link "Subscribe & Save" [ref=e223] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e224]:
+            - link "Gift Ideas" [ref=e226] [cursor=pointer]:
+              - /url: /gcx/-/gfhz/?ref_=nav_cs_giftfinder
+          - listitem [ref=e227]:
+            - link "Flights" [ref=e229] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+      - dialog [ref=e232]
+  - generic [ref=e236]:
+    - 'heading "1-16 of over 2,000 results for \"IPhone 17 Air\" Sort by: Featured" [level=1] [ref=e239]':
+      - generic [ref=e240]:
+        - heading "1-16 of over 2,000 results for \"IPhone 17 Air\"" [level=2] [ref=e245]:
+          - generic [ref=e246]: 1-16 of over 2,000 results for
+          - generic [ref=e248]: "\"IPhone 17 Air\""
+        - generic [ref=e253]:
+          - generic [ref=e254]: "Sort by:"
+          - combobox "Sort by:" [ref=e255]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [ref=e258] [cursor=pointer]:
+            - generic [ref=e259] [cursor=pointer]: "Sort by:"
+            - generic [ref=e260] [cursor=pointer]: Featured
+    - generic [ref=e262]:
+      - generic [ref=e264]:
+        - generic [ref=e266]:
+          - generic [ref=e270]:
+            - link "Sponsored ad from Apple India. \"iPhone 16. Built for Apple Intelligence.\" Shop Apple India." [ref=e271] [cursor=pointer]:
+              - /url: https://aax-eu-zaz.amazon.in/x/c/JDEzdo29UFP6hXshoRfjbVsAAAGZx9RvVgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBwGwrm/clv1_CEuOPUxokZA0iHrVf9sLmSDaGUlGFKMbuYYo9RLP0f9K139eok6OCf018HHz9hvVjq0yzpNb3X7OfU16AmcAInRFbSObT_POVVgja1BeS3XkOppDokfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflqfnNN6RDN128N9YYB00gYEr6tBJGbdt9FN-NHmo_yWr3JYqfnqDdhxLjmOcuEwl_RLILeutdkZLf7rBhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFEu7X7uEEwi_mKNsG1vtyLs32Jz26T93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fI5Qpo6zjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjlmQWbxhGz8XCXP507zyKXnztBA0T3-ysgV3fs3VOz1wH1m6vTXKDnJB1Zve-57VtrIAiVTZjMd27GseHwEeg6i9rWI0hA1RLQM8PoE1-jr2Z8sP-ifZwZM7jQPAvdYF7VqJ0xZZEPEEHe_M5wzAjH5TS8nwCawMmT9DiPWzIGya7KW83HoTjg56WDopm8EYOCfa5Rf1YaQyWWJYNhoM2pwaYWiU5gCAeHksdKy--Ig4qjl1Df-rLrBo8tlr1JJRbaLcNdMT_UZUXaYI9SUKvs2gj05v76KODfEljLdc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A0559447VS2427YC1LD2&pd_rd_plhdr=t&aaxitk=8feaa560bafe46078f2f34a1db3de549&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=GSaCR4KivH&ref_=sbx_be_s_sparkle_lsscd_bkgd&pd_rd_w=U1Oon&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=YEOHQ&pd_rd_r=8f140dd9-7564-4d1c-acea-32a0cdc0d6e9
+            - generic:
+              - generic:
+                - link "Apple India" [ref=e272] [cursor=pointer]:
+                  - /url: https://aax-eu-zaz.amazon.in/x/c/JDEzdo29UFP6hXshoRfjbVsAAAGZx9RvVgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBwGwrm/clv1_CEuOPUxokZA0iHrVf9sLmSDaGUlGFKMbuYYo9RLP0f9K139eok6OCf018HHz9hvVjq0yzpNb3X7OfU16AmcAInRFbSObT_POVVgja1BeS3XkOppDokfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflqfnNN6RDN128N9YYB00gYEr6tBJGbdt9FN-NHmo_yWr3JYqfnqDdhxLjmOcuEwl_RLILeutdkZLf7rBhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFEu7X7uEEwi_mKNsG1vtyLs32Jz26T93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fI5Qpo6zjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjlmQWbxhGz8XCXP507zyKXnztBA0T3-ysgV3fs3VOz1wH1m6vTXKDnJB1Zve-57VtrIAiVTZjMd27GseHwEeg6i9rWI0hA1RLQM8PoE1-jr2Z8sP-ifZwZM7jQPAvdYF7VqJ0xZZEPEEHe_M5wzAjH5TS8nwCawMmT9DiPWzIGya7KW83HoTjg56WDopm8EYOCfa5Rf1YaQyWWJYNhoM2pwaYWiU5gCAeHksdKy--Ig4qjl1Df-rLrBo8tlr1JJRbaLcNdMT_UZUXaYI9SUKvs2gj05v76KODfEljLdc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A0559447VS2427YC1LD2&pd_rd_plhdr=t&aaxitk=8feaa560bafe46078f2f34a1db3de549&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=GSaCR4KivH&ref_=sbx_be_s_sparkle_lsscd_ls&pd_rd_w=U1Oon&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=YEOHQ&pd_rd_r=8f140dd9-7564-4d1c-acea-32a0cdc0d6e9
+                  - img "Apple India" [ref=e274] [cursor=pointer]
+                - generic:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JDEzdo29UFP6hXshoRfjbVsAAAGZx9RvVgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBwGwrm/clv1_CEuOPUxokZA0iHrVf9sLmSDaGUlGFKMbuYYo9RLP0f9K139eok6OCf018HHz9hvVjq0yzpNb3X7OfU16AmcAInRFbSObT_POVVgja1BeS3XkOppDokfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflqfnNN6RDN128N9YYB00gYEr6tBJGbdt9FN-NHmo_yWr3JYqfnqDdhxLjmOcuEwl_RLILeutdkZLf7rBhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFEu7X7uEEwi_mKNsG1vtyLs32Jz26T93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fI5Qpo6zjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjlmQWbxhGz8XCXP507zyKXnztBA0T3-ysgV3fs3VOz1wH1m6vTXKDnJB1Zve-57VtrIAiVTZjMd27GseHwEeg6i9rWI0hA1RLQM8PoE1-jr2Z8sP-ifZwZM7jQPAvdYF7VqJ0xZZEPEEHe_M5wzAjH5TS8nwCawMmT9DiPWzIGya7KW83HoTjg56WDopm8EYOCfa5Rf1YaQyWWJYNhoM2pwaYWiU5gCAeHksdKy--Ig4qjl1Df-rLrBo8tlr1JJRbaLcNdMT_UZUXaYI9SUKvs2gj05v76KODfEljLdc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A0559447VS2427YC1LD2&pd_rd_plhdr=t&aaxitk=8feaa560bafe46078f2f34a1db3de549&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=GSaCR4KivH&ref_=sbx_be_s_sparkle_lsscd_ls&pd_rd_w=U1Oon&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=YEOHQ&pd_rd_r=8f140dd9-7564-4d1c-acea-32a0cdc0d6e9
+                      - link "Apple India" [ref=e275] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JDEzdo29UFP6hXshoRfjbVsAAAGZx9RvVgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBwGwrm/clv1_CEuOPUxokZA0iHrVf9sLmSDaGUlGFKMbuYYo9RLP0f9K139eok6OCf018HHz9hvVjq0yzpNb3X7OfU16AmcAInRFbSObT_POVVgja1BeS3XkOppDokfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflqfnNN6RDN128N9YYB00gYEr6tBJGbdt9FN-NHmo_yWr3JYqfnqDdhxLjmOcuEwl_RLILeutdkZLf7rBhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFEu7X7uEEwi_mKNsG1vtyLs32Jz26T93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fI5Qpo6zjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjlmQWbxhGz8XCXP507zyKXnztBA0T3-ysgV3fs3VOz1wH1m6vTXKDnJB1Zve-57VtrIAiVTZjMd27GseHwEeg6i9rWI0hA1RLQM8PoE1-jr2Z8sP-ifZwZM7jQPAvdYF7VqJ0xZZEPEEHe_M5wzAjH5TS8nwCawMmT9DiPWzIGya7KW83HoTjg56WDopm8EYOCfa5Rf1YaQyWWJYNhoM2pwaYWiU5gCAeHksdKy--Ig4qjl1Df-rLrBo8tlr1JJRbaLcNdMT_UZUXaYI9SUKvs2gj05v76KODfEljLdc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A0559447VS2427YC1LD2&pd_rd_plhdr=t&aaxitk=8feaa560bafe46078f2f34a1db3de549&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=GSaCR4KivH&ref_=sbx_be_s_sparkle_lsscd_logo&pd_rd_w=U1Oon&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=YEOHQ&pd_rd_r=8f140dd9-7564-4d1c-acea-32a0cdc0d6e9
+                        - img "Apple India" [ref=e277] [cursor=pointer]
+                      - link "iPhone 16. Built for Apple Intelligence." [ref=e278] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JDEzdo29UFP6hXshoRfjbVsAAAGZx9RvVgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBwGwrm/clv1_CEuOPUxokZA0iHrVf9sLmSDaGUlGFKMbuYYo9RLP0f9K139eok6OCf018HHz9hvVjq0yzpNb3X7OfU16AmcAInRFbSObT_POVVgja1BeS3XkOppDokfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflqfnNN6RDN128N9YYB00gYEr6tBJGbdt9FN-NHmo_yWr3JYqfnqDdhxLjmOcuEwl_RLILeutdkZLf7rBhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFEu7X7uEEwi_mKNsG1vtyLs32Jz26T93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fI5Qpo6zjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjlmQWbxhGz8XCXP507zyKXnztBA0T3-ysgV3fs3VOz1wH1m6vTXKDnJB1Zve-57VtrIAiVTZjMd27GseHwEeg6i9rWI0hA1RLQM8PoE1-jr2Z8sP-ifZwZM7jQPAvdYF7VqJ0xZZEPEEHe_M5wzAjH5TS8nwCawMmT9DiPWzIGya7KW83HoTjg56WDopm8EYOCfa5Rf1YaQyWWJYNhoM2pwaYWiU5gCAeHksdKy--Ig4qjl1Df-rLrBo8tlr1JJRbaLcNdMT_UZUXaYI9SUKvs2gj05v76KODfEljLdc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A0559447VS2427YC1LD2&pd_rd_plhdr=t&aaxitk=8feaa560bafe46078f2f34a1db3de549&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=GSaCR4KivH&ref_=sbx_be_s_sparkle_lsscd_hl&pd_rd_w=U1Oon&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=YEOHQ&pd_rd_r=8f140dd9-7564-4d1c-acea-32a0cdc0d6e9
+                        - generic [ref=e279] [cursor=pointer]:
+                          - generic [ref=e280] [cursor=pointer]: iPhone 16. Built for Apple Intelligence.
+                          - generic [ref=e281] [cursor=pointer]: iPhone 16. Built for Apple Intelligence.
+                      - link "Shop Apple India" [ref=e282] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JDEzdo29UFP6hXshoRfjbVsAAAGZx9RvVgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBwGwrm/clv1_CEuOPUxokZA0iHrVf9sLmSDaGUlGFKMbuYYo9RLP0f9K139eok6OCf018HHz9hvVjq0yzpNb3X7OfU16AmcAInRFbSObT_POVVgja1BeS3XkOppDokfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflqfnNN6RDN128N9YYB00gYEr6tBJGbdt9FN-NHmo_yWr3JYqfnqDdhxLjmOcuEwl_RLILeutdkZLf7rBhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFEu7X7uEEwi_mKNsG1vtyLs32Jz26T93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fI5Qpo6zjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjlmQWbxhGz8XCXP507zyKXnztBA0T3-ysgV3fs3VOz1wH1m6vTXKDnJB1Zve-57VtrIAiVTZjMd27GseHwEeg6i9rWI0hA1RLQM8PoE1-jr2Z8sP-ifZwZM7jQPAvdYF7VqJ0xZZEPEEHe_M5wzAjH5TS8nwCawMmT9DiPWzIGya7KW83HoTjg56WDopm8EYOCfa5Rf1YaQyWWJYNhoM2pwaYWiU5gCAeHksdKy--Ig4qjl1Df-rLrBo8tlr1JJRbaLcNdMT_UZUXaYI9SUKvs2gj05v76KODfEljLdc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A0559447VS2427YC1LD2&pd_rd_plhdr=t&aaxitk=8feaa560bafe46078f2f34a1db3de549&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=GSaCR4KivH&ref_=sbx_be_s_sparkle_lsscd_cta&pd_rd_w=U1Oon&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=YEOHQ&pd_rd_r=8f140dd9-7564-4d1c-acea-32a0cdc0d6e9
+                        - generic [ref=e285] [cursor=pointer]:
+                          - generic [ref=e286] [cursor=pointer]: Shop Apple
+                          - generic [ref=e287] [cursor=pointer]:
+                            - text: India
+                            - img [ref=e288] [cursor=pointer]
+            - generic [ref=e290]:
+              - link [ref=e291] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JDEzdo29UFP6hXshoRfjbVsAAAGZx9RvVgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBwGwrm/clv1_CEuOPUxokZA0iHrVf9sLmSDaGUlGFKMbuYYo9RLP0f9K139eok6OCf018HHz9hvVjq0yzpNb3X7OfU16AmcAInRFbSObT_POVVgja1BeS3XkOppDokfB8IkGXCRlU-W6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflqfnNN6RDN128N9YYB00gYEr6tBJGbdt9FN-NHmo_yWr3JYqfnqDdhxLjmOcuEwl_RLILeutdkZLf7rBhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOnmCYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuAoU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFEu7X7uEEwi_mKNsG1vtyLs32Jz26T93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaJwt-qGEzhl7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDFl_fI5Qpo6zjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjTbX0NHLh9h-8_Wd6TL9EZv4zcbVx25Maoq9659vlHdJOLgEFz4Fulj7EnHgX0-RZlry2ygoV4DjaY8nOO1czn6LACVLQE4VDuDu8cudEZ4yXkqu9dc8hfJIRIzHN2EdjXw1_sXPSBICr6nM61NKO7zpIPh8IsWtOshMNE51MEWuxHG6cx-9nOIiblDZ3Po6h3LMOnethaQABujSI2jd3kD7eGuGsjR4yk0NcKuN_eTwtDu8yV1QNrcQ3WFuqTpXZvoNFcT-f96KAjlmQWbxhGz8XCXP507zyKXnztBA0T3-ysgV3fs3VOz1wH1m6vTXKDnJB1Zve-57VtrIAiVTZjMd27GseHwEeg6i9rWI0hA1RLQM8PoE1-jr2Z8sP-ifZwZM7jQPAvdYF7VqJ0xZZEPEEHe_M5wzAjH5TS8nwCawMmT9DiPWzIGya7KW83HoTjg56WDopm8EYOCfa5Rf1YaQyWWJYNhoM2pwaYWiU5gCAeHksdKy--Ig4qjl1Df-rLrBo8tlr1JJRbaLcNdMT_UZUXaYI9SUKvs2gj05v76KODfEljLdc/https://www.amazon.in/stores/page/4F1CFFDA-292D-4D74-B9FA-53C8A5778F28/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A0559447VS2427YC1LD2&pd_rd_plhdr=t&aaxitk=8feaa560bafe46078f2f34a1db3de549&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=auto-sparkle-hsa-tetris&aref=GSaCR4KivH&ref_=sbx_be_s_sparkle_lsscd_bkgd&pd_rd_w=U1Oon&content-id=amzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a%3Aamzn1.sym.6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_p=6dfd6df7-44a2-4792-8c83-3ac8a4ba533a&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=YEOHQ&pd_rd_r=8f140dd9-7564-4d1c-acea-32a0cdc0d6e9
+              - button "Leave feedback on Sponsored ad" [ref=e295] [cursor=pointer]: Sponsored
+          - generic [ref=e298]:
+            - generic [ref=e301]:
+              - heading "Results" [level=2] [ref=e302]
+              - generic [ref=e304]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=e305]:
+                  - generic [ref=e311]:
+                    - link [ref=e317] [cursor=pointer]:
+                      - /url: /dp/B0FQFTV1NP/ref=sr_1_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1
+                      - img [ref=e319] [cursor=pointer]
+                    - generic [ref=e322]:
+                      - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [active] [ref=e324] [cursor=pointer]':
+                        - /url: /dp/B0FQFTV1NP/ref=sr_1_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1
+                        - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [level=2] [ref=e325] [cursor=pointer]':
+                          - generic [ref=e326] [cursor=pointer]: "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold"
+                      - generic [ref=e327]:
+                        - generic [ref=e328]:
+                          - button "3.0 out of 5 stars, rating details" [ref=e330] [cursor=pointer]:
+                            - generic [ref=e332] [cursor=pointer]: 3.0 out of 5 stars
+                          - link "5 ratings" [ref=e334] [cursor=pointer]:
+                            - /url: /dp/B0FQFTV1NP/ref=sr_1_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1#customerReviews
+                            - generic [ref=e335] [cursor=pointer]: "5"
+                        - generic [ref=e337]: 50+ bought in past month
+                      - generic [ref=e340]:
+                        - generic [ref=e341]:
+                          - generic [ref=e343]:
+                            - generic [ref=e344]: Price, product page
+                            - link "₹1,19,900" [ref=e345] [cursor=pointer]:
+                              - /url: /dp/B0FQFTV1NP/ref=sr_1_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1
+                              - generic [ref=e346] [cursor=pointer]:
+                                - generic [ref=e347] [cursor=pointer]: ₹1,19,900
+                                - generic [ref=e348] [cursor=pointer]:
+                                  - generic [ref=e349] [cursor=pointer]: ₹
+                                  - generic [ref=e350] [cursor=pointer]: 1,19,900
+                          - generic [ref=e354]:
+                            - generic [ref=e355]: Additional Flat INR 4000 Off on Axis Bank
+                            - generic [ref=e356]: Additional Flat INR 4000 Off on Axis...
+                        - generic [ref=e357]:
+                          - generic [ref=e358]:
+                            - img "Amazon Prime" [ref=e362]
+                            - generic "FREE delivery Sat, 11 Oct" [ref=e364]:
+                              - generic [ref=e365]: FREE delivery
+                              - generic [ref=e366]: Sat, 11 Oct
+                          - generic [ref=e368]: Arrives before Diwali
+                        - button "Add to cart" [ref=e381] [cursor=pointer]
+                        - group "colours available" [ref=e383]:
+                          - list [ref=e384]:
+                            - generic [ref=e385]:
+                              - listitem:
+                                - link "Light Gold":
+                                  - /url: /dp/B0FQFTV1NP/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1
+                            - generic [ref=e388]:
+                              - listitem:
+                                - link "Cloud White":
+                                  - /url: /dp/B0FQFLWN5Z/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1
+                            - generic [ref=e391]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /dp/B0FQFJGP8S/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1
+                            - generic [ref=e394]:
+                              - listitem:
+                                - link "Space Black":
+                                  - /url: /dp/B0FQFBDQJ1/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-1
+                - listitem [ref=e399]:
+                  - generic [ref=e405]:
+                    - link [ref=e411] [cursor=pointer]:
+                      - /url: /dp/B0FQFBDQJ1/ref=sr_1_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2
+                      - img [ref=e413] [cursor=pointer]
+                    - generic [ref=e416]:
+                      - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [ref=e418] [cursor=pointer]':
+                        - /url: /dp/B0FQFBDQJ1/ref=sr_1_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2
+                        - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black" [level=2] [ref=e419] [cursor=pointer]':
+                          - generic [ref=e420] [cursor=pointer]: "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Space Black"
+                      - generic [ref=e422]:
+                        - button "3.0 out of 5 stars, rating details" [ref=e424] [cursor=pointer]:
+                          - generic [ref=e426] [cursor=pointer]: 3.0 out of 5 stars
+                        - link "5 ratings" [ref=e428] [cursor=pointer]:
+                          - /url: /dp/B0FQFBDQJ1/ref=sr_1_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2#customerReviews
+                          - generic [ref=e429] [cursor=pointer]: "5"
+                      - generic [ref=e432]:
+                        - generic [ref=e433]:
+                          - generic [ref=e435]:
+                            - generic [ref=e436]: Price, product page
+                            - link "₹1,19,900" [ref=e437] [cursor=pointer]:
+                              - /url: /dp/B0FQFBDQJ1/ref=sr_1_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2
+                              - generic [ref=e438] [cursor=pointer]:
+                                - generic [ref=e439] [cursor=pointer]: ₹1,19,900
+                                - generic [ref=e440] [cursor=pointer]:
+                                  - generic [ref=e441] [cursor=pointer]: ₹
+                                  - generic [ref=e442] [cursor=pointer]: 1,19,900
+                          - generic [ref=e446]:
+                            - generic [ref=e447]: Additional Flat INR 4000 Off on Axis Bank
+                            - generic [ref=e448]: Additional Flat INR 4000 Off on Axis...
+                        - generic [ref=e449]:
+                          - generic [ref=e450]:
+                            - img "Amazon Prime" [ref=e454]
+                            - generic "FREE delivery Sun, 12 Oct" [ref=e456]:
+                              - generic [ref=e457]: FREE delivery
+                              - generic [ref=e458]: Sun, 12 Oct
+                            - generic "Or fastest delivery Sat, 11 Oct" [ref=e460]:
+                              - generic [ref=e461]: Or fastest delivery
+                              - generic [ref=e462]: Sat, 11 Oct
+                          - generic [ref=e464]: Arrives before Diwali
+                        - button "Add to cart" [ref=e477] [cursor=pointer]
+                        - group "colours available" [ref=e479]:
+                          - list [ref=e480]:
+                            - generic [ref=e481]:
+                              - listitem:
+                                - link "Space Black":
+                                  - /url: /dp/B0FQFBDQJ1/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2
+                            - generic [ref=e484]:
+                              - listitem:
+                                - link "Cloud White":
+                                  - /url: /dp/B0FQFLWN5Z/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2
+                            - generic [ref=e487]:
+                              - listitem:
+                                - link "Light Gold":
+                                  - /url: /dp/B0FQFTV1NP/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2
+                            - generic [ref=e490]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /dp/B0FQFJGP8S/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-2
+                - listitem [ref=e495]:
+                  - generic [ref=e501]:
+                    - link [ref=e507] [cursor=pointer]:
+                      - /url: /dp/B0FQFJGP8S/ref=sr_1_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3
+                      - img [ref=e509] [cursor=pointer]
+                    - generic [ref=e512]:
+                      - 'link "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [ref=e514] [cursor=pointer]':
+                        - /url: /dp/B0FQFJGP8S/ref=sr_1_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3
+                        - 'heading "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue" [level=2] [ref=e515] [cursor=pointer]':
+                          - generic [ref=e516] [cursor=pointer]: "iPhone Air 256 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Sky Blue"
+                      - generic [ref=e518]:
+                        - button "3.0 out of 5 stars, rating details" [ref=e520] [cursor=pointer]:
+                          - generic [ref=e522] [cursor=pointer]: 3.0 out of 5 stars
+                        - link "5 ratings" [ref=e524] [cursor=pointer]:
+                          - /url: /dp/B0FQFJGP8S/ref=sr_1_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3#customerReviews
+                          - generic [ref=e525] [cursor=pointer]: "5"
+                      - generic [ref=e528]:
+                        - generic [ref=e529]:
+                          - generic [ref=e531]:
+                            - generic [ref=e532]: Price, product page
+                            - link "₹1,19,900" [ref=e533] [cursor=pointer]:
+                              - /url: /dp/B0FQFJGP8S/ref=sr_1_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3
+                              - generic [ref=e534] [cursor=pointer]:
+                                - generic [ref=e535] [cursor=pointer]: ₹1,19,900
+                                - generic [ref=e536] [cursor=pointer]:
+                                  - generic [ref=e537] [cursor=pointer]: ₹
+                                  - generic [ref=e538] [cursor=pointer]: 1,19,900
+                          - generic [ref=e542]:
+                            - generic [ref=e543]: Additional Flat INR 4000 Off on Axis Bank
+                            - generic [ref=e544]: Additional Flat INR 4000 Off on Axis...
+                        - generic [ref=e545]:
+                          - generic [ref=e546]:
+                            - img "Amazon Prime" [ref=e550]
+                            - generic "FREE delivery Sat, 11 Oct" [ref=e552]:
+                              - generic [ref=e553]: FREE delivery
+                              - generic [ref=e554]: Sat, 11 Oct
+                          - generic [ref=e556]: Arrives before Diwali
+                        - button "Add to cart" [ref=e569] [cursor=pointer]
+                        - group "colours available" [ref=e571]:
+                          - list [ref=e572]:
+                            - generic [ref=e573]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /dp/B0FQFJGP8S/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3
+                            - generic [ref=e576]:
+                              - listitem:
+                                - link "Cloud White":
+                                  - /url: /dp/B0FQFLWN5Z/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3
+                            - generic [ref=e579]:
+                              - listitem:
+                                - link "Light Gold":
+                                  - /url: /dp/B0FQFTV1NP/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3
+                            - generic [ref=e582]:
+                              - listitem:
+                                - link "Space Black":
+                                  - /url: /dp/B0FQFBDQJ1/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-3
+                - listitem [ref=e587]:
+                  - generic [ref=e593]:
+                    - link [ref=e599] [cursor=pointer]:
+                      - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0FN89XYQP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-4
+                      - img [ref=e601] [cursor=pointer]
+                    - generic [ref=e604]:
+                      - link "TheGiftKart Ultra-Hybrid Crystal Clear Back Case Cover for iPhone 17 Air | Shockproof Design | Camera Protection Bump | Hard Clear Back | Bumper Case Cover for iPhone 17 Air (PC & TPU, Transparent)" [ref=e606] [cursor=pointer]:
+                        - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0FN89XYQP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-4
+                        - heading "TheGiftKart Ultra-Hybrid Crystal Clear Back Case Cover for iPhone 17 Air | Shockproof Design | Camera Protection Bump | Hard Clear Back | Bumper Case Cover for iPhone 17 Air (PC & TPU, Transparent)" [level=2] [ref=e607] [cursor=pointer]:
+                          - generic [ref=e608] [cursor=pointer]: TheGiftKart Ultra-Hybrid Crystal Clear Back Case Cover for iPhone 17 Air | Shockproof Design | Camera Protection Bump | Hard Clear Back | Bumper Case Cover for iPhone 17 Air (PC & TPU, Transparent)
+                      - generic [ref=e609]:
+                        - generic [ref=e610]:
+                          - button "4.2 out of 5 stars, rating details" [ref=e612] [cursor=pointer]:
+                            - generic [ref=e614] [cursor=pointer]: 4.2 out of 5 stars
+                          - link "6,381 ratings" [ref=e616] [cursor=pointer]:
+                            - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0FN89XYQP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-4#customerReviews
+                            - generic [ref=e617] [cursor=pointer]: 6,381
+                        - generic [ref=e619]: 100+ bought in past month
+                      - generic [ref=e622]:
+                        - generic [ref=e623]:
+                          - generic [ref=e625]:
+                            - generic [ref=e626]: Price, product page
+                            - 'link "₹249 M.R.P: ₹999 M.R.P: ₹999" [ref=e627] [cursor=pointer]':
+                              - /url: /TheGiftKart-Ultra-Hybrid-Shockproof-Protection-Transparent/dp/B0FN89XYQP/ref=sr_1_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-4
+                              - generic [ref=e628] [cursor=pointer]:
+                                - generic [ref=e629] [cursor=pointer]: ₹249
+                                - generic [ref=e630] [cursor=pointer]:
+                                  - generic [ref=e631] [cursor=pointer]: ₹
+                                  - generic [ref=e632] [cursor=pointer]: "249"
+                              - generic [ref=e633] [cursor=pointer]: "M.R.P: ₹999"
+                              - generic [ref=e634] [cursor=pointer]:
+                                - generic [ref=e635] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e636] [cursor=pointer]:
+                                  - generic [ref=e637] [cursor=pointer]: ₹999
+                                  - generic [ref=e638] [cursor=pointer]: ₹999
+                            - generic [ref=e639]: (75% off)
+                          - generic [ref=e641]: Buy 2 items, get 4% off
+                        - generic [ref=e642]:
+                          - generic "FREE delivery Sat, 11 Oct on first order" [ref=e644]:
+                            - generic [ref=e645]: FREE delivery
+                            - generic [ref=e646]: Sat, 11 Oct
+                            - generic [ref=e647]: on first order
+                          - generic [ref=e649]: Arrives before Diwali
+                        - button "Add to cart" [ref=e662] [cursor=pointer]
+                - listitem [ref=e665]:
+                  - generic [ref=e671]:
+                    - link [ref=e677] [cursor=pointer]:
+                      - /url: /dp/B0FQFLQ2CQ/ref=sr_1_5?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-5
+                      - img [ref=e679] [cursor=pointer]
+                    - generic [ref=e682]:
+                      - 'link "iPhone 17 256 GB: 15.93 cm (6.3″) Display with Promotion, A19 Chip, Center Stage Front Camera for Smarter Group Selfies, Improved Scratch Resistance, All-Day Battery Life; Mist Blue" [ref=e684] [cursor=pointer]':
+                        - /url: /dp/B0FQFLQ2CQ/ref=sr_1_5?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-5
+                        - 'heading "iPhone 17 256 GB: 15.93 cm (6.3″) Display with Promotion, A19 Chip, Center Stage Front Camera for Smarter Group Selfies, Improved Scratch Resistance, All-Day Battery Life; Mist Blue" [level=2] [ref=e685] [cursor=pointer]':
+                          - generic [ref=e686] [cursor=pointer]: "iPhone 17 256 GB: 15.93 cm (6.3″) Display with Promotion, A19 Chip, Center Stage Front Camera for Smarter Group Selfies, Improved Scratch Resistance, All-Day Battery Life; Mist Blue"
+                      - link "See options" [ref=e696] [cursor=pointer]:
+                        - /url: /dp/B0FQFLQ2CQ/ref=sr_1_5_so_CELLULAR_PHONE?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-5
+                - listitem [ref=e699]:
+                  - generic [ref=e705]:
+                    - link [ref=e711] [cursor=pointer]:
+                      - /url: /dp/B0FQFBHQMJ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-6
+                      - img [ref=e713] [cursor=pointer]
+                    - generic [ref=e716]:
+                      - 'link "iPhone 17 Pro 1 TB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Deep Blue" [ref=e718] [cursor=pointer]':
+                        - /url: /dp/B0FQFBHQMJ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-6
+                        - 'heading "iPhone 17 Pro 1 TB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Deep Blue" [level=2] [ref=e719] [cursor=pointer]':
+                          - generic [ref=e720] [cursor=pointer]: "iPhone 17 Pro 1 TB: 15.93 cm (6.3″) Display with Promotion up to 120Hz, A19 Pro Chip, Breakthrough Battery Life, Pro Fusion Camera System with Center Stage Front Camera; Deep Blue"
+                      - link "See options" [ref=e730] [cursor=pointer]:
+                        - /url: /dp/B0FQFBHQMJ/ref=sr_1_6_so_CELLULAR_PHONE?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-6
+                - listitem [ref=e733]:
+                  - generic [ref=e739]:
+                    - link [ref=e745] [cursor=pointer]:
+                      - /url: /dp/B0FQFL4HMP/ref=sr_1_7?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7
+                      - img [ref=e747] [cursor=pointer]
+                    - generic [ref=e750]:
+                      - 'link "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [ref=e752] [cursor=pointer]':
+                        - /url: /dp/B0FQFL4HMP/ref=sr_1_7?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7
+                        - 'heading "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold" [level=2] [ref=e753] [cursor=pointer]':
+                          - generic [ref=e754] [cursor=pointer]: "iPhone Air 512 GB: Thinnest iPhone Ever, 16.63 cm (6.5″) Display with Promotion up to 120Hz, Powerful A19 Pro Chip, Center Stage Front Camera, All-Day Battery Life; Light Gold"
+                      - generic [ref=e756]:
+                        - button "3.0 out of 5 stars, rating details" [ref=e758] [cursor=pointer]:
+                          - generic [ref=e760] [cursor=pointer]: 3.0 out of 5 stars
+                        - link "5 ratings" [ref=e762] [cursor=pointer]:
+                          - /url: /dp/B0FQFL4HMP/ref=sr_1_7?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7#customerReviews
+                          - generic [ref=e763] [cursor=pointer]: "5"
+                      - generic [ref=e766]:
+                        - generic [ref=e767]:
+                          - generic [ref=e769]:
+                            - generic [ref=e770]: Price, product page
+                            - link "₹1,39,900" [ref=e771] [cursor=pointer]:
+                              - /url: /dp/B0FQFL4HMP/ref=sr_1_7?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7
+                              - generic [ref=e772] [cursor=pointer]:
+                                - generic [ref=e773] [cursor=pointer]: ₹1,39,900
+                                - generic [ref=e774] [cursor=pointer]:
+                                  - generic [ref=e775] [cursor=pointer]: ₹
+                                  - generic [ref=e776] [cursor=pointer]: 1,39,900
+                          - generic [ref=e780]:
+                            - generic [ref=e781]: Additional Flat INR 4000 Off on Axis Bank
+                            - generic [ref=e782]: Additional Flat INR 4000 Off on Axis...
+                        - generic [ref=e783]:
+                          - generic [ref=e784]:
+                            - img "Amazon Prime" [ref=e788]
+                            - generic "FREE delivery Sun, 12 Oct" [ref=e790]:
+                              - generic [ref=e791]: FREE delivery
+                              - generic [ref=e792]: Sun, 12 Oct
+                            - generic "Or fastest delivery Sat, 11 Oct" [ref=e794]:
+                              - generic [ref=e795]: Or fastest delivery
+                              - generic [ref=e796]: Sat, 11 Oct
+                          - generic [ref=e798]: Arrives before Diwali
+                        - button "Add to cart" [ref=e811] [cursor=pointer]
+                        - group "colours available" [ref=e813]:
+                          - list [ref=e814]:
+                            - generic [ref=e815]:
+                              - listitem:
+                                - link "Light Gold":
+                                  - /url: /dp/B0FQFL4HMP/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7
+                            - generic [ref=e818]:
+                              - listitem:
+                                - link "Cloud White":
+                                  - /url: /dp/B0FQFJG6WN/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7
+                            - generic [ref=e821]:
+                              - listitem:
+                                - link "Sky Blue":
+                                  - /url: /dp/B0FQFH6CV1/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7
+                            - generic [ref=e824]:
+                              - listitem:
+                                - link "Space Black":
+                                  - /url: /dp/B0FQG8LLXS/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-7
+                - listitem [ref=e829]:
+                  - generic [ref=e835]:
+                    - link [ref=e841] [cursor=pointer]:
+                      - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0FD2F3H38/ref=sr_1_8?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                      - img [ref=e843] [cursor=pointer]
+                    - generic [ref=e846]:
+                      - link "Spigen Ultra Hybrid Back Cover Case Compatible with iPhone Air (2025), iPhone 17 Air Cover case (TPU + Poly Carbonate | Crystal Clear)" [ref=e848] [cursor=pointer]:
+                        - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0FD2F3H38/ref=sr_1_8?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                        - heading "Spigen Ultra Hybrid Back Cover Case Compatible with iPhone Air (2025), iPhone 17 Air Cover case (TPU + Poly Carbonate | Crystal Clear)" [level=2] [ref=e849] [cursor=pointer]:
+                          - generic [ref=e850] [cursor=pointer]: Spigen Ultra Hybrid Back Cover Case Compatible with iPhone Air (2025), iPhone 17 Air Cover case (TPU + Poly Carbonate | Crystal Clear)
+                      - generic [ref=e852]:
+                        - button "4.0 out of 5 stars, rating details" [ref=e854] [cursor=pointer]:
+                          - generic [ref=e856] [cursor=pointer]: 4.0 out of 5 stars
+                        - link "15,598 ratings" [ref=e858] [cursor=pointer]:
+                          - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0FD2F3H38/ref=sr_1_8?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8#customerReviews
+                          - generic [ref=e859] [cursor=pointer]: 15,598
+                      - generic [ref=e862]:
+                        - generic [ref=e863]:
+                          - link "Great Indian Festival" [ref=e865] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e869] [cursor=pointer]: Great Indian Festival
+                          - generic [ref=e871]:
+                            - generic [ref=e872]: Price, product page
+                            - 'link "₹1,329 M.R.P: ₹2,499 M.R.P: ₹2,499" [ref=e873] [cursor=pointer]':
+                              - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0FD2F3H38/ref=sr_1_8?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                              - generic [ref=e874] [cursor=pointer]:
+                                - generic [ref=e875] [cursor=pointer]: ₹1,329
+                                - generic [ref=e876] [cursor=pointer]:
+                                  - generic [ref=e877] [cursor=pointer]: ₹
+                                  - generic [ref=e878] [cursor=pointer]: 1,329
+                              - generic [ref=e879] [cursor=pointer]: "M.R.P: ₹2,499"
+                              - generic [ref=e880] [cursor=pointer]:
+                                - generic [ref=e881] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e882] [cursor=pointer]:
+                                  - generic [ref=e883] [cursor=pointer]: ₹2,499
+                                  - generic [ref=e884] [cursor=pointer]: ₹2,499
+                            - generic [ref=e885]: (47% off)
+                          - generic [ref=e888]:
+                            - generic [ref=e889]: Save 5%
+                            - generic [ref=e890]: with coupon
+                        - generic [ref=e891]:
+                          - generic [ref=e892]:
+                            - img "Amazon Prime" [ref=e896]
+                            - generic "FREE delivery Sat, 11 Oct" [ref=e898]:
+                              - generic [ref=e899]: FREE delivery
+                              - generic [ref=e900]: Sat, 11 Oct
+                          - generic [ref=e902]: Arrives before Diwali
+                        - button "Add to cart" [ref=e915] [cursor=pointer]
+                        - group "colours available" [ref=e917]:
+                          - list [ref=e918]:
+                            - generic [ref=e919]:
+                              - listitem:
+                                - link "Crystal Clear":
+                                  - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0FD2F3H38/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                            - generic [ref=e922]:
+                              - listitem:
+                                - link "Apple Green":
+                                  - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0CKWK7YM9/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                            - generic [ref=e925]:
+                              - listitem:
+                                - link "Frost Black":
+                                  - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0C5S8JH76/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                            - generic [ref=e928]:
+                              - listitem:
+                                - link "Matte Black":
+                                  - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0FD2W3N2D/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                            - generic [ref=e931]:
+                              - listitem:
+                                - link "Navy Blue":
+                                  - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0C5S99Y6D/ref=cs_sr_dp_5?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                            - generic [ref=e934]:
+                              - listitem:
+                                - link "Rose Crystal":
+                                  - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0C5SB8W8K/ref=cs_sr_dp_6?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                          - link "+11 other colors/patterns" [ref=e938] [cursor=pointer]:
+                            - /url: /Spigen-Hybrid-Compatible-Carbonate-Crystal/dp/B0FD2F3H38/ref=cs_sr_dp_n?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-8
+                            - generic [ref=e939] [cursor=pointer]: "+11"
+                - listitem [ref=e942]:
+                  - generic [ref=e948]:
+                    - link [ref=e954] [cursor=pointer]:
+                      - /url: /dp/B0FPWYY7MF/ref=sr_1_9?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-9
+                      - img [ref=e956] [cursor=pointer]
+                    - generic [ref=e959]:
+                      - link "amazon basics Camera Lens Protector for iPhone 17 Air (9H Hardness.Scratch Resistance) with Free Installation Kit Clear" [ref=e961] [cursor=pointer]:
+                        - /url: /dp/B0FPWYY7MF/ref=sr_1_9?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-9
+                        - heading "amazon basics Camera Lens Protector for iPhone 17 Air (9H Hardness.Scratch Resistance) with Free Installation Kit Clear" [level=2] [ref=e962] [cursor=pointer]:
+                          - generic [ref=e963] [cursor=pointer]: amazon basics Camera Lens Protector for iPhone 17 Air (9H Hardness.Scratch Resistance) with Free Installation Kit Clear
+                      - generic [ref=e965]:
+                        - button "4.4 out of 5 stars, rating details" [ref=e967] [cursor=pointer]:
+                          - generic [ref=e969] [cursor=pointer]: 4.4 out of 5 stars
+                        - link "10 ratings" [ref=e971] [cursor=pointer]:
+                          - /url: /dp/B0FPWYY7MF/ref=sr_1_9?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-9#customerReviews
+                          - generic [ref=e972] [cursor=pointer]: "10"
+                      - generic [ref=e975]:
+                        - generic [ref=e976]:
+                          - generic [ref=e978]:
+                            - generic [ref=e979]: Price, product page
+                            - 'link "₹149 M.R.P: ₹449 M.R.P: ₹449" [ref=e980] [cursor=pointer]':
+                              - /url: /dp/B0FPWYY7MF/ref=sr_1_9?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-9
+                              - generic [ref=e981] [cursor=pointer]:
+                                - generic [ref=e982] [cursor=pointer]: ₹149
+                                - generic [ref=e983] [cursor=pointer]:
+                                  - generic [ref=e984] [cursor=pointer]: ₹
+                                  - generic [ref=e985] [cursor=pointer]: "149"
+                              - generic [ref=e986] [cursor=pointer]: "M.R.P: ₹449"
+                              - generic [ref=e987] [cursor=pointer]:
+                                - generic [ref=e988] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e989] [cursor=pointer]:
+                                  - generic [ref=e990] [cursor=pointer]: ₹449
+                                  - generic [ref=e991] [cursor=pointer]: ₹449
+                            - generic [ref=e992]: (67% off)
+                          - generic [ref=e996]:
+                            - generic [ref=e997]: Up to 5% back with Amazon Pay ICICI card
+                            - generic [ref=e998]: Up to 5% back with Amazon Pay ICI...
+                        - generic [ref=e999]:
+                          - generic "FREE delivery Sat, 11 Oct on first order" [ref=e1001]:
+                            - generic [ref=e1002]: FREE delivery
+                            - generic [ref=e1003]: Sat, 11 Oct
+                            - generic [ref=e1004]: on first order
+                          - generic [ref=e1006]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1019] [cursor=pointer]
+                - listitem [ref=e1022]:
+                  - generic [ref=e1028]:
+                    - link [ref=e1034] [cursor=pointer]:
+                      - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC2BQFV3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-10
+                      - img [ref=e1036] [cursor=pointer]
+                    - generic [ref=e1039]:
+                      - link "ESR 3 Pack for iPhone Air Tempered Glass Screen Protectors, High Clarity for iPhone 17 Air, 9H Hardness Scratch Resistant, Full Coverage, Military-Grade, Screen Guard with Ultra Fit Tray" [ref=e1041] [cursor=pointer]:
+                        - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC2BQFV3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-10
+                        - heading "ESR 3 Pack for iPhone Air Tempered Glass Screen Protectors, High Clarity for iPhone 17 Air, 9H Hardness Scratch Resistant, Full Coverage, Military-Grade, Screen Guard with Ultra Fit Tray" [level=2] [ref=e1042] [cursor=pointer]:
+                          - generic [ref=e1043] [cursor=pointer]: ESR 3 Pack for iPhone Air Tempered Glass Screen Protectors, High Clarity for iPhone 17 Air, 9H Hardness Scratch Resistant, Full Coverage, Military-Grade, Screen Guard with Ultra Fit Tray
+                      - generic [ref=e1044]:
+                        - generic [ref=e1045]:
+                          - button "4.2 out of 5 stars, rating details" [ref=e1047] [cursor=pointer]:
+                            - generic [ref=e1049] [cursor=pointer]: 4.2 out of 5 stars
+                          - link "1,646 ratings" [ref=e1051] [cursor=pointer]:
+                            - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC2BQFV3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-10#customerReviews
+                            - generic [ref=e1052] [cursor=pointer]: 1,646
+                        - generic [ref=e1054]: 100+ bought in past month
+                      - generic [ref=e1057]:
+                        - generic [ref=e1058]:
+                          - generic [ref=e1060]:
+                            - generic [ref=e1061]: Price, product page
+                            - 'link "₹1,399 ( ₹466.33 /count) M.R.P: ₹2,099 M.R.P: ₹2,099" [ref=e1062] [cursor=pointer]':
+                              - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC2BQFV3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-10
+                              - generic [ref=e1063] [cursor=pointer]:
+                                - generic [ref=e1064] [cursor=pointer]: ₹1,399
+                                - generic [ref=e1065] [cursor=pointer]:
+                                  - generic [ref=e1066] [cursor=pointer]: ₹
+                                  - generic [ref=e1067] [cursor=pointer]: 1,399
+                              - generic [ref=e1068] [cursor=pointer]:
+                                - text: (
+                                - generic [ref=e1069] [cursor=pointer]:
+                                  - generic [ref=e1070] [cursor=pointer]: ₹466.33
+                                  - generic [ref=e1071] [cursor=pointer]: ₹466.33
+                                - text: /count)
+                              - generic [ref=e1072] [cursor=pointer]: "M.R.P: ₹2,099"
+                              - generic [ref=e1073] [cursor=pointer]:
+                                - generic [ref=e1074] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e1075] [cursor=pointer]:
+                                  - generic [ref=e1076] [cursor=pointer]: ₹2,099
+                                  - generic [ref=e1077] [cursor=pointer]: ₹2,099
+                            - generic [ref=e1078]: (33% off)
+                          - generic [ref=e1080]: Buy 2 items, get 5% off
+                        - generic [ref=e1081]:
+                          - generic [ref=e1082]:
+                            - img "Amazon Prime" [ref=e1086]
+                            - generic "FREE delivery Sat, 11 Oct" [ref=e1088]:
+                              - generic [ref=e1089]: FREE delivery
+                              - generic [ref=e1090]: Sat, 11 Oct
+                          - generic [ref=e1092]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1105] [cursor=pointer]
+                - listitem [ref=e1108]:
+                  - generic [ref=e1114]:
+                    - link [ref=e1120] [cursor=pointer]:
+                      - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG6XY3G/ref=sr_1_11?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                      - img [ref=e1122] [cursor=pointer]
+                    - generic [ref=e1125]:
+                      - link "DIZORO Compatible with (iPhone 17 Air Case)(2025), Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case,Shockproof Protective Cover with Anti-Scratch Microfiber Lining-Black" [ref=e1127] [cursor=pointer]:
+                        - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG6XY3G/ref=sr_1_11?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                        - heading "DIZORO Compatible with (iPhone 17 Air Case)(2025), Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case,Shockproof Protective Cover with Anti-Scratch Microfiber Lining-Black" [level=2] [ref=e1128] [cursor=pointer]:
+                          - generic [ref=e1129] [cursor=pointer]: DIZORO Compatible with (iPhone 17 Air Case)(2025), Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Case,Shockproof Protective Cover with Anti-Scratch Microfiber Lining-Black
+                      - generic [ref=e1131]:
+                        - button "4.1 out of 5 stars, rating details" [ref=e1133] [cursor=pointer]:
+                          - generic [ref=e1135] [cursor=pointer]: 4.1 out of 5 stars
+                        - link "102 ratings" [ref=e1137] [cursor=pointer]:
+                          - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG6XY3G/ref=sr_1_11?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11#customerReviews
+                          - generic [ref=e1138] [cursor=pointer]: "102"
+                      - generic [ref=e1141]:
+                        - generic [ref=e1142]:
+                          - link "Limited time deal" [ref=e1144] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1148] [cursor=pointer]: Limited time deal
+                          - generic [ref=e1150]:
+                            - generic [ref=e1151]: Price, product page
+                            - 'link "₹275 M.R.P: ₹1,299 M.R.P: ₹1,299" [ref=e1152] [cursor=pointer]':
+                              - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG6XY3G/ref=sr_1_11?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                              - generic [ref=e1153] [cursor=pointer]:
+                                - generic [ref=e1154] [cursor=pointer]: ₹275
+                                - generic [ref=e1155] [cursor=pointer]:
+                                  - generic [ref=e1156] [cursor=pointer]: ₹
+                                  - generic [ref=e1157] [cursor=pointer]: "275"
+                              - generic [ref=e1158] [cursor=pointer]: "M.R.P: ₹1,299"
+                              - generic [ref=e1159] [cursor=pointer]:
+                                - generic [ref=e1160] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e1161] [cursor=pointer]:
+                                  - generic [ref=e1162] [cursor=pointer]: ₹1,299
+                                  - generic [ref=e1163] [cursor=pointer]: ₹1,299
+                            - generic [ref=e1164]: (79% off)
+                          - generic [ref=e1167]:
+                            - generic [ref=e1168]: Save 3%
+                            - generic [ref=e1169]: with coupon
+                        - generic [ref=e1170]:
+                          - generic "FREE delivery Sat, 11 Oct on first order" [ref=e1172]:
+                            - generic [ref=e1173]: FREE delivery
+                            - generic [ref=e1174]: Sat, 11 Oct
+                            - generic [ref=e1175]: on first order
+                          - generic [ref=e1177]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1190] [cursor=pointer]
+                        - group "colours available" [ref=e1192]:
+                          - list [ref=e1193]:
+                            - generic [ref=e1194]:
+                              - listitem:
+                                - link "Silicone Black":
+                                  - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG6XY3G/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                            - generic [ref=e1197]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG7FQCY/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                            - generic [ref=e1200]:
+                              - listitem:
+                                - link "Brown":
+                                  - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FQCJ6W86/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                            - generic [ref=e1203]:
+                              - listitem:
+                                - link "Carolina":
+                                  - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG8PY1D/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                            - generic [ref=e1206]:
+                              - listitem:
+                                - link "Dark Grey":
+                                  - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG85GKM/ref=cs_sr_dp_5?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                            - generic [ref=e1209]:
+                              - listitem:
+                                - link "Ice Blue":
+                                  - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FQCCWC1X/ref=cs_sr_dp_6?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                          - link "+16 other colors/patterns" [ref=e1213] [cursor=pointer]:
+                            - /url: /DIZORO-Compatible-Shockproof-Anti-Scratch-Lining-Black/dp/B0FPG6XY3G/ref=cs_sr_dp_n?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-11
+                            - generic [ref=e1214] [cursor=pointer]: "+16"
+                - listitem [ref=e1217]:
+                  - generic [ref=e1223]:
+                    - link [ref=e1229] [cursor=pointer]:
+                      - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC6F1STM/ref=sr_1_12?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-12
+                      - img [ref=e1231] [cursor=pointer]
+                    - generic [ref=e1234]:
+                      - link "ESR 3 Pack for iPhone Air Tempered Glass Screen Protectors, High Clarity for iPhone 17 Air, 9H Hardness Scratch Resistant, Military-Grade, Shatterproof, Screen Guard with Easy Installation Tool" [ref=e1236] [cursor=pointer]:
+                        - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC6F1STM/ref=sr_1_12?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-12
+                        - heading "ESR 3 Pack for iPhone Air Tempered Glass Screen Protectors, High Clarity for iPhone 17 Air, 9H Hardness Scratch Resistant, Military-Grade, Shatterproof, Screen Guard with Easy Installation Tool" [level=2] [ref=e1237] [cursor=pointer]:
+                          - generic [ref=e1238] [cursor=pointer]: ESR 3 Pack for iPhone Air Tempered Glass Screen Protectors, High Clarity for iPhone 17 Air, 9H Hardness Scratch Resistant, Military-Grade, Shatterproof, Screen Guard with Easy Installation Tool
+                      - generic [ref=e1239]:
+                        - generic [ref=e1240]:
+                          - button "4.1 out of 5 stars, rating details" [ref=e1242] [cursor=pointer]:
+                            - generic [ref=e1244] [cursor=pointer]: 4.1 out of 5 stars
+                          - link "45,467 ratings" [ref=e1246] [cursor=pointer]:
+                            - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC6F1STM/ref=sr_1_12?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-12#customerReviews
+                            - generic [ref=e1247] [cursor=pointer]: 45,467
+                        - generic [ref=e1249]: 100+ bought in past month
+                      - generic [ref=e1252]:
+                        - generic [ref=e1253]:
+                          - link "Great Indian Festival" [ref=e1255] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1259] [cursor=pointer]: Great Indian Festival
+                          - generic [ref=e1261]:
+                            - generic [ref=e1262]: Price, product page
+                            - 'link "₹998 ( ₹332.67 /count) M.R.P: ₹1,599 M.R.P: ₹1,599" [ref=e1263] [cursor=pointer]':
+                              - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC6F1STM/ref=sr_1_12?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-12
+                              - generic [ref=e1264] [cursor=pointer]:
+                                - generic [ref=e1265] [cursor=pointer]: ₹998
+                                - generic [ref=e1266] [cursor=pointer]:
+                                  - generic [ref=e1267] [cursor=pointer]: ₹
+                                  - generic [ref=e1268] [cursor=pointer]: "998"
+                              - generic [ref=e1269] [cursor=pointer]:
+                                - text: (
+                                - generic [ref=e1270] [cursor=pointer]:
+                                  - generic [ref=e1271] [cursor=pointer]: ₹332.67
+                                  - generic [ref=e1272] [cursor=pointer]: ₹332.67
+                                - text: /count)
+                              - generic [ref=e1273] [cursor=pointer]: "M.R.P: ₹1,599"
+                              - generic [ref=e1274] [cursor=pointer]:
+                                - generic [ref=e1275] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e1276] [cursor=pointer]:
+                                  - generic [ref=e1277] [cursor=pointer]: ₹1,599
+                                  - generic [ref=e1278] [cursor=pointer]: ₹1,599
+                            - generic [ref=e1279]: (38% off)
+                          - generic [ref=e1282]:
+                            - generic [ref=e1283]: Save 5%
+                            - generic [ref=e1284]: with coupon
+                        - generic [ref=e1285]:
+                          - generic [ref=e1286]:
+                            - img "Amazon Prime" [ref=e1290]
+                            - generic "FREE delivery Sun, 12 Oct" [ref=e1292]:
+                              - generic [ref=e1293]: FREE delivery
+                              - generic [ref=e1294]: Sun, 12 Oct
+                            - generic "Or fastest delivery Sat, 11 Oct" [ref=e1296]:
+                              - generic [ref=e1297]: Or fastest delivery
+                              - generic [ref=e1298]: Sat, 11 Oct
+                          - generic [ref=e1300]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1313] [cursor=pointer]
+                        - group "colours available" [ref=e1315]:
+                          - list
+                          - link "+1 other color/pattern" [ref=e1317] [cursor=pointer]:
+                            - /url: /ESR-iPhone-2025-Air-Military-Grade/dp/B0FC6F1STM/ref=cs_sr_dp?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-12
+                            - generic [ref=e1318] [cursor=pointer]: +1 other color/pattern
+                - listitem [ref=e1321]:
+                  - generic [ref=e1327]:
+                    - link [ref=e1333] [cursor=pointer]:
+                      - /url: /dp/B0FPX5L4R2/ref=sr_1_13?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                      - img [ref=e1335] [cursor=pointer]
+                    - generic [ref=e1338]:
+                      - link "VONZEE Electroplating Transparent Clear Logo Cover for iPhone 17 Air Case, Compatible with Magsafe, Full Body & Individual Camera Protection for Each Lens for Men & Women (Gold)" [ref=e1340] [cursor=pointer]:
+                        - /url: /dp/B0FPX5L4R2/ref=sr_1_13?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                        - heading "VONZEE Electroplating Transparent Clear Logo Cover for iPhone 17 Air Case, Compatible with Magsafe, Full Body & Individual Camera Protection for Each Lens for Men & Women (Gold)" [level=2] [ref=e1341] [cursor=pointer]:
+                          - generic [ref=e1342] [cursor=pointer]: VONZEE Electroplating Transparent Clear Logo Cover for iPhone 17 Air Case, Compatible with Magsafe, Full Body & Individual Camera Protection for Each Lens for Men & Women (Gold)
+                      - generic [ref=e1344]:
+                        - button "4.2 out of 5 stars, rating details" [ref=e1346] [cursor=pointer]:
+                          - generic [ref=e1348] [cursor=pointer]: 4.2 out of 5 stars
+                        - link "25 ratings" [ref=e1350] [cursor=pointer]:
+                          - /url: /dp/B0FPX5L4R2/ref=sr_1_13?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13#customerReviews
+                          - generic [ref=e1351] [cursor=pointer]: "25"
+                      - generic [ref=e1354]:
+                        - generic [ref=e1355]:
+                          - generic [ref=e1357]:
+                            - generic [ref=e1358]: Price, product page
+                            - 'link "₹299 M.R.P: ₹899 M.R.P: ₹899" [ref=e1359] [cursor=pointer]':
+                              - /url: /dp/B0FPX5L4R2/ref=sr_1_13?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                              - generic [ref=e1360] [cursor=pointer]:
+                                - generic [ref=e1361] [cursor=pointer]: ₹299
+                                - generic [ref=e1362] [cursor=pointer]:
+                                  - generic [ref=e1363] [cursor=pointer]: ₹
+                                  - generic [ref=e1364] [cursor=pointer]: "299"
+                              - generic [ref=e1365] [cursor=pointer]: "M.R.P: ₹899"
+                              - generic [ref=e1366] [cursor=pointer]:
+                                - generic [ref=e1367] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e1368] [cursor=pointer]:
+                                  - generic [ref=e1369] [cursor=pointer]: ₹899
+                                  - generic [ref=e1370] [cursor=pointer]: ₹899
+                            - generic [ref=e1371]: (67% off)
+                          - generic [ref=e1374]:
+                            - generic [ref=e1375]: Save 5%
+                            - generic [ref=e1376]: with coupon
+                        - generic [ref=e1377]:
+                          - generic "FREE delivery Sat, 11 Oct on first order" [ref=e1379]:
+                            - generic [ref=e1380]: FREE delivery
+                            - generic [ref=e1381]: Sat, 11 Oct
+                            - generic [ref=e1382]: on first order
+                          - generic [ref=e1384]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1397] [cursor=pointer]
+                        - group "colours available" [ref=e1399]:
+                          - list [ref=e1400]:
+                            - generic [ref=e1401]:
+                              - listitem:
+                                - link "Gold Magsafe":
+                                  - /url: /dp/B0FPX5L4R2/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                            - generic [ref=e1404]:
+                              - listitem:
+                                - link "3D Black":
+                                  - /url: /dp/B0FPGBJNK4/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                            - generic [ref=e1407]:
+                              - listitem:
+                                - link "3D Gold":
+                                  - /url: /dp/B0FPG8B6MD/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                            - generic [ref=e1410]:
+                              - listitem:
+                                - link "3D Rose Pink":
+                                  - /url: /dp/B0FPG8287D/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                            - generic [ref=e1413]:
+                              - listitem:
+                                - link "3D Sierra Blue":
+                                  - /url: /dp/B0FPG9LWPK/ref=cs_sr_dp_5?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                            - generic [ref=e1416]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /dp/B0FPFL4WBC/ref=cs_sr_dp_6?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                          - link "+18 other colors/patterns" [ref=e1420] [cursor=pointer]:
+                            - /url: /dp/B0FPX5L4R2/ref=cs_sr_dp_n?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-13
+                            - generic [ref=e1421] [cursor=pointer]: "+18"
+                - listitem [ref=e1424]:
+                  - generic [ref=e1430]:
+                    - link [ref=e1436] [cursor=pointer]:
+                      - /url: /OpenTech%C2%AE-Military-Grade-Compatible-Air-Installation/dp/B0FP29M9TG/ref=sr_1_14?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-14
+                      - img [ref=e1438] [cursor=pointer]
+                    - generic [ref=e1441]:
+                      - link "OpenTech® Military-Grade Tempered Glass Screen Protector Compatible for iPhone 17 Air with Edge to Edge Coverage - Case Friendly, Anti-scratch and Bubble free installation kit (6.5 Inches)" [ref=e1443] [cursor=pointer]:
+                        - /url: /OpenTech%C2%AE-Military-Grade-Compatible-Air-Installation/dp/B0FP29M9TG/ref=sr_1_14?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-14
+                        - heading "OpenTech® Military-Grade Tempered Glass Screen Protector Compatible for iPhone 17 Air with Edge to Edge Coverage - Case Friendly, Anti-scratch and Bubble free installation kit (6.5 Inches)" [level=2] [ref=e1444] [cursor=pointer]:
+                          - generic [ref=e1445] [cursor=pointer]: OpenTech® Military-Grade Tempered Glass Screen Protector Compatible for iPhone 17 Air with Edge to Edge Coverage - Case Friendly, Anti-scratch and Bubble free installation kit (6.5 Inches)
+                      - generic [ref=e1446]:
+                        - generic [ref=e1447]:
+                          - button "4.0 out of 5 stars, rating details" [ref=e1449] [cursor=pointer]:
+                            - generic [ref=e1451] [cursor=pointer]: 4.0 out of 5 stars
+                          - link "2,546 ratings" [ref=e1453] [cursor=pointer]:
+                            - /url: /OpenTech%C2%AE-Military-Grade-Compatible-Air-Installation/dp/B0FP29M9TG/ref=sr_1_14?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-14#customerReviews
+                            - generic [ref=e1454] [cursor=pointer]: 2,546
+                        - generic [ref=e1456]: 50+ bought in past month
+                      - generic [ref=e1459]:
+                        - generic [ref=e1460]:
+                          - link "Great Indian Festival" [ref=e1462] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1466] [cursor=pointer]: Great Indian Festival
+                          - generic [ref=e1468]:
+                            - generic [ref=e1469]: Price, product page
+                            - 'link "₹279 M.R.P: ₹999 M.R.P: ₹999" [ref=e1470] [cursor=pointer]':
+                              - /url: /OpenTech%C2%AE-Military-Grade-Compatible-Air-Installation/dp/B0FP29M9TG/ref=sr_1_14?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-14
+                              - generic [ref=e1471] [cursor=pointer]:
+                                - generic [ref=e1472] [cursor=pointer]: ₹279
+                                - generic [ref=e1473] [cursor=pointer]:
+                                  - generic [ref=e1474] [cursor=pointer]: ₹
+                                  - generic [ref=e1475] [cursor=pointer]: "279"
+                              - generic [ref=e1476] [cursor=pointer]: "M.R.P: ₹999"
+                              - generic [ref=e1477] [cursor=pointer]:
+                                - generic [ref=e1478] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e1479] [cursor=pointer]:
+                                  - generic [ref=e1480] [cursor=pointer]: ₹999
+                                  - generic [ref=e1481] [cursor=pointer]: ₹999
+                            - generic [ref=e1482]: (72% off)
+                          - generic [ref=e1485]:
+                            - generic [ref=e1486]: Save 2%
+                            - generic [ref=e1487]: with coupon
+                        - generic [ref=e1488]:
+                          - generic "FREE delivery Sat, 11 Oct on first order" [ref=e1490]:
+                            - generic [ref=e1491]: FREE delivery
+                            - generic [ref=e1492]: Sat, 11 Oct
+                            - generic [ref=e1493]: on first order
+                          - generic [ref=e1495]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1508] [cursor=pointer]
+                - listitem [ref=e1511]:
+                  - generic [ref=e1517]:
+                    - link [ref=e1523] [cursor=pointer]:
+                      - /url: /TheGiftKart-Ultra-Hybrid-Compatible-Protection-Transparent/dp/B0FN89MMS2/ref=sr_1_15?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-15
+                      - img [ref=e1525] [cursor=pointer]
+                    - generic [ref=e1528]:
+                      - link "TheGiftKart Ultra-Hybrid Back Case Cover for iPhone 17 Air Compatible with MagSafe | Camera Protection | Hard Crystal Clear Back | Shockproof Bumper Cover for iPhone 17 Air (PC & TPU, Transparent)" [ref=e1530] [cursor=pointer]:
+                        - /url: /TheGiftKart-Ultra-Hybrid-Compatible-Protection-Transparent/dp/B0FN89MMS2/ref=sr_1_15?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-15
+                        - heading "TheGiftKart Ultra-Hybrid Back Case Cover for iPhone 17 Air Compatible with MagSafe | Camera Protection | Hard Crystal Clear Back | Shockproof Bumper Cover for iPhone 17 Air (PC & TPU, Transparent)" [level=2] [ref=e1531] [cursor=pointer]:
+                          - generic [ref=e1532] [cursor=pointer]: TheGiftKart Ultra-Hybrid Back Case Cover for iPhone 17 Air Compatible with MagSafe | Camera Protection | Hard Crystal Clear Back | Shockproof Bumper Cover for iPhone 17 Air (PC & TPU, Transparent)
+                      - generic [ref=e1533]:
+                        - generic [ref=e1534]:
+                          - button "4.1 out of 5 stars, rating details" [ref=e1536] [cursor=pointer]:
+                            - generic [ref=e1538] [cursor=pointer]: 4.1 out of 5 stars
+                          - link "2,284 ratings" [ref=e1540] [cursor=pointer]:
+                            - /url: /TheGiftKart-Ultra-Hybrid-Compatible-Protection-Transparent/dp/B0FN89MMS2/ref=sr_1_15?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-15#customerReviews
+                            - generic [ref=e1541] [cursor=pointer]: 2,284
+                        - generic [ref=e1543]: 50+ bought in past month
+                      - generic [ref=e1546]:
+                        - generic [ref=e1547]:
+                          - link "Great Indian Festival" [ref=e1549] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1553] [cursor=pointer]: Great Indian Festival
+                          - generic [ref=e1555]:
+                            - generic [ref=e1556]: Price, product page
+                            - 'link "₹249 M.R.P: ₹999 M.R.P: ₹999" [ref=e1557] [cursor=pointer]':
+                              - /url: /TheGiftKart-Ultra-Hybrid-Compatible-Protection-Transparent/dp/B0FN89MMS2/ref=sr_1_15?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-15
+                              - generic [ref=e1558] [cursor=pointer]:
+                                - generic [ref=e1559] [cursor=pointer]: ₹249
+                                - generic [ref=e1560] [cursor=pointer]:
+                                  - generic [ref=e1561] [cursor=pointer]: ₹
+                                  - generic [ref=e1562] [cursor=pointer]: "249"
+                              - generic [ref=e1563] [cursor=pointer]: "M.R.P: ₹999"
+                              - generic [ref=e1564] [cursor=pointer]:
+                                - generic [ref=e1565] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e1566] [cursor=pointer]:
+                                  - generic [ref=e1567] [cursor=pointer]: ₹999
+                                  - generic [ref=e1568] [cursor=pointer]: ₹999
+                            - generic [ref=e1569]: (75% off)
+                          - generic [ref=e1571]: Buy 2 items, get 4% off
+                        - generic [ref=e1572]:
+                          - generic "FREE delivery Sat, 11 Oct on first order" [ref=e1574]:
+                            - generic [ref=e1575]: FREE delivery
+                            - generic [ref=e1576]: Sat, 11 Oct
+                            - generic [ref=e1577]: on first order
+                          - generic [ref=e1579]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1592] [cursor=pointer]
+                - listitem [ref=e1595]:
+                  - generic [ref=e1601]:
+                    - link [ref=e1607] [cursor=pointer]:
+                      - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0FD2WWLFV/ref=sr_1_16?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                      - img [ref=e1609] [cursor=pointer]
+                    - generic [ref=e1612]:
+                      - link "Spigen Ultra Hybrid MagFit Back Cover Case Compatible with iPhone Air (2025), iPhone 17 Air Cover case (TPU + Poly Carbonate | Clear White)" [ref=e1614] [cursor=pointer]:
+                        - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0FD2WWLFV/ref=sr_1_16?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                        - heading "Spigen Ultra Hybrid MagFit Back Cover Case Compatible with iPhone Air (2025), iPhone 17 Air Cover case (TPU + Poly Carbonate | Clear White)" [level=2] [ref=e1615] [cursor=pointer]:
+                          - generic [ref=e1616] [cursor=pointer]: Spigen Ultra Hybrid MagFit Back Cover Case Compatible with iPhone Air (2025), iPhone 17 Air Cover case (TPU + Poly Carbonate | Clear White)
+                      - generic [ref=e1618]:
+                        - button "4.0 out of 5 stars, rating details" [ref=e1620] [cursor=pointer]:
+                          - generic [ref=e1622] [cursor=pointer]: 4.0 out of 5 stars
+                        - link "43,550 ratings" [ref=e1624] [cursor=pointer]:
+                          - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0FD2WWLFV/ref=sr_1_16?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16#customerReviews
+                          - generic [ref=e1625] [cursor=pointer]: 43,550
+                      - generic [ref=e1628]:
+                        - generic [ref=e1629]:
+                          - link "Great Indian Festival" [ref=e1631] [cursor=pointer]:
+                            - /url: /deals
+                            - generic [ref=e1635] [cursor=pointer]: Great Indian Festival
+                          - generic [ref=e1637]:
+                            - generic [ref=e1638]: Price, product page
+                            - 'link "₹1,519 M.R.P: ₹2,699 M.R.P: ₹2,699" [ref=e1639] [cursor=pointer]':
+                              - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0FD2WWLFV/ref=sr_1_16?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                              - generic [ref=e1640] [cursor=pointer]:
+                                - generic [ref=e1641] [cursor=pointer]: ₹1,519
+                                - generic [ref=e1642] [cursor=pointer]:
+                                  - generic [ref=e1643] [cursor=pointer]: ₹
+                                  - generic [ref=e1644] [cursor=pointer]: 1,519
+                              - generic [ref=e1645] [cursor=pointer]: "M.R.P: ₹2,699"
+                              - generic [ref=e1646] [cursor=pointer]:
+                                - generic [ref=e1647] [cursor=pointer]: "M.R.P:"
+                                - generic [ref=e1648] [cursor=pointer]:
+                                  - generic [ref=e1649] [cursor=pointer]: ₹2,699
+                                  - generic [ref=e1650] [cursor=pointer]: ₹2,699
+                            - generic [ref=e1651]: (44% off)
+                          - generic [ref=e1654]:
+                            - generic [ref=e1655]: Save 5%
+                            - generic [ref=e1656]: with coupon
+                        - generic [ref=e1657]:
+                          - generic [ref=e1658]:
+                            - img "Amazon Prime" [ref=e1662]
+                            - generic "FREE delivery Sat, 11 Oct" [ref=e1664]:
+                              - generic [ref=e1665]: FREE delivery
+                              - generic [ref=e1666]: Sat, 11 Oct
+                          - generic [ref=e1668]: Arrives before Diwali
+                        - button "Add to cart" [ref=e1681] [cursor=pointer]
+                        - group "colours available" [ref=e1683]:
+                          - list [ref=e1684]:
+                            - generic [ref=e1685]:
+                              - listitem:
+                                - link "Clear White":
+                                  - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0FD2WWLFV/ref=cs_sr_dp_1?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                            - generic [ref=e1688]:
+                              - listitem:
+                                - link "White":
+                                  - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0B1PH3JLZ/ref=cs_sr_dp_2?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                            - generic [ref=e1691]:
+                              - listitem:
+                                - link "Zero One":
+                                  - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0BBWM6PN9/ref=cs_sr_dp_3?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                            - generic [ref=e1694]:
+                              - listitem:
+                                - link "Frost Clear":
+                                  - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0BG6MS4BX/ref=cs_sr_dp_4?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                            - generic [ref=e1697]:
+                              - listitem:
+                                - link "Black":
+                                  - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0C5S9DHVP/ref=cs_sr_dp_5?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                            - generic [ref=e1700]:
+                              - listitem:
+                                - link "Carbon Fiber":
+                                  - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0C5SC1VWV/ref=cs_sr_dp_6?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                          - link "+23 other colors/patterns" [ref=e1704] [cursor=pointer]:
+                            - /url: /Spigen-Hybrid-MagFit-Compatible-Carbonate/dp/B0FD2WWLFV/ref=cs_sr_dp_n?dib=eyJ2IjoiMSJ9.58SemCKboeL0A5liQFpD5qFV0YN7_fjci88JoG-C1ritk6Mnu0N2414LUGPolwC36Vo7svEEWuyWbdUy6oy3LKsmYMnHZMzEeRHPTz-CroviR6ydf_K54E9_Gpr_vkwyDRRjWUTSFbH_1-sZq2OlShPb-id0QI-IjoSoTtIZvMpoEVFS-DHmlVugr3WRWF7y3VJY7SRFVAyxxHwmHm01mdnv_Aw-NNMtMttZ-alyjpQ.aTXPQvVBrXGaVs7Az06bytklX0lVXqhB-ASAoTW8M0w&dib_tag=se&keywords=IPhone+17+Air&qid=1759994212&sr=8-16
+                            - generic [ref=e1705] [cursor=pointer]: "+23"
+          - generic [ref=e1715]:
+            - link "Sponsored video; click to navigate to featured product page. Gabit Smart Ring | Sleep, Fitness, Nutrition, Stress | Buy Sizing Kit First | Best Smart Ring Award by Amazon | Track Recovery, HRV, VO2 Max | Ring for Men & Women | Titanium, Matte Black 7" [ref=e1719] [cursor=pointer]:
+              - /url: https://aax-eu-zaz.amazon.in/x/c/JLdKIzKyHiWNmF_hGd2f6uoAAAGZx9RvWAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICC9odEX/clv1_CEuOPUxokZA0iHrVRr8qwQfKYX1ZY-AEhNIqx2e4sforx39Vok6OCf018HHz9hvVjq0yzpNb3X7OfU1IBWcAGxBkNQSLN8fRIhs8VgRceQCTWp8iskfB8IkGXCQ3UuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpf1JOe9Cpxm7t5IfQYOjZwm8Y1HL5h64Ut-IxOW_yWr3JYqfnqDdhxLjmOcuEw1-BDYOeivZk5Kf4TzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2KifChiJ4snkeH1E39g8pKg8xPmTmFjVYOMr_VkwTthKoxWmj2Ajwi85x_bWgR-Y2A4Ly61XW_0GbfWKhOMGTd0mEAZAg3OfkfrU_0Pj89oQgyJhpZTgsU3XVSZOi98lgp6zP47jZipuW8Vvb-f_ZYgVnHu5zjScpWFM2scS8o1ABhn481pGpB5uRMY2IrRIydQbWgzlM189KU8JmgOSTCRl1EchQznB8J39FoR1lxo4fQDoMscHHOUF3sM2ZvnMcnd7P3mG38IPgThhTbhYdRB_BdHzeQIEuqXuKJcMhLTn2TR5RPMYAbeH3RllibLAkpWt8pDeNEBQSWC8nkvH_B8gRhjnKuSSVOtVuWyajNb6VDKpuVsRc5qk4SjjEYnzP6yFOOEm8C7vGmRxFXhynMh-1XVvGCUvTL5rqIvkfwinyTmQ_ALU7ssEdOE4MyY9TJfJi0RDlbZoRTQlDtxI3YcZk9rYym_92iaxW-OX_qawI_rscDZ8j-aX6pPOeCBabTk_XSiZw1dAOsrQjF9e1d8ZLmL6zH7ZVogAjei9IJf_gsQeLMP37yo8xZ9vDBSBM-YpkFf4IFikCJrC2SCZp-NGRb1TJJPOOVsSXOpRIvkGgxWT7e-Z5ahnev3fyH2mKFsaskCPlo3D4e6FUecF9pYmH9dDKGXhOHtuMwqdsrzqwwhR-J18Ec2S3B7eeCYGV7zDYgGjtCgnby99CyexlDH3LYrhU1RZ8ASOyGFEmnS1me8XioshF3RP-OSyMBZoIlI0yGY9L5eI0XNI2UIQniE1Ua_vC1zIa3-Qogtleujb3zCTpBdQZowrFsp1rpZi6aWzguYzGWoMsDcadIxFO3Qn_B4kBio7LYHCKoYfwa8_Gjqju8LbUkW36T23tl0819YS55lFcZJsts3l2-4OFmWvs68LnisY4c5FzjgflCzSg7cWSgsZJOLNL2tuUG1Nklx2qg2-qH0mFtkVDUhr44nFNMDHh_cLDKL0zAJOEL-tL-8nTvrEjb6SEDN0jSpQugf4LsS6vcr1lIKhGHkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8OXFyKsSNs_J8WdAXUaGkWFLt7_fdmZKqUNe1-6pTmaUMqzei8vvW9_vtHQouDvTQMp02lk5cdKx387xZ1sC6i8d94AxOH8wL-luX0-PwAQcdq_kb2MeF6qok34hS9q-9FP8JQQ4VwhlYKLufqwnTRVOWCDxfXpM25E5a1yroH78YJT9Dxr_F9owYpe9ldGKgXp8PzAHLlCrSGjbMPI-inHNhxbT1rtkZRiuDkD6m8u38FcKm01voNjoLydwMEgNuOjy9IbgrMKsyVqi1_0NE5WOHzjawRl0prNDFBxJDuep4kxgODFS1znIDHSmMmGvWm0Lmrd7qVHRuGie1uKW2pdIY1JwGLKtbGZhxDI8GvcKCDiTbe8Vc4O9JBYxJmZowmpWlditTmpvqlqcI1ec2VGKchMvv9hjD2Hwjau81jGXHYE8Dd2L_nLf7kxsSPJoAM_vUVwEI8XHpQQIW-nI2AYvkJjhFJUqD4RNZsEyzWaLc2xMRsrEanTyQsjGIoIms6dhGtIXC86SaZCp2jyjwp3k3cAc9bTLIid8CqEdrSC61QPTMBQTc1punwRu7XiqH_rrJCcrgi4N2j1Ix9oTwh--v7cmpMwvMPfqoyQxy44IH_ZCCB4UQOaBLqabSOrFHXjRhEC51HArq1LXaTlGA2iFRhOe5n4zjnYKFARqJE_g/https://www.amazon.in/dp/B0DGQ6Z78X?pd_rd_i=B0DGQ6Z78X&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=ltxT2&pd_rd_w=HWcCV&pd_rd_r=a8799ba6-ff0d-40b8-867f-7089eacad3d6
+            - generic [ref=e1728]:
+              - link [ref=e1734] [cursor=pointer]:
+                - /url: https://aax-eu-zaz.amazon.in/x/c/JLdKIzKyHiWNmF_hGd2f6uoAAAGZx9RvWAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICC9odEX/clv1_CEuOPUxokZA0iHrVRr8qwQfKYX1ZY-AEhNIqx2e4sforx39Vok6OCf018HHz9hvVjq0yzpNb3X7OfU1IBWcAGxBkNQSLN8fRIhs8VgRceQCTWp8iskfB8IkGXCQ3UuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpf1JOe9Cpxm7t5IfQYOjZwm8Y1HL5h64Ut-IxOW_yWr3JYqfnqDdhxLjmOcuEw1-BDYOeivZk5Kf4TzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2KifChiJ4snkeH1E39g8pKg8xPmTmFjVYOMr_VkwTthKoxWmj2Ajwi85x_bWgR-Y2A4Ly61XW_0GbfWKhOMGTd0mEAZAg3OfkfrU_0Pj89oQgyJhpZTgsU3XVSZOi98lgp6zP47jZipuW8Vvb-f_ZYgVnHu5zjScpWFM2scS8o1ABhn481pGpB5uRMY2IrRIydQbWgzlM189KU8JmgOSTCRl1EchQznB8J39FoR1lxo4fQDoMscHHOUF3sM2ZvnMcnd7P3mG38IPgThhTbhYdRB_BdHzeQIEuqXuKJcMhLTn2TR5RPMYAbeH3RllibLAkpWt8pDeNEBQSWC8nkvH_B8gRhjnKuSSVOtVuWyajNb6VDKpuVsRc5qk4SjjEYnzP6yFOOEm8C7vGmRxFXhynMh-1XVvGCUvTL5rqIvkfwinyTmQ_ALU7ssEdOE4MyY9TJfJi0RDlbZoRTQlDtxI3YcZk9rYym_92iaxW-OX_qawI_rscDZ8j-aX6pPOeCBabTk_XSiZw1dAOsrQjF9e1d8ZLmL6zH7ZVogAjei9IJf_gsQeLMP37yo8xZ9vDBSBM-YpkFf4IFikCJrC2SCZp-NGRb1TJJPOOVsSXOpRIvkGgxWT7e-Z5ahnev3fyH2mKFsaskCPlo3D4e6FUecF9pYmH9dDKGXhOHtuMwqdsrzqwwhR-J18Ec2S3B7eeCYGV7zDYgGjtCgnby99CyexlDH3LYrhU1RZ8ASOyGFEmnS1me8XioshF3RP-OSyMBZoIlI0yGY9L5eI0XNI2UIQniE1Ua_vC1zIa3-Qogtleujb3zCTpBdQZowrFsp1rpZi6aWzguYzGWoMsDcadIxFO3Qn_B4kBio7LYHCKoYfwa8_Gjqju8LbUkW36T23tl0819YS55lFcZJsts3l2-4OFmWvs68LnisY4c5FzjgflCzSg7cWSgsZJOLNL2tuUG1Nklx2qg2-qH0mFtkVDUhr44nFNMDHh_cLDKL0zAJOEL-tL-8nTvrEjb6SEDN0jSpQugf4LsS6vcr1lIKhGHkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8OXFyKsSNs_J8WdAXUaGkWFLt7_fdmZKqUNe1-6pTmaUMqzei8vvW9_vtHQouDvTQMp02lk5cdKx387xZ1sC6i8d94AxOH8wL-luX0-PwAQcdq_kb2MeF6qok34hS9q-9FP8JQQ4VwhlYKLufqwnTRVOWCDxfXpM25E5a1yroH78YJT9Dxr_F9owYpe9ldGKgXp8PzAHLlCrSGjbMPI-inHNhxbT1rtkZRiuDkD6m8u38FcKm01voNjoLydwMEgNuOjy9IbgrMKsyVqi1_0NE5WOHzjawRl0prNDFBxJDuep4kxgODFS1znIDHSmMmGvWm0Lmrd7qVHRuGie1uKW2pdIY1JwGLKtbGZhxDI8GvcKCDiTbe8Vc4O9JBYxJmZowmpWlditTmpvqlqcI1ec2VGKchMvv9hjD2Hwjau81jGXHYE8Dd2L_nLf7kxsSPJoAM_vUVwEI8XHpQQIW-nI2AYvkJjhFJUqD4RNZsEyzWaLc2xMRsrEanTyQsjGIoIms6dhGtIXC86SaZCp2jyjwp3k3cAc9bTLIid8CqEdrSC61QPTMBQTc1punwRu7XiqH_rrJCcrgi4N2j1Ix9oTwh--v7cmpMwvMPfqoyQxy44IH_ZCCB4UQOaBLqabSOrFHXjRhEC51HArq1LXaTlGA2iFRhOe5n4zjnYKFARqJE_g/https://www.amazon.in/Gabit-Smart-Ring-Matte-Black/dp/B0DGQ6Z78X/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2%3Aamzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2&cv_ct_cx=IPhone+17+Air&keywords=IPhone+17+Air&pd_rd_i=B0DGQ6Z78X&pd_rd_r=a8799ba6-ff0d-40b8-867f-7089eacad3d6&pd_rd_w=HWcCV&pd_rd_wg=ltxT2&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=M87PGVMB7BTB5BDKYD64&qid=1759994212&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                - img [ref=e1736] [cursor=pointer]
+              - generic [ref=e1739]:
+                - generic [ref=e1740]:
+                  - generic [ref=e1744] [cursor=pointer]: Sponsored
+                  - link "Gabit Smart Ring | Sleep, Fitness, Nutrition, Stress | Buy Sizing Kit First | Best Smart Ring Award by Amazon | Track Recovery, HRV, VO2 Max | Ring for Men & Women | Titanium, Matte Black 7" [ref=e1746] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JLdKIzKyHiWNmF_hGd2f6uoAAAGZx9RvWAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICC9odEX/clv1_CEuOPUxokZA0iHrVRr8qwQfKYX1ZY-AEhNIqx2e4sforx39Vok6OCf018HHz9hvVjq0yzpNb3X7OfU1IBWcAGxBkNQSLN8fRIhs8VgRceQCTWp8iskfB8IkGXCQ3UuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpf1JOe9Cpxm7t5IfQYOjZwm8Y1HL5h64Ut-IxOW_yWr3JYqfnqDdhxLjmOcuEw1-BDYOeivZk5Kf4TzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2KifChiJ4snkeH1E39g8pKg8xPmTmFjVYOMr_VkwTthKoxWmj2Ajwi85x_bWgR-Y2A4Ly61XW_0GbfWKhOMGTd0mEAZAg3OfkfrU_0Pj89oQgyJhpZTgsU3XVSZOi98lgp6zP47jZipuW8Vvb-f_ZYgVnHu5zjScpWFM2scS8o1ABhn481pGpB5uRMY2IrRIydQbWgzlM189KU8JmgOSTCRl1EchQznB8J39FoR1lxo4fQDoMscHHOUF3sM2ZvnMcnd7P3mG38IPgThhTbhYdRB_BdHzeQIEuqXuKJcMhLTn2TR5RPMYAbeH3RllibLAkpWt8pDeNEBQSWC8nkvH_B8gRhjnKuSSVOtVuWyajNb6VDKpuVsRc5qk4SjjEYnzP6yFOOEm8C7vGmRxFXhynMh-1XVvGCUvTL5rqIvkfwinyTmQ_ALU7ssEdOE4MyY9TJfJi0RDlbZoRTQlDtxI3YcZk9rYym_92iaxW-OX_qawI_rscDZ8j-aX6pPOeCBabTk_XSiZw1dAOsrQjF9e1d8ZLmL6zH7ZVogAjei9IJf_gsQeLMP37yo8xZ9vDBSBM-YpkFf4IFikCJrC2SCZp-NGRb1TJJPOOVsSXOpRIvkGgxWT7e-Z5ahnev3fyH2mKFsaskCPlo3D4e6FUecF9pYmH9dDKGXhOHtuMwqdsrzqwwhR-J18Ec2S3B7eeCYGV7zDYgGjtCgnby99CyexlDH3LYrhU1RZ8ASOyGFEmnS1me8XioshF3RP-OSyMBZoIlI0yGY9L5eI0XNI2UIQniE1Ua_vC1zIa3-Qogtleujb3zCTpBdQZowrFsp1rpZi6aWzguYzGWoMsDcadIxFO3Qn_B4kBio7LYHCKoYfwa8_Gjqju8LbUkW36T23tl0819YS55lFcZJsts3l2-4OFmWvs68LnisY4c5FzjgflCzSg7cWSgsZJOLNL2tuUG1Nklx2qg2-qH0mFtkVDUhr44nFNMDHh_cLDKL0zAJOEL-tL-8nTvrEjb6SEDN0jSpQugf4LsS6vcr1lIKhGHkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8OXFyKsSNs_J8WdAXUaGkWFLt7_fdmZKqUNe1-6pTmaUMqzei8vvW9_vtHQouDvTQMp02lk5cdKx387xZ1sC6i8d94AxOH8wL-luX0-PwAQcdq_kb2MeF6qok34hS9q-9FP8JQQ4VwhlYKLufqwnTRVOWCDxfXpM25E5a1yroH78YJT9Dxr_F9owYpe9ldGKgXp8PzAHLlCrSGjbMPI-inHNhxbT1rtkZRiuDkD6m8u38FcKm01voNjoLydwMEgNuOjy9IbgrMKsyVqi1_0NE5WOHzjawRl0prNDFBxJDuep4kxgODFS1znIDHSmMmGvWm0Lmrd7qVHRuGie1uKW2pdIY1JwGLKtbGZhxDI8GvcKCDiTbe8Vc4O9JBYxJmZowmpWlditTmpvqlqcI1ec2VGKchMvv9hjD2Hwjau81jGXHYE8Dd2L_nLf7kxsSPJoAM_vUVwEI8XHpQQIW-nI2AYvkJjhFJUqD4RNZsEyzWaLc2xMRsrEanTyQsjGIoIms6dhGtIXC86SaZCp2jyjwp3k3cAc9bTLIid8CqEdrSC61QPTMBQTc1punwRu7XiqH_rrJCcrgi4N2j1Ix9oTwh--v7cmpMwvMPfqoyQxy44IH_ZCCB4UQOaBLqabSOrFHXjRhEC51HArq1LXaTlGA2iFRhOe5n4zjnYKFARqJE_g/https://www.amazon.in/Gabit-Smart-Ring-Matte-Black/dp/B0DGQ6Z78X/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2%3Aamzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2&cv_ct_cx=IPhone+17+Air&keywords=IPhone+17+Air&pd_rd_i=B0DGQ6Z78X&pd_rd_r=a8799ba6-ff0d-40b8-867f-7089eacad3d6&pd_rd_w=HWcCV&pd_rd_wg=ltxT2&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=M87PGVMB7BTB5BDKYD64&qid=1759994212&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                    - heading "Gabit Smart Ring | Sleep, Fitness, Nutrition, Stress | Buy Sizing Kit First | Best Smart Ring Award by Amazon | Track Recovery, HRV, VO2 Max | Ring for Men & Women | Titanium, Matte Black 7" [level=2] [ref=e1747] [cursor=pointer]:
+                      - generic [ref=e1748] [cursor=pointer]: Gabit Smart Ring | Sleep, Fitness, Nutrition, Stress | Buy Sizing Kit First | Best Smart Ring Award by Amazon | Track Recovery, HRV, VO2 Max | Ring for Men & Women | Titanium, Matte Black 7
+                - generic [ref=e1750]:
+                  - button "4.1 out of 5 stars, rating details" [ref=e1752] [cursor=pointer]:
+                    - generic [ref=e1754] [cursor=pointer]: 4.1 out of 5 stars
+                  - link "513 ratings" [ref=e1756] [cursor=pointer]:
+                    - /url: https://aax-eu-zaz.amazon.in/x/c/JLdKIzKyHiWNmF_hGd2f6uoAAAGZx9RvWAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICC9odEX/clv1_CEuOPUxokZA0iHrVRr8qwQfKYX1ZY-AEhNIqx2e4sforx39Vok6OCf018HHz9hvVjq0yzpNb3X7OfU1IBWcAGxBkNQSLN8fRIhs8VgRceQCTWp8iskfB8IkGXCQ3UuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpf1JOe9Cpxm7t5IfQYOjZwm8Y1HL5h64Ut-IxOW_yWr3JYqfnqDdhxLjmOcuEw1-BDYOeivZk5Kf4TzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2KifChiJ4snkeH1E39g8pKg8xPmTmFjVYOMr_VkwTthKoxWmj2Ajwi85x_bWgR-Y2A4Ly61XW_0GbfWKhOMGTd0mEAZAg3OfkfrU_0Pj89oQgyJhpZTgsU3XVSZOi98lgp6zP47jZipuW8Vvb-f_ZYgVnHu5zjScpWFM2scS8o1ABhn481pGpB5uRMY2IrRIydQbWgzlM189KU8JmgOSTCRl1EchQznB8J39FoR1lxo4fQDoMscHHOUF3sM2ZvnMcnd7P3mG38IPgThhTbhYdRB_BdHzeQIEuqXuKJcMhLTn2TR5RPMYAbeH3RllibLAkpWt8pDeNEBQSWC8nkvH_B8gRhjnKuSSVOtVuWyajNb6VDKpuVsRc5qk4SjjEYnzP6yFOOEm8C7vGmRxFXhynMh-1XVvGCUvTL5rqIvkfwinyTmQ_ALU7ssEdOE4MyY9TJfJi0RDlbZoRTQlDtxI3YcZk9rYym_92iaxW-OX_qawI_rscDZ8j-aX6pPOeCBabTk_XSiZw1dAOsrQjF9e1d8ZLmL6zH7ZVogAjei9IJf_gsQeLMP37yo8xZ9vDBSBM-YpkFf4IFikCJrC2SCZp-NGRb1TJJPOOVsSXOpRIvkGgxWT7e-Z5ahnev3fyH2mKFsaskCPlo3D4e6FUecF9pYmH9dDKGXhOHtuMwqdsrzqwwhR-J18Ec2S3B7eeCYGV7zDYgGjtCgnby99CyexlDH3LYrhU1RZ8ASOyGFEmnS1me8XioshF3RP-OSyMBZoIlI0yGY9L5eI0XNI2UIQniE1Ua_vC1zIa3-Qogtleujb3zCTpBdQZowrFsp1rpZi6aWzguYzGWoMsDcadIxFO3Qn_B4kBio7LYHCKoYfwa8_Gjqju8LbUkW36T23tl0819YS55lFcZJsts3l2-4OFmWvs68LnisY4c5FzjgflCzSg7cWSgsZJOLNL2tuUG1Nklx2qg2-qH0mFtkVDUhr44nFNMDHh_cLDKL0zAJOEL-tL-8nTvrEjb6SEDN0jSpQugf4LsS6vcr1lIKhGHkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8OXFyKsSNs_J8WdAXUaGkWFLt7_fdmZKqUNe1-6pTmaUMqzei8vvW9_vtHQouDvTQMp02lk5cdKx387xZ1sC6i8d94AxOH8wL-luX0-PwAQcdq_kb2MeF6qok34hS9q-9FP8JQQ4VwhlYKLufqwnTRVOWCDxfXpM25E5a1yroH78YJT9Dxr_F9owYpe9ldGKgXp8PzAHLlCrSGjbMPI-inHNhxbT1rtkZRiuDkD6m8u38FcKm01voNjoLydwMEgNuOjy9IbgrMKsyVqi1_0NE5WOHzjawRl0prNDFBxJDuep4kxgODFS1znIDHSmMmGvWm0Lmrd7qVHRuGie1uKW2pdIY1JwGLKtbGZhxDI8GvcKCDiTbe8Vc4O9JBYxJmZowmpWlditTmpvqlqcI1ec2VGKchMvv9hjD2Hwjau81jGXHYE8Dd2L_nLf7kxsSPJoAM_vUVwEI8XHpQQIW-nI2AYvkJjhFJUqD4RNZsEyzWaLc2xMRsrEanTyQsjGIoIms6dhGtIXC86SaZCp2jyjwp3k3cAc9bTLIid8CqEdrSC61QPTMBQTc1punwRu7XiqH_rrJCcrgi4N2j1Ix9oTwh--v7cmpMwvMPfqoyQxy44IH_ZCCB4UQOaBLqabSOrFHXjRhEC51HArq1LXaTlGA2iFRhOe5n4zjnYKFARqJE_g/https://www.amazon.in/Gabit-Smart-Ring-Matte-Black/dp/B0DGQ6Z78X/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2%3Aamzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2&cv_ct_cx=IPhone+17+Air&keywords=IPhone+17+Air&pd_rd_i=B0DGQ6Z78X&pd_rd_r=a8799ba6-ff0d-40b8-867f-7089eacad3d6&pd_rd_w=HWcCV&pd_rd_wg=ltxT2&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=M87PGVMB7BTB5BDKYD64&qid=1759994212&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55#customerReviews
+                    - generic [ref=e1757] [cursor=pointer]: "513"
+                - generic [ref=e1760]:
+                  - generic [ref=e1761]:
+                    - link "Great Indian Festival" [ref=e1763] [cursor=pointer]:
+                      - /url: /deals
+                      - generic [ref=e1767] [cursor=pointer]: Great Indian Festival
+                    - generic [ref=e1769]:
+                      - generic [ref=e1770]: Price, product page
+                      - 'link "₹13,050 M.R.P: ₹14,500 M.R.P: ₹14,500" [ref=e1771] [cursor=pointer]':
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JLdKIzKyHiWNmF_hGd2f6uoAAAGZx9RvWAoAAAH2AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICC9odEX/clv1_CEuOPUxokZA0iHrVRr8qwQfKYX1ZY-AEhNIqx2e4sforx39Vok6OCf018HHz9hvVjq0yzpNb3X7OfU1IBWcAGxBkNQSLN8fRIhs8VgRceQCTWp8iskfB8IkGXCQ3UuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpf1JOe9Cpxm7t5IfQYOjZwm8Y1HL5h64Ut-IxOW_yWr3JYqfnqDdhxLjmOcuEw1-BDYOeivZk5Kf4TzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2KifChiJ4snkeH1E39g8pKg8xPmTmFjVYOMr_VkwTthKoxWmj2Ajwi85x_bWgR-Y2A4Ly61XW_0GbfWKhOMGTd0mEAZAg3OfkfrU_0Pj89oQgyJhpZTgsU3XVSZOi98lgp6zP47jZipuW8Vvb-f_ZYgVnHu5zjScpWFM2scS8o1ABhn481pGpB5uRMY2IrRIydQbWgzlM189KU8JmgOSTCRl1EchQznB8J39FoR1lxo4fQDoMscHHOUF3sM2ZvnMcnd7P3mG38IPgThhTbhYdRB_BdHzeQIEuqXuKJcMhLTn2TR5RPMYAbeH3RllibLAkpWt8pDeNEBQSWC8nkvH_B8gRhjnKuSSVOtVuWyajNb6VDKpuVsRc5qk4SjjEYnzP6yFOOEm8C7vGmRxFXhynMh-1XVvGCUvTL5rqIvkfwinyTmQ_ALU7ssEdOE4MyY9TJfJi0RDlbZoRTQlDtxI3YcZk9rYym_92iaxW-OX_qawI_rscDZ8j-aX6pPOeCBabTk_XSiZw1dAOsrQjF9e1d8ZLmL6zH7ZVogAjei9IJf_gsQeLMP37yo8xZ9vDBSBM-YpkFf4IFikCJrC2SCZp-NGRb1TJJPOOVsSXOpRIvkGgxWT7e-Z5ahnev3fyH2mKFsaskCPlo3D4e6FUecF9pYmH9dDKGXhOHtuMwqdsrzqwwhR-J18Ec2S3B7eeCYGV7zDYgGjtCgnby99CyexlDH3LYrhU1RZ8ASOyGFEmnS1me8XioshF3RP-OSyMBZoIlI0yGY9L5eI0XNI2UIQniE1Ua_vC1zIa3-Qogtleujb3zCTpBdQZowrFsp1rpZi6aWzguYzGWoMsDcadIxFO3Qn_B4kBio7LYHCKoYfwa8_Gjqju8LbUkW36T23tl0819YS55lFcZJsts3l2-4OFmWvs68LnisY4c5FzjgflCzSg7cWSgsZJOLNL2tuUG1Nklx2qg2-qH0mFtkVDUhr44nFNMDHh_cLDKL0zAJOEL-tL-8nTvrEjb6SEDN0jSpQugf4LsS6vcr1lIKhGHkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8OXFyKsSNs_J8WdAXUaGkWFLt7_fdmZKqUNe1-6pTmaUMqzei8vvW9_vtHQouDvTQMp02lk5cdKx387xZ1sC6i8d94AxOH8wL-luX0-PwAQcdq_kb2MeF6qok34hS9q-9FP8JQQ4VwhlYKLufqwnTRVOWCDxfXpM25E5a1yroH78YJT9Dxr_F9owYpe9ldGKgXp8PzAHLlCrSGjbMPI-inHNhxbT1rtkZRiuDkD6m8u38FcKm01voNjoLydwMEgNuOjy9IbgrMKsyVqi1_0NE5WOHzjawRl0prNDFBxJDuep4kxgODFS1znIDHSmMmGvWm0Lmrd7qVHRuGie1uKW2pdIY1JwGLKtbGZhxDI8GvcKCDiTbe8Vc4O9JBYxJmZowmpWlditTmpvqlqcI1ec2VGKchMvv9hjD2Hwjau81jGXHYE8Dd2L_nLf7kxsSPJoAM_vUVwEI8XHpQQIW-nI2AYvkJjhFJUqD4RNZsEyzWaLc2xMRsrEanTyQsjGIoIms6dhGtIXC86SaZCp2jyjwp3k3cAc9bTLIid8CqEdrSC61QPTMBQTc1punwRu7XiqH_rrJCcrgi4N2j1Ix9oTwh--v7cmpMwvMPfqoyQxy44IH_ZCCB4UQOaBLqabSOrFHXjRhEC51HArq1LXaTlGA2iFRhOe5n4zjnYKFARqJE_g/https://www.amazon.in/Gabit-Smart-Ring-Matte-Black/dp/B0DGQ6Z78X/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2%3Aamzn1.sym.fa654091-9aaa-43a3-ac17-a2ad95526fd2&cv_ct_cx=IPhone+17+Air&keywords=IPhone+17+Air&pd_rd_i=B0DGQ6Z78X&pd_rd_r=a8799ba6-ff0d-40b8-867f-7089eacad3d6&pd_rd_w=HWcCV&pd_rd_wg=ltxT2&pf_rd_p=fa654091-9aaa-43a3-ac17-a2ad95526fd2&pf_rd_r=M87PGVMB7BTB5BDKYD64&qid=1759994212&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f1821008-9dea-4812-b2b6-4a6e4a4f2d55
+                        - generic [ref=e1772] [cursor=pointer]:
+                          - generic [ref=e1773] [cursor=pointer]: ₹13,050
+                          - generic [ref=e1774] [cursor=pointer]:
+                            - generic [ref=e1775] [cursor=pointer]: ₹
+                            - generic [ref=e1776] [cursor=pointer]: 13,050
+                        - generic [ref=e1777] [cursor=pointer]: "M.R.P: ₹14,500"
+                        - generic [ref=e1778] [cursor=pointer]:
+                          - generic [ref=e1779] [cursor=pointer]: "M.R.P:"
+                          - generic [ref=e1780] [cursor=pointer]:
+                            - generic [ref=e1781] [cursor=pointer]: ₹14,500
+                            - generic [ref=e1782] [cursor=pointer]: ₹14,500
+                      - generic [ref=e1783]: (10% off)
+                  - generic [ref=e1784]:
+                    - generic [ref=e1785]:
+                      - img "Amazon Prime" [ref=e1789]
+                      - generic "FREE delivery Sun, 12 Oct" [ref=e1791]:
+                        - generic [ref=e1792]: FREE delivery
+                        - generic [ref=e1793]: Sun, 12 Oct
+                      - generic "Or fastest delivery Sat, 11 Oct" [ref=e1795]:
+                        - generic [ref=e1796]: Or fastest delivery
+                        - generic [ref=e1797]: Sat, 11 Oct
+                    - generic [ref=e1799]: Arrives before Diwali
+          - navigation "pagination" [ref=e1802]:
+            - list [ref=e1804]:
+              - button "Previous" [disabled] [ref=e1805]:
+                - img [ref=e1806]
+                - text: Previous
+              - listitem [ref=e1808]:
+                - button "Page 1" [ref=e1810]: "1"
+              - listitem [ref=e1811]:
+                - button "Go to page 2" [ref=e1813] [cursor=pointer]: "2"
+              - listitem [ref=e1814]:
+                - button "Go to page 3" [ref=e1816] [cursor=pointer]: "3"
+              - button [disabled] [ref=e1817]:
+                - img [ref=e1818]: ...
+              - button "20" [disabled] [ref=e1820]
+              - listitem [ref=e1821]:
+                - button "Go to next page, page 2" [ref=e1823] [cursor=pointer]:
+                  - text: Next
+                  - img [ref=e1824] [cursor=pointer]
+          - generic [ref=e1828]:
+            - separator [ref=e1829]
+            - generic [ref=e1830]:
+              - heading "Brands related to your search" [ref=e1831]
+              - button "Leave feedback on Sponsored ad" [ref=e1836] [cursor=pointer]: Sponsored
+              - generic [ref=e1840]:
+                - generic [ref=e1842]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JPBOTGf0ffxYf19zAzUe4jkAAAGZx9RwIQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAcBiuF/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0qAmcAV2U-EhPXLJu1PUFLVhpUZ32bQ4dbhEfB8IkGXCQoUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflrz0M6CIN8Jq6ON1QwM3oLMm9vJPKrcB00kiCnGZ1SWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsF8zaq8in8ZtcjuIru5oM_8hWyBz1uT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaZ8txKGH8BV7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDF1zPI5QpjYLjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjhbX0NHLh9h-8_Wd6TL9EZv4zcbVx28eyap_TmiuR-d5Obu0EEpFul6JQnHh32wXwDrCzHkpZGNjaZ8GP2mdvk6PA9NZlJ9H32Gu0IlJMj5ymikbFNd_g6X4FO8mwrIPbb0lqJR62tDhjWn82lNKir87kR3dEdc83wrvRDoAMuXs1AJagho_Tja2jJNbeLmoYGc-6nX8JhWyFtpR9okOiOOY2MgFUcQ5Gg5uAjlu_qcQAMifGOyi9OdlD9POnhmj9z_Oc0frzrtdNipVksLjRv4ojpapl90Dq6Dy59iI7veEk7J5Gy55faCPqtEkKHpMBHKV7cRpEzDwnyF-zGESwkV86FWZHAvSbd_ngLRcYOM6y7uk9637zkPSECdeSJRF6uzDRWbb6zvSvB6M_E5403blsSJLRsnC97XMnJvCxdKVZhT9P_J3yNU2G4OW8vGpm61JLZIb9b0U0dE4nvC9JhTTrLa6YsxJksoASpWj002X5sPG0wYFKpOEfr5zKVEdXjnn8asnrhC5BOTKxhCbPQMof4OtNaPWoaARAkuqWrCJfEn7uDm7Jbc3gLtD7ylbkotwgL9tjZK1to39FVJI1QKvSRsvuRscY6EquiRdvDHJq4p5ln9w/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=AUuG6vGTYi&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                      - link "Apple India" [ref=e1843] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JPBOTGf0ffxYf19zAzUe4jkAAAGZx9RwIQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAcBiuF/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0qAmcAV2U-EhPXLJu1PUFLVhpUZ32bQ4dbhEfB8IkGXCQoUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflrz0M6CIN8Jq6ON1QwM3oLMm9vJPKrcB00kiCnGZ1SWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsF8zaq8in8ZtcjuIru5oM_8hWyBz1uT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaZ8txKGH8BV7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDF1zPI5QpjYLjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjhbX0NHLh9h-8_Wd6TL9EZv4zcbVx28eyap_TmiuR-d5Obu0EEpFul6JQnHh32wXwDrCzHkpZGNjaZ8GP2mdvk6PA9NZlJ9H32Gu0IlJMj5ymikbFNd_g6X4FO8mwrIPbb0lqJR62tDhjWn82lNKir87kR3dEdc83wrvRDoAMuXs1AJagho_Tja2jJNbeLmoYGc-6nX8JhWyFtpR9okOiOOY2MgFUcQ5Gg5uAjlu_qcQAMifGOyi9OdlD9POnhmj9z_Oc0frzrtdNipVksLjRv4ojpapl90Dq6Dy59iI7veEk7J5Gy55faCPqtEkKHpMBHKV7cRpEzDwnyF-zGESwkV86FWZHAvSbd_ngLRcYOM6y7uk9637zkPSECdeSJRF6uzDRWbb6zvSvB6M_E5403blsSJLRsnC97XMnJvCxdKVZhT9P_J3yNU2G4OW8vGpm61JLZIb9b0U0dE4nvC9JhTTrLa6YsxJksoASpWj002X5sPG0wYFKpOEfr5zKVEdXjnn8asnrhC5BOTKxhCbPQMof4OtNaPWoaARAkuqWrCJfEn7uDm7Jbc3gLtD7ylbkotwgL9tjZK1to39FVJI1QKvSRsvuRscY6EquiRdvDHJq4p5ln9w/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=AUuG6vGTYi&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                        - img "Apple India" [ref=e1844] [cursor=pointer]
+                      - generic [ref=e1846]:
+                        - generic [ref=e1847]:
+                          - link [ref=e1848] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPBOTGf0ffxYf19zAzUe4jkAAAGZx9RwIQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAcBiuF/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0qAmcAV2U-EhPXLJu1PUFLVhpUZ32bQ4dbhEfB8IkGXCQoUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflrz0M6CIN8Jq6ON1QwM3oLMm9vJPKrcB00kiCnGZ1SWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsF8zaq8in8ZtcjuIru5oM_8hWyBz1uT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaZ8txKGH8BV7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDF1zPI5QpjYLjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjhbX0NHLh9h-8_Wd6TL9EZv4zcbVx28eyap_TmiuR-d5Obu0EEpFul6JQnHh32wXwDrCzHkpZGNjaZ8GP2mdvk6PA9NZlJ9H32Gu0IlJMj5ymikbFNd_g6X4FO8mwrIPbb0lqJR62tDhjWn82lNKir87kR3dEdc83wrvRDoAMuXs1AJagho_Tja2jJNbeLmoYGc-6nX8JhWyFtpR9okOiOOY2MgFUcQ5Gg5uAjlu_qcQAMifGOyi9OdlD9POnhmj9z_Oc0frzrtdNipVksLjRv4ojpapl90Dq6Dy59iI7veEk7J5Gy55faCPqtEkKHpMBHKV7cRpEzDwnyF-zGESwkV86FWZHAvSbd_ngLRcYOM6y7uk9637zkPSECdeSJRF6uzDRWbb6zvSvB6M_E5403blsSJLRsnC97XMnJvCxdKVZhT9P_J3yNU2G4OW8vGpm61JLZIb9b0U0dE4nvC9JhTTrLa6YsxJksoASpWj002X5sPG0wYFKpOEfr5zKVEdXjnn8asnrhC5BOTKxhCbPQMof4OtNaPWoaARAkuqWrCJfEn7uDm7Jbc3gLtD7ylbkotwgL9tjZK1to39FVJI1QKvSRsvuRscY6EquiRdvDHJq4p5ln9w/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=AUuG6vGTYi&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                          - link "Apple India" [ref=e1849] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPBOTGf0ffxYf19zAzUe4jkAAAGZx9RwIQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAcBiuF/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0qAmcAV2U-EhPXLJu1PUFLVhpUZ32bQ4dbhEfB8IkGXCQoUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflrz0M6CIN8Jq6ON1QwM3oLMm9vJPKrcB00kiCnGZ1SWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsF8zaq8in8ZtcjuIru5oM_8hWyBz1uT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaZ8txKGH8BV7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDF1zPI5QpjYLjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjhbX0NHLh9h-8_Wd6TL9EZv4zcbVx28eyap_TmiuR-d5Obu0EEpFul6JQnHh32wXwDrCzHkpZGNjaZ8GP2mdvk6PA9NZlJ9H32Gu0IlJMj5ymikbFNd_g6X4FO8mwrIPbb0lqJR62tDhjWn82lNKir87kR3dEdc83wrvRDoAMuXs1AJagho_Tja2jJNbeLmoYGc-6nX8JhWyFtpR9okOiOOY2MgFUcQ5Gg5uAjlu_qcQAMifGOyi9OdlD9POnhmj9z_Oc0frzrtdNipVksLjRv4ojpapl90Dq6Dy59iI7veEk7J5Gy55faCPqtEkKHpMBHKV7cRpEzDwnyF-zGESwkV86FWZHAvSbd_ngLRcYOM6y7uk9637zkPSECdeSJRF6uzDRWbb6zvSvB6M_E5403blsSJLRsnC97XMnJvCxdKVZhT9P_J3yNU2G4OW8vGpm61JLZIb9b0U0dE4nvC9JhTTrLa6YsxJksoASpWj002X5sPG0wYFKpOEfr5zKVEdXjnn8asnrhC5BOTKxhCbPQMof4OtNaPWoaARAkuqWrCJfEn7uDm7Jbc3gLtD7ylbkotwgL9tjZK1to39FVJI1QKvSRsvuRscY6EquiRdvDHJq4p5ln9w/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=AUuG6vGTYi&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                            - img "Apple India" [ref=e1851] [cursor=pointer]
+                        - generic [ref=e1852]:
+                          - link [ref=e1853] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPBOTGf0ffxYf19zAzUe4jkAAAGZx9RwIQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAcBiuF/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0qAmcAV2U-EhPXLJu1PUFLVhpUZ32bQ4dbhEfB8IkGXCQoUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflrz0M6CIN8Jq6ON1QwM3oLMm9vJPKrcB00kiCnGZ1SWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsF8zaq8in8ZtcjuIru5oM_8hWyBz1uT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaZ8txKGH8BV7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDF1zPI5QpjYLjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjhbX0NHLh9h-8_Wd6TL9EZv4zcbVx28eyap_TmiuR-d5Obu0EEpFul6JQnHh32wXwDrCzHkpZGNjaZ8GP2mdvk6PA9NZlJ9H32Gu0IlJMj5ymikbFNd_g6X4FO8mwrIPbb0lqJR62tDhjWn82lNKir87kR3dEdc83wrvRDoAMuXs1AJagho_Tja2jJNbeLmoYGc-6nX8JhWyFtpR9okOiOOY2MgFUcQ5Gg5uAjlu_qcQAMifGOyi9OdlD9POnhmj9z_Oc0frzrtdNipVksLjRv4ojpapl90Dq6Dy59iI7veEk7J5Gy55faCPqtEkKHpMBHKV7cRpEzDwnyF-zGESwkV86FWZHAvSbd_ngLRcYOM6y7uk9637zkPSECdeSJRF6uzDRWbb6zvSvB6M_E5403blsSJLRsnC97XMnJvCxdKVZhT9P_J3yNU2G4OW8vGpm61JLZIb9b0U0dE4nvC9JhTTrLa6YsxJksoASpWj002X5sPG0wYFKpOEfr5zKVEdXjnn8asnrhC5BOTKxhCbPQMof4OtNaPWoaARAkuqWrCJfEn7uDm7Jbc3gLtD7ylbkotwgL9tjZK1to39FVJI1QKvSRsvuRscY6EquiRdvDHJq4p5ln9w/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=AUuG6vGTYi&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                          - link "Built for Apple Intelligence." [ref=e1854] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JPBOTGf0ffxYf19zAzUe4jkAAAGZx9RwIQoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICAcBiuF/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0qAmcAV2U-EhPXLJu1PUFLVhpUZ32bQ4dbhEfB8IkGXCQoUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflrz0M6CIN8Jq6ON1QwM3oLMm9vJPKrcB00kiCnGZ1SWr3JYqfnqDdhxLjmOcuEw1-BPmIaKvWEoDfITdhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHVOQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsF8zaq8in8ZtcjuIru5oM_8hWyBz1uT93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FB8LJSXilXPihxB1HWYEZm1oUCbM6W2alCqHL-XV7ouJs9a55j-aWJxHFOa7X4XP5me0eTB-OJ4WWyQlTlVod6r9xDL4E3Yjcn6N86hf_gwxaZ8txKGH8BV7tyRKD9y6k1dxypJlvnpkR3mBbYuJNzC-TKxXMfJrYGKGR5zeNTIXHZy9e52Kr8bmUhzT2L59T8MqAwB9GJuxF1OPIvRNm3AfIIiI4M_6jdUoYNrjkww9NeF18AMMZmsufcnDF1zPI5QpjYLjn6e98Ren7HL96esFhDhNe_t3RGSFA3nt012kRxwEhF3sS-eB45gDtIxI_SWM8YNNI1W-amUHWly_xXibvyIqC6yjQqgrr_vqVkb8Y65mYIYbh0sp0LVBhKO61hWNuFS1MrXycetud8Ln68Ygn2KS77YGSvMDJh2jx0XqktAEaVMG4Lju3eM16kxhQ8p0O8JSsrE7l2yoCk-O5oelA1OoI7xOLRTxV3a3XgvhWygsVtOxa623jh2YKV5e5PcFnuPOqEkTbj5G4qgoPMxwHh_fMwikoAw-OVn7mpeZnAXrKHL5c3nIyWmQSPUw1pcJwO8g0m8ehm2XFmeaDkJQ5pcQmveskX_8aRdbf-1KMprsSto3Xgztss_eKXO-K36wFrQTkcKQ5_Cxw7q9OKBlAo4kqPlqQ_vObFDyyLrtZMbfGEM_TA4V4cTxirMTzpbu91LHxNmsNGbYFw-QygZSsAZATKa_dTfnM37I8bg4VU-8rTB454xQYzjhbX0NHLh9h-8_Wd6TL9EZv4zcbVx28eyap_TmiuR-d5Obu0EEpFul6JQnHh32wXwDrCzHkpZGNjaZ8GP2mdvk6PA9NZlJ9H32Gu0IlJMj5ymikbFNd_g6X4FO8mwrIPbb0lqJR62tDhjWn82lNKir87kR3dEdc83wrvRDoAMuXs1AJagho_Tja2jJNbeLmoYGc-6nX8JhWyFtpR9okOiOOY2MgFUcQ5Gg5uAjlu_qcQAMifGOyi9OdlD9POnhmj9z_Oc0frzrtdNipVksLjRv4ojpapl90Dq6Dy59iI7veEk7J5Gy55faCPqtEkKHpMBHKV7cRpEzDwnyF-zGESwkV86FWZHAvSbd_ngLRcYOM6y7uk9637zkPSECdeSJRF6uzDRWbb6zvSvB6M_E5403blsSJLRsnC97XMnJvCxdKVZhT9P_J3yNU2G4OW8vGpm61JLZIb9b0U0dE4nvC9JhTTrLa6YsxJksoASpWj002X5sPG0wYFKpOEfr5zKVEdXjnn8asnrhC5BOTKxhCbPQMof4OtNaPWoaARAkuqWrCJfEn7uDm7Jbc3gLtD7ylbkotwgL9tjZK1to39FVJI1QKvSRsvuRscY6EquiRdvDHJq4p5ln9w/https://www.amazon.in/stores/page/9505ACAA-EF13-4AE6-AB5E-F14749A7822E/?_encoding=UTF8&store_ref=SB_A0644887W88ZR2GC4AOU-A09628381TW0RS8UA0HE8&pd_rd_plhdr=t&aaxitk=da99eb377dc5fd5bd4f76e7381db568f&hsa_cr_id=0&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=AUuG6vGTYi&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                            - generic [ref=e1856] [cursor=pointer]:
+                              - generic [ref=e1857] [cursor=pointer]: Built for Apple Intelligence.
+                              - generic [ref=e1858] [cursor=pointer]: Built for Apple Intelligence.
+                - generic [ref=e1860]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JJvcWuvxuebKFi3rJQHlGEkAAAGZx9RwIgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDuawNk/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0XAmcAAhlzPn_XOZeuCEYyQkxqT3KsIbdHhEfB8IkGXCQRUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpHlCqWFNfRq7_NLBzJo_p4l9ep7Grdy7FFGCnWZ1SWr3JYqfnqDdhxLjmOcuEwHthLYB-isWE4Af7rFhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHROQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFrlKGToWwns8iXNr2Em8ClgX60hlf093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwbZZ8-5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8et2NNwr2T7x9MvJrRmOEVa7PIWkpCraXc4WyxbHEaQ3AxKJAUNcuLS42GLW1VVChLvlPpVpRIKW9tsvtntYqZtb-kGg5AudkvlshYnw4esrUDVvYFpQDnrPppYmx8iD76HT8tusGszZJZ_t3K1a8KH3-1k2GXSwGuVz6EvSC2el8p6dMwD6j2sFMIEe6MloaRlOC1WyhvyIQIZXVRuoTr4jqWXzoFZBdQZowq0Ay7LFdnYuX_xubqXGNM8Dcc9JUEMXQwuwYoj2S4o88E6gNQzCm60b6iugLcVwDzL_q3YYL5HV1fdlnZLl-sto3z1u3Ak2Fgsm2KH-7ZYdKMRvddUu5Sxj6RygZB4CbbJvKtDOILGQv46kC6MLEg2RaZy58zLEoT-kJHh_cLDKL0y0wDXTij-O4pQqdCSnXSEDNyw3reO4P6KQSnIwl0G8eh2HkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8RRVudhylpyotWTS_ELn8ZMvdKmPc0dPO1Iv0hu53dfSQ58_ievvWD_vx_d5eZvTRZpmOb7IUkHgW0whl5tAOtioN7AxCZy3P2iuX09OotboZe5H6dHu8li5oiliXkkotFCMJQW5tw7Wg3FubbwWHuffaWCimIi6u1R5S-zukS9N4cT8Kk9vBXkVovANEbEqhspvLdGyfJGZGWpLxzc-6gZu9iMjFNvSNNu-iMC5aQk38MQ5DemfoOidzhQi0FkMi3ji9OZlX6POnhnShv5-EvSLzFj9cno0YJNSRv9pDeeoU97QC2FhF-hIHsTkE_G-qPyrqBd46tenyDv5pYclbeZKcHMCCLFsXJagQfK42tZoyW5bdUSYmuikPsxHs-sVf_AOu6oohTRBpVMRpBMEdIw0IcuvVvJeQHkdoUdB9QPqhuhzB5QtWa5DQdaEZgCo2ifGuKEyPjLmVsA4K61M7eLqckh0IdB-CuGMV8THLWc6xzipMuoxn4EiEqhihsKWpydxC5OQK1umXHOLmJ7zwphUfAQax5fo1hAqfUDt3JB69nLWoTRy4enJCAS5jkpJ0ezdqWEdgXvt-Twtt_vhktz_bQbg5Rhq_MFPdoFm5du-S8IzAJlxAIrJxksDU/https://www.amazon.in/stores/page/5DC790F0-F630-47C6-ADA5-9F8A26E40DB4/?_encoding=UTF8&store_ref=SB_A058022320PE0ILFBMM2J-A07235771O34QFLSRAOWT&pd_rd_plhdr=t&aaxitk=e20eb2560164970178c22e7ec4ad2443&hsa_cr_id=0&lp_asins=B0D78X5CMJ%2CB0D78X544X%2CB0D78Y577J&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=arjzArBDPA&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                      - link "Xiaomi Phones" [ref=e1861] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JJvcWuvxuebKFi3rJQHlGEkAAAGZx9RwIgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDuawNk/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0XAmcAAhlzPn_XOZeuCEYyQkxqT3KsIbdHhEfB8IkGXCQRUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpHlCqWFNfRq7_NLBzJo_p4l9ep7Grdy7FFGCnWZ1SWr3JYqfnqDdhxLjmOcuEwHthLYB-isWE4Af7rFhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHROQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFrlKGToWwns8iXNr2Em8ClgX60hlf093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwbZZ8-5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8et2NNwr2T7x9MvJrRmOEVa7PIWkpCraXc4WyxbHEaQ3AxKJAUNcuLS42GLW1VVChLvlPpVpRIKW9tsvtntYqZtb-kGg5AudkvlshYnw4esrUDVvYFpQDnrPppYmx8iD76HT8tusGszZJZ_t3K1a8KH3-1k2GXSwGuVz6EvSC2el8p6dMwD6j2sFMIEe6MloaRlOC1WyhvyIQIZXVRuoTr4jqWXzoFZBdQZowq0Ay7LFdnYuX_xubqXGNM8Dcc9JUEMXQwuwYoj2S4o88E6gNQzCm60b6iugLcVwDzL_q3YYL5HV1fdlnZLl-sto3z1u3Ak2Fgsm2KH-7ZYdKMRvddUu5Sxj6RygZB4CbbJvKtDOILGQv46kC6MLEg2RaZy58zLEoT-kJHh_cLDKL0y0wDXTij-O4pQqdCSnXSEDNyw3reO4P6KQSnIwl0G8eh2HkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8RRVudhylpyotWTS_ELn8ZMvdKmPc0dPO1Iv0hu53dfSQ58_ievvWD_vx_d5eZvTRZpmOb7IUkHgW0whl5tAOtioN7AxCZy3P2iuX09OotboZe5H6dHu8li5oiliXkkotFCMJQW5tw7Wg3FubbwWHuffaWCimIi6u1R5S-zukS9N4cT8Kk9vBXkVovANEbEqhspvLdGyfJGZGWpLxzc-6gZu9iMjFNvSNNu-iMC5aQk38MQ5DemfoOidzhQi0FkMi3ji9OZlX6POnhnShv5-EvSLzFj9cno0YJNSRv9pDeeoU97QC2FhF-hIHsTkE_G-qPyrqBd46tenyDv5pYclbeZKcHMCCLFsXJagQfK42tZoyW5bdUSYmuikPsxHs-sVf_AOu6oohTRBpVMRpBMEdIw0IcuvVvJeQHkdoUdB9QPqhuhzB5QtWa5DQdaEZgCo2ifGuKEyPjLmVsA4K61M7eLqckh0IdB-CuGMV8THLWc6xzipMuoxn4EiEqhihsKWpydxC5OQK1umXHOLmJ7zwphUfAQax5fo1hAqfUDt3JB69nLWoTRy4enJCAS5jkpJ0ezdqWEdgXvt-Twtt_vhktz_bQbg5Rhq_MFPdoFm5du-S8IzAJlxAIrJxksDU/https://www.amazon.in/stores/page/5DC790F0-F630-47C6-ADA5-9F8A26E40DB4/?_encoding=UTF8&store_ref=SB_A058022320PE0ILFBMM2J-A07235771O34QFLSRAOWT&pd_rd_plhdr=t&aaxitk=e20eb2560164970178c22e7ec4ad2443&hsa_cr_id=0&lp_asins=B0D78X5CMJ%2CB0D78X544X%2CB0D78Y577J&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=arjzArBDPA&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                        - img "Xiaomi Phones" [ref=e1862] [cursor=pointer]
+                      - generic [ref=e1864]:
+                        - generic [ref=e1865]:
+                          - link [ref=e1866] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JJvcWuvxuebKFi3rJQHlGEkAAAGZx9RwIgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDuawNk/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0XAmcAAhlzPn_XOZeuCEYyQkxqT3KsIbdHhEfB8IkGXCQRUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpHlCqWFNfRq7_NLBzJo_p4l9ep7Grdy7FFGCnWZ1SWr3JYqfnqDdhxLjmOcuEwHthLYB-isWE4Af7rFhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHROQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFrlKGToWwns8iXNr2Em8ClgX60hlf093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwbZZ8-5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8et2NNwr2T7x9MvJrRmOEVa7PIWkpCraXc4WyxbHEaQ3AxKJAUNcuLS42GLW1VVChLvlPpVpRIKW9tsvtntYqZtb-kGg5AudkvlshYnw4esrUDVvYFpQDnrPppYmx8iD76HT8tusGszZJZ_t3K1a8KH3-1k2GXSwGuVz6EvSC2el8p6dMwD6j2sFMIEe6MloaRlOC1WyhvyIQIZXVRuoTr4jqWXzoFZBdQZowq0Ay7LFdnYuX_xubqXGNM8Dcc9JUEMXQwuwYoj2S4o88E6gNQzCm60b6iugLcVwDzL_q3YYL5HV1fdlnZLl-sto3z1u3Ak2Fgsm2KH-7ZYdKMRvddUu5Sxj6RygZB4CbbJvKtDOILGQv46kC6MLEg2RaZy58zLEoT-kJHh_cLDKL0y0wDXTij-O4pQqdCSnXSEDNyw3reO4P6KQSnIwl0G8eh2HkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8RRVudhylpyotWTS_ELn8ZMvdKmPc0dPO1Iv0hu53dfSQ58_ievvWD_vx_d5eZvTRZpmOb7IUkHgW0whl5tAOtioN7AxCZy3P2iuX09OotboZe5H6dHu8li5oiliXkkotFCMJQW5tw7Wg3FubbwWHuffaWCimIi6u1R5S-zukS9N4cT8Kk9vBXkVovANEbEqhspvLdGyfJGZGWpLxzc-6gZu9iMjFNvSNNu-iMC5aQk38MQ5DemfoOidzhQi0FkMi3ji9OZlX6POnhnShv5-EvSLzFj9cno0YJNSRv9pDeeoU97QC2FhF-hIHsTkE_G-qPyrqBd46tenyDv5pYclbeZKcHMCCLFsXJagQfK42tZoyW5bdUSYmuikPsxHs-sVf_AOu6oohTRBpVMRpBMEdIw0IcuvVvJeQHkdoUdB9QPqhuhzB5QtWa5DQdaEZgCo2ifGuKEyPjLmVsA4K61M7eLqckh0IdB-CuGMV8THLWc6xzipMuoxn4EiEqhihsKWpydxC5OQK1umXHOLmJ7zwphUfAQax5fo1hAqfUDt3JB69nLWoTRy4enJCAS5jkpJ0ezdqWEdgXvt-Twtt_vhktz_bQbg5Rhq_MFPdoFm5du-S8IzAJlxAIrJxksDU/https://www.amazon.in/stores/page/5DC790F0-F630-47C6-ADA5-9F8A26E40DB4/?_encoding=UTF8&store_ref=SB_A058022320PE0ILFBMM2J-A07235771O34QFLSRAOWT&pd_rd_plhdr=t&aaxitk=e20eb2560164970178c22e7ec4ad2443&hsa_cr_id=0&lp_asins=B0D78X5CMJ%2CB0D78X544X%2CB0D78Y577J&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=arjzArBDPA&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                          - link "Xiaomi Phones" [ref=e1867] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JJvcWuvxuebKFi3rJQHlGEkAAAGZx9RwIgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDuawNk/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0XAmcAAhlzPn_XOZeuCEYyQkxqT3KsIbdHhEfB8IkGXCQRUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpHlCqWFNfRq7_NLBzJo_p4l9ep7Grdy7FFGCnWZ1SWr3JYqfnqDdhxLjmOcuEwHthLYB-isWE4Af7rFhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHROQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFrlKGToWwns8iXNr2Em8ClgX60hlf093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwbZZ8-5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8et2NNwr2T7x9MvJrRmOEVa7PIWkpCraXc4WyxbHEaQ3AxKJAUNcuLS42GLW1VVChLvlPpVpRIKW9tsvtntYqZtb-kGg5AudkvlshYnw4esrUDVvYFpQDnrPppYmx8iD76HT8tusGszZJZ_t3K1a8KH3-1k2GXSwGuVz6EvSC2el8p6dMwD6j2sFMIEe6MloaRlOC1WyhvyIQIZXVRuoTr4jqWXzoFZBdQZowq0Ay7LFdnYuX_xubqXGNM8Dcc9JUEMXQwuwYoj2S4o88E6gNQzCm60b6iugLcVwDzL_q3YYL5HV1fdlnZLl-sto3z1u3Ak2Fgsm2KH-7ZYdKMRvddUu5Sxj6RygZB4CbbJvKtDOILGQv46kC6MLEg2RaZy58zLEoT-kJHh_cLDKL0y0wDXTij-O4pQqdCSnXSEDNyw3reO4P6KQSnIwl0G8eh2HkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8RRVudhylpyotWTS_ELn8ZMvdKmPc0dPO1Iv0hu53dfSQ58_ievvWD_vx_d5eZvTRZpmOb7IUkHgW0whl5tAOtioN7AxCZy3P2iuX09OotboZe5H6dHu8li5oiliXkkotFCMJQW5tw7Wg3FubbwWHuffaWCimIi6u1R5S-zukS9N4cT8Kk9vBXkVovANEbEqhspvLdGyfJGZGWpLxzc-6gZu9iMjFNvSNNu-iMC5aQk38MQ5DemfoOidzhQi0FkMi3ji9OZlX6POnhnShv5-EvSLzFj9cno0YJNSRv9pDeeoU97QC2FhF-hIHsTkE_G-qPyrqBd46tenyDv5pYclbeZKcHMCCLFsXJagQfK42tZoyW5bdUSYmuikPsxHs-sVf_AOu6oohTRBpVMRpBMEdIw0IcuvVvJeQHkdoUdB9QPqhuhzB5QtWa5DQdaEZgCo2ifGuKEyPjLmVsA4K61M7eLqckh0IdB-CuGMV8THLWc6xzipMuoxn4EiEqhihsKWpydxC5OQK1umXHOLmJ7zwphUfAQax5fo1hAqfUDt3JB69nLWoTRy4enJCAS5jkpJ0ezdqWEdgXvt-Twtt_vhktz_bQbg5Rhq_MFPdoFm5du-S8IzAJlxAIrJxksDU/https://www.amazon.in/stores/page/5DC790F0-F630-47C6-ADA5-9F8A26E40DB4/?_encoding=UTF8&store_ref=SB_A058022320PE0ILFBMM2J-A07235771O34QFLSRAOWT&pd_rd_plhdr=t&aaxitk=e20eb2560164970178c22e7ec4ad2443&hsa_cr_id=0&lp_asins=B0D78X5CMJ%2CB0D78X544X%2CB0D78Y577J&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=arjzArBDPA&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                            - img "Xiaomi Phones" [ref=e1869] [cursor=pointer]
+                        - generic [ref=e1870]:
+                          - link [ref=e1871] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JJvcWuvxuebKFi3rJQHlGEkAAAGZx9RwIgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDuawNk/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0XAmcAAhlzPn_XOZeuCEYyQkxqT3KsIbdHhEfB8IkGXCQRUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpHlCqWFNfRq7_NLBzJo_p4l9ep7Grdy7FFGCnWZ1SWr3JYqfnqDdhxLjmOcuEwHthLYB-isWE4Af7rFhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHROQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFrlKGToWwns8iXNr2Em8ClgX60hlf093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwbZZ8-5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8et2NNwr2T7x9MvJrRmOEVa7PIWkpCraXc4WyxbHEaQ3AxKJAUNcuLS42GLW1VVChLvlPpVpRIKW9tsvtntYqZtb-kGg5AudkvlshYnw4esrUDVvYFpQDnrPppYmx8iD76HT8tusGszZJZ_t3K1a8KH3-1k2GXSwGuVz6EvSC2el8p6dMwD6j2sFMIEe6MloaRlOC1WyhvyIQIZXVRuoTr4jqWXzoFZBdQZowq0Ay7LFdnYuX_xubqXGNM8Dcc9JUEMXQwuwYoj2S4o88E6gNQzCm60b6iugLcVwDzL_q3YYL5HV1fdlnZLl-sto3z1u3Ak2Fgsm2KH-7ZYdKMRvddUu5Sxj6RygZB4CbbJvKtDOILGQv46kC6MLEg2RaZy58zLEoT-kJHh_cLDKL0y0wDXTij-O4pQqdCSnXSEDNyw3reO4P6KQSnIwl0G8eh2HkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8RRVudhylpyotWTS_ELn8ZMvdKmPc0dPO1Iv0hu53dfSQ58_ievvWD_vx_d5eZvTRZpmOb7IUkHgW0whl5tAOtioN7AxCZy3P2iuX09OotboZe5H6dHu8li5oiliXkkotFCMJQW5tw7Wg3FubbwWHuffaWCimIi6u1R5S-zukS9N4cT8Kk9vBXkVovANEbEqhspvLdGyfJGZGWpLxzc-6gZu9iMjFNvSNNu-iMC5aQk38MQ5DemfoOidzhQi0FkMi3ji9OZlX6POnhnShv5-EvSLzFj9cno0YJNSRv9pDeeoU97QC2FhF-hIHsTkE_G-qPyrqBd46tenyDv5pYclbeZKcHMCCLFsXJagQfK42tZoyW5bdUSYmuikPsxHs-sVf_AOu6oohTRBpVMRpBMEdIw0IcuvVvJeQHkdoUdB9QPqhuhzB5QtWa5DQdaEZgCo2ifGuKEyPjLmVsA4K61M7eLqckh0IdB-CuGMV8THLWc6xzipMuoxn4EiEqhihsKWpydxC5OQK1umXHOLmJ7zwphUfAQax5fo1hAqfUDt3JB69nLWoTRy4enJCAS5jkpJ0ezdqWEdgXvt-Twtt_vhktz_bQbg5Rhq_MFPdoFm5du-S8IzAJlxAIrJxksDU/https://www.amazon.in/stores/page/5DC790F0-F630-47C6-ADA5-9F8A26E40DB4/?_encoding=UTF8&store_ref=SB_A058022320PE0ILFBMM2J-A07235771O34QFLSRAOWT&pd_rd_plhdr=t&aaxitk=e20eb2560164970178c22e7ec4ad2443&hsa_cr_id=0&lp_asins=B0D78X5CMJ%2CB0D78X544X%2CB0D78Y577J&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=arjzArBDPA&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                          - link "Redmi 13 Prime Edition - 5G 108MP Quad Camera" [ref=e1872] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JJvcWuvxuebKFi3rJQHlGEkAAAGZx9RwIgoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICDuawNk/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0XAmcAAhlzPn_XOZeuCEYyQkxqT3KsIbdHhEfB8IkGXCQRUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpHlCqWFNfRq7_NLBzJo_p4l9ep7Grdy7FFGCnWZ1SWr3JYqfnqDdhxLjmOcuEwHthLYB-isWE4Af7rFhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHROQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFrlKGToWwns8iXNr2Em8ClgX60hlf093A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwbZZ8-5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8et2NNwr2T7x9MvJrRmOEVa7PIWkpCraXc4WyxbHEaQ3AxKJAUNcuLS42GLW1VVChLvlPpVpRIKW9tsvtntYqZtb-kGg5AudkvlshYnw4esrUDVvYFpQDnrPppYmx8iD76HT8tusGszZJZ_t3K1a8KH3-1k2GXSwGuVz6EvSC2el8p6dMwD6j2sFMIEe6MloaRlOC1WyhvyIQIZXVRuoTr4jqWXzoFZBdQZowq0Ay7LFdnYuX_xubqXGNM8Dcc9JUEMXQwuwYoj2S4o88E6gNQzCm60b6iugLcVwDzL_q3YYL5HV1fdlnZLl-sto3z1u3Ak2Fgsm2KH-7ZYdKMRvddUu5Sxj6RygZB4CbbJvKtDOILGQv46kC6MLEg2RaZy58zLEoT-kJHh_cLDKL0y0wDXTij-O4pQqdCSnXSEDNyw3reO4P6KQSnIwl0G8eh2HkO1uRG3gm7okpw-6HsG78eRdbf-13N7bZRt42JRDit-PZLUuxHVWJKPUeu8Kq58bL5f69XaRjAtBTq_9CX8PzGFzn45flF__pHEcrSTBK5Mv9wrMI0p3E92zrxfO4fVyxKgqOkj9Ji3ZEQraCVCzPPUfC4r8RRVudhylpyotWTS_ELn8ZMvdKmPc0dPO1Iv0hu53dfSQ58_ievvWD_vx_d5eZvTRZpmOb7IUkHgW0whl5tAOtioN7AxCZy3P2iuX09OotboZe5H6dHu8li5oiliXkkotFCMJQW5tw7Wg3FubbwWHuffaWCimIi6u1R5S-zukS9N4cT8Kk9vBXkVovANEbEqhspvLdGyfJGZGWpLxzc-6gZu9iMjFNvSNNu-iMC5aQk38MQ5DemfoOidzhQi0FkMi3ji9OZlX6POnhnShv5-EvSLzFj9cno0YJNSRv9pDeeoU97QC2FhF-hIHsTkE_G-qPyrqBd46tenyDv5pYclbeZKcHMCCLFsXJagQfK42tZoyW5bdUSYmuikPsxHs-sVf_AOu6oohTRBpVMRpBMEdIw0IcuvVvJeQHkdoUdB9QPqhuhzB5QtWa5DQdaEZgCo2ifGuKEyPjLmVsA4K61M7eLqckh0IdB-CuGMV8THLWc6xzipMuoxn4EiEqhihsKWpydxC5OQK1umXHOLmJ7zwphUfAQax5fo1hAqfUDt3JB69nLWoTRy4enJCAS5jkpJ0ezdqWEdgXvt-Twtt_vhktz_bQbg5Rhq_MFPdoFm5du-S8IzAJlxAIrJxksDU/https://www.amazon.in/stores/page/5DC790F0-F630-47C6-ADA5-9F8A26E40DB4/?_encoding=UTF8&store_ref=SB_A058022320PE0ILFBMM2J-A07235771O34QFLSRAOWT&pd_rd_plhdr=t&aaxitk=e20eb2560164970178c22e7ec4ad2443&hsa_cr_id=0&lp_asins=B0D78X5CMJ%2CB0D78X544X%2CB0D78Y577J&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=arjzArBDPA&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                            - generic [ref=e1874] [cursor=pointer]:
+                              - generic [ref=e1875] [cursor=pointer]: Redmi 13 Prime Edition - 5G 108MP Quad Camera
+                              - generic [ref=e1876] [cursor=pointer]: Redmi 13 Prime Edition - 5G 108MP Quad Camera
+                - generic [ref=e1878]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JMObsbB9ciDEIdqJc1Bex-0AAAGZx9RwIwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBi_GLC/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0oAmcAGBV-JzqxT9vSNngNPEZ1WWaPQ6YjhEfB8IkGXCQXUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpfLMKC5KeNW8NFyfAUMgak834VyHZ5ix0kgARKZ1SWr3JYqfnqDdhxLjmOcuEw9_xD2Oe6sWFoCfarzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHfuQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFylLWCinwSisqYFNixjO77hn2w80Lk93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwTZZ8E5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8WJGOJzS5T5JXMvNVYGKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5ubGFOhCPlMm2AZI7acptrDns8RdMLIkAxWRuFMm1EnYlY3eMnlWl7zDYgGjtCgnby99CyexkrE05AbhBNRRsEoEXuFEGHt612kGy8990DtO_zHzOlOtIxP_iek8KJdIG_NKWsIVh20yk7lhy1zJavXRrMboOe2bn_8dpNTZJ8ngkh3-bFvhKO-9w2YpmmwC8HYatFUb8XQ--g9ohX9qbYJNbo2QhWj_Gjp1NAueUMsuJ3w3PcH-k9lCt5kAeBUsoI3iW7MPG-6jPyzP1azIJJKAxTxUE_0dgXcWiEjC46wN5yUox62PE9w1bc5ndLUkFhdbSh97a0qKLAgFQmgPCOh4SUjOHz-sryCnwX5RxTAZ36SxRuUfeg27LIRnIAn028ko2vyIEuAMUp1_b81n9jZtEXCdgcQQfNObqH3VYAOABj9mJf7N3KqGXSJdI4Jup2Y5P-hx7aGU7BlNI8kof81bdzGMky086viTtPpGFIDWBJQ3c_x1LAY_J7DqHzW_eGwdGbYExmZuzcMnnZ2TKa4QCjyR1-RyOQJVlqOsnls4rIPTXHQZ3wWBK5D_MkdZ9-yKPsgpI7lZlso5feapM7m9uR_TZOEgzRz4GCl5IoyHgHqwCBtqBbHkZtBaQybyV2JjM3k5Lk-a4lU4VXTHtd5l40f_C2-kYRFKsFNIIFJ2E4sEOnf2GLsX_GdHjLdj5WcBr-1tekX2aQWXPuKq8gjgRkUa8lYIpE1gfLJCGflCqvJiYZ4K_iwZZ1xaDlpuSBru-zXG5uNgHR7RZGk4uMzztz3WQ9ZvOqW0ClNUw3AJ_agtixJ4ec7R6bom6wjpUlqbBlFyJXpdZkc6gCcTi18hMLfEiomGuWIl5GrdPy-IWTZv_JACFyAeL0HHQH9PvvSZwA1Kt2tb8eOl1efBtGv1kDsxIXRNPKIH66AOz7vxEwvIQvPjO_tqWWE038NncgU891MNB9TOahuhjB-R9bKojcLch5nDdXkOiXXUDD5N3A3Hong2NLEKrlQwk9mW_KqEsB8TCncb-4xh5lvrEymU2FqxDwzI3tyYQrhPgXt_C_MS9r3_RgDoEfAGIdKBpAPEKGoJP3uAPVBIDEgSzYgp6idNpzU5KnepKSGEdCvqI7ul-BfsRcJxOnwHFFqhaQeIsjKEVyfsQc-1svzyt-n_bLGadu02pw/https://www.amazon.in/stores/page/FD029D7B-F532-4EFF-8274-3957BD88D468/?_encoding=UTF8&store_ref=SB_A07366571CFBJD8JJKDPY-A0042172738T79GDQDCP&pd_rd_plhdr=t&aaxitk=f368f43437712000bf707a265ccd5c4f&hsa_cr_id=0&lp_asins=B0BR3M8XHK%2CB0D1XLNWP2&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=tB1JXLwK5b&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                      - link "UGREEN" [ref=e1879] [cursor=pointer]:
+                        - /url: https://aax-eu-zaz.amazon.in/x/c/JMObsbB9ciDEIdqJc1Bex-0AAAGZx9RwIwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBi_GLC/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0oAmcAGBV-JzqxT9vSNngNPEZ1WWaPQ6YjhEfB8IkGXCQXUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpfLMKC5KeNW8NFyfAUMgak834VyHZ5ix0kgARKZ1SWr3JYqfnqDdhxLjmOcuEw9_xD2Oe6sWFoCfarzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHfuQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFylLWCinwSisqYFNixjO77hn2w80Lk93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwTZZ8E5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8WJGOJzS5T5JXMvNVYGKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5ubGFOhCPlMm2AZI7acptrDns8RdMLIkAxWRuFMm1EnYlY3eMnlWl7zDYgGjtCgnby99CyexkrE05AbhBNRRsEoEXuFEGHt612kGy8990DtO_zHzOlOtIxP_iek8KJdIG_NKWsIVh20yk7lhy1zJavXRrMboOe2bn_8dpNTZJ8ngkh3-bFvhKO-9w2YpmmwC8HYatFUb8XQ--g9ohX9qbYJNbo2QhWj_Gjp1NAueUMsuJ3w3PcH-k9lCt5kAeBUsoI3iW7MPG-6jPyzP1azIJJKAxTxUE_0dgXcWiEjC46wN5yUox62PE9w1bc5ndLUkFhdbSh97a0qKLAgFQmgPCOh4SUjOHz-sryCnwX5RxTAZ36SxRuUfeg27LIRnIAn028ko2vyIEuAMUp1_b81n9jZtEXCdgcQQfNObqH3VYAOABj9mJf7N3KqGXSJdI4Jup2Y5P-hx7aGU7BlNI8kof81bdzGMky086viTtPpGFIDWBJQ3c_x1LAY_J7DqHzW_eGwdGbYExmZuzcMnnZ2TKa4QCjyR1-RyOQJVlqOsnls4rIPTXHQZ3wWBK5D_MkdZ9-yKPsgpI7lZlso5feapM7m9uR_TZOEgzRz4GCl5IoyHgHqwCBtqBbHkZtBaQybyV2JjM3k5Lk-a4lU4VXTHtd5l40f_C2-kYRFKsFNIIFJ2E4sEOnf2GLsX_GdHjLdj5WcBr-1tekX2aQWXPuKq8gjgRkUa8lYIpE1gfLJCGflCqvJiYZ4K_iwZZ1xaDlpuSBru-zXG5uNgHR7RZGk4uMzztz3WQ9ZvOqW0ClNUw3AJ_agtixJ4ec7R6bom6wjpUlqbBlFyJXpdZkc6gCcTi18hMLfEiomGuWIl5GrdPy-IWTZv_JACFyAeL0HHQH9PvvSZwA1Kt2tb8eOl1efBtGv1kDsxIXRNPKIH66AOz7vxEwvIQvPjO_tqWWE038NncgU891MNB9TOahuhjB-R9bKojcLch5nDdXkOiXXUDD5N3A3Hong2NLEKrlQwk9mW_KqEsB8TCncb-4xh5lvrEymU2FqxDwzI3tyYQrhPgXt_C_MS9r3_RgDoEfAGIdKBpAPEKGoJP3uAPVBIDEgSzYgp6idNpzU5KnepKSGEdCvqI7ul-BfsRcJxOnwHFFqhaQeIsjKEVyfsQc-1svzyt-n_bLGadu02pw/https://www.amazon.in/stores/page/FD029D7B-F532-4EFF-8274-3957BD88D468/?_encoding=UTF8&store_ref=SB_A07366571CFBJD8JJKDPY-A0042172738T79GDQDCP&pd_rd_plhdr=t&aaxitk=f368f43437712000bf707a265ccd5c4f&hsa_cr_id=0&lp_asins=B0BR3M8XHK%2CB0D1XLNWP2&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=tB1JXLwK5b&ref_=sbx_be_s_3psl_mbd_mb2_ls&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                        - img "UGREEN" [ref=e1880] [cursor=pointer]
+                      - generic [ref=e1882]:
+                        - generic [ref=e1883]:
+                          - link [ref=e1884] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JMObsbB9ciDEIdqJc1Bex-0AAAGZx9RwIwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBi_GLC/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0oAmcAGBV-JzqxT9vSNngNPEZ1WWaPQ6YjhEfB8IkGXCQXUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpfLMKC5KeNW8NFyfAUMgak834VyHZ5ix0kgARKZ1SWr3JYqfnqDdhxLjmOcuEw9_xD2Oe6sWFoCfarzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHfuQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFylLWCinwSisqYFNixjO77hn2w80Lk93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwTZZ8E5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8WJGOJzS5T5JXMvNVYGKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5ubGFOhCPlMm2AZI7acptrDns8RdMLIkAxWRuFMm1EnYlY3eMnlWl7zDYgGjtCgnby99CyexkrE05AbhBNRRsEoEXuFEGHt612kGy8990DtO_zHzOlOtIxP_iek8KJdIG_NKWsIVh20yk7lhy1zJavXRrMboOe2bn_8dpNTZJ8ngkh3-bFvhKO-9w2YpmmwC8HYatFUb8XQ--g9ohX9qbYJNbo2QhWj_Gjp1NAueUMsuJ3w3PcH-k9lCt5kAeBUsoI3iW7MPG-6jPyzP1azIJJKAxTxUE_0dgXcWiEjC46wN5yUox62PE9w1bc5ndLUkFhdbSh97a0qKLAgFQmgPCOh4SUjOHz-sryCnwX5RxTAZ36SxRuUfeg27LIRnIAn028ko2vyIEuAMUp1_b81n9jZtEXCdgcQQfNObqH3VYAOABj9mJf7N3KqGXSJdI4Jup2Y5P-hx7aGU7BlNI8kof81bdzGMky086viTtPpGFIDWBJQ3c_x1LAY_J7DqHzW_eGwdGbYExmZuzcMnnZ2TKa4QCjyR1-RyOQJVlqOsnls4rIPTXHQZ3wWBK5D_MkdZ9-yKPsgpI7lZlso5feapM7m9uR_TZOEgzRz4GCl5IoyHgHqwCBtqBbHkZtBaQybyV2JjM3k5Lk-a4lU4VXTHtd5l40f_C2-kYRFKsFNIIFJ2E4sEOnf2GLsX_GdHjLdj5WcBr-1tekX2aQWXPuKq8gjgRkUa8lYIpE1gfLJCGflCqvJiYZ4K_iwZZ1xaDlpuSBru-zXG5uNgHR7RZGk4uMzztz3WQ9ZvOqW0ClNUw3AJ_agtixJ4ec7R6bom6wjpUlqbBlFyJXpdZkc6gCcTi18hMLfEiomGuWIl5GrdPy-IWTZv_JACFyAeL0HHQH9PvvSZwA1Kt2tb8eOl1efBtGv1kDsxIXRNPKIH66AOz7vxEwvIQvPjO_tqWWE038NncgU891MNB9TOahuhjB-R9bKojcLch5nDdXkOiXXUDD5N3A3Hong2NLEKrlQwk9mW_KqEsB8TCncb-4xh5lvrEymU2FqxDwzI3tyYQrhPgXt_C_MS9r3_RgDoEfAGIdKBpAPEKGoJP3uAPVBIDEgSzYgp6idNpzU5KnepKSGEdCvqI7ul-BfsRcJxOnwHFFqhaQeIsjKEVyfsQc-1svzyt-n_bLGadu02pw/https://www.amazon.in/stores/page/FD029D7B-F532-4EFF-8274-3957BD88D468/?_encoding=UTF8&store_ref=SB_A07366571CFBJD8JJKDPY-A0042172738T79GDQDCP&pd_rd_plhdr=t&aaxitk=f368f43437712000bf707a265ccd5c4f&hsa_cr_id=0&lp_asins=B0BR3M8XHK%2CB0D1XLNWP2&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=tB1JXLwK5b&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                          - link "UGREEN" [ref=e1885] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JMObsbB9ciDEIdqJc1Bex-0AAAGZx9RwIwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBi_GLC/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0oAmcAGBV-JzqxT9vSNngNPEZ1WWaPQ6YjhEfB8IkGXCQXUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpfLMKC5KeNW8NFyfAUMgak834VyHZ5ix0kgARKZ1SWr3JYqfnqDdhxLjmOcuEw9_xD2Oe6sWFoCfarzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHfuQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFylLWCinwSisqYFNixjO77hn2w80Lk93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwTZZ8E5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8WJGOJzS5T5JXMvNVYGKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5ubGFOhCPlMm2AZI7acptrDns8RdMLIkAxWRuFMm1EnYlY3eMnlWl7zDYgGjtCgnby99CyexkrE05AbhBNRRsEoEXuFEGHt612kGy8990DtO_zHzOlOtIxP_iek8KJdIG_NKWsIVh20yk7lhy1zJavXRrMboOe2bn_8dpNTZJ8ngkh3-bFvhKO-9w2YpmmwC8HYatFUb8XQ--g9ohX9qbYJNbo2QhWj_Gjp1NAueUMsuJ3w3PcH-k9lCt5kAeBUsoI3iW7MPG-6jPyzP1azIJJKAxTxUE_0dgXcWiEjC46wN5yUox62PE9w1bc5ndLUkFhdbSh97a0qKLAgFQmgPCOh4SUjOHz-sryCnwX5RxTAZ36SxRuUfeg27LIRnIAn028ko2vyIEuAMUp1_b81n9jZtEXCdgcQQfNObqH3VYAOABj9mJf7N3KqGXSJdI4Jup2Y5P-hx7aGU7BlNI8kof81bdzGMky086viTtPpGFIDWBJQ3c_x1LAY_J7DqHzW_eGwdGbYExmZuzcMnnZ2TKa4QCjyR1-RyOQJVlqOsnls4rIPTXHQZ3wWBK5D_MkdZ9-yKPsgpI7lZlso5feapM7m9uR_TZOEgzRz4GCl5IoyHgHqwCBtqBbHkZtBaQybyV2JjM3k5Lk-a4lU4VXTHtd5l40f_C2-kYRFKsFNIIFJ2E4sEOnf2GLsX_GdHjLdj5WcBr-1tekX2aQWXPuKq8gjgRkUa8lYIpE1gfLJCGflCqvJiYZ4K_iwZZ1xaDlpuSBru-zXG5uNgHR7RZGk4uMzztz3WQ9ZvOqW0ClNUw3AJ_agtixJ4ec7R6bom6wjpUlqbBlFyJXpdZkc6gCcTi18hMLfEiomGuWIl5GrdPy-IWTZv_JACFyAeL0HHQH9PvvSZwA1Kt2tb8eOl1efBtGv1kDsxIXRNPKIH66AOz7vxEwvIQvPjO_tqWWE038NncgU891MNB9TOahuhjB-R9bKojcLch5nDdXkOiXXUDD5N3A3Hong2NLEKrlQwk9mW_KqEsB8TCncb-4xh5lvrEymU2FqxDwzI3tyYQrhPgXt_C_MS9r3_RgDoEfAGIdKBpAPEKGoJP3uAPVBIDEgSzYgp6idNpzU5KnepKSGEdCvqI7ul-BfsRcJxOnwHFFqhaQeIsjKEVyfsQc-1svzyt-n_bLGadu02pw/https://www.amazon.in/stores/page/FD029D7B-F532-4EFF-8274-3957BD88D468/?_encoding=UTF8&store_ref=SB_A07366571CFBJD8JJKDPY-A0042172738T79GDQDCP&pd_rd_plhdr=t&aaxitk=f368f43437712000bf707a265ccd5c4f&hsa_cr_id=0&lp_asins=B0BR3M8XHK%2CB0D1XLNWP2&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=tB1JXLwK5b&ref_=sbx_be_s_3psl_mbd_mb2_logo&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                            - img "UGREEN" [ref=e1887] [cursor=pointer]
+                        - generic [ref=e1888]:
+                          - link [ref=e1889] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JMObsbB9ciDEIdqJc1Bex-0AAAGZx9RwIwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBi_GLC/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0oAmcAGBV-JzqxT9vSNngNPEZ1WWaPQ6YjhEfB8IkGXCQXUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpfLMKC5KeNW8NFyfAUMgak834VyHZ5ix0kgARKZ1SWr3JYqfnqDdhxLjmOcuEw9_xD2Oe6sWFoCfarzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHfuQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFylLWCinwSisqYFNixjO77hn2w80Lk93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwTZZ8E5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8WJGOJzS5T5JXMvNVYGKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5ubGFOhCPlMm2AZI7acptrDns8RdMLIkAxWRuFMm1EnYlY3eMnlWl7zDYgGjtCgnby99CyexkrE05AbhBNRRsEoEXuFEGHt612kGy8990DtO_zHzOlOtIxP_iek8KJdIG_NKWsIVh20yk7lhy1zJavXRrMboOe2bn_8dpNTZJ8ngkh3-bFvhKO-9w2YpmmwC8HYatFUb8XQ--g9ohX9qbYJNbo2QhWj_Gjp1NAueUMsuJ3w3PcH-k9lCt5kAeBUsoI3iW7MPG-6jPyzP1azIJJKAxTxUE_0dgXcWiEjC46wN5yUox62PE9w1bc5ndLUkFhdbSh97a0qKLAgFQmgPCOh4SUjOHz-sryCnwX5RxTAZ36SxRuUfeg27LIRnIAn028ko2vyIEuAMUp1_b81n9jZtEXCdgcQQfNObqH3VYAOABj9mJf7N3KqGXSJdI4Jup2Y5P-hx7aGU7BlNI8kof81bdzGMky086viTtPpGFIDWBJQ3c_x1LAY_J7DqHzW_eGwdGbYExmZuzcMnnZ2TKa4QCjyR1-RyOQJVlqOsnls4rIPTXHQZ3wWBK5D_MkdZ9-yKPsgpI7lZlso5feapM7m9uR_TZOEgzRz4GCl5IoyHgHqwCBtqBbHkZtBaQybyV2JjM3k5Lk-a4lU4VXTHtd5l40f_C2-kYRFKsFNIIFJ2E4sEOnf2GLsX_GdHjLdj5WcBr-1tekX2aQWXPuKq8gjgRkUa8lYIpE1gfLJCGflCqvJiYZ4K_iwZZ1xaDlpuSBru-zXG5uNgHR7RZGk4uMzztz3WQ9ZvOqW0ClNUw3AJ_agtixJ4ec7R6bom6wjpUlqbBlFyJXpdZkc6gCcTi18hMLfEiomGuWIl5GrdPy-IWTZv_JACFyAeL0HHQH9PvvSZwA1Kt2tb8eOl1efBtGv1kDsxIXRNPKIH66AOz7vxEwvIQvPjO_tqWWE038NncgU891MNB9TOahuhjB-R9bKojcLch5nDdXkOiXXUDD5N3A3Hong2NLEKrlQwk9mW_KqEsB8TCncb-4xh5lvrEymU2FqxDwzI3tyYQrhPgXt_C_MS9r3_RgDoEfAGIdKBpAPEKGoJP3uAPVBIDEgSzYgp6idNpzU5KnepKSGEdCvqI7ul-BfsRcJxOnwHFFqhaQeIsjKEVyfsQc-1svzyt-n_bLGadu02pw/https://www.amazon.in/stores/page/FD029D7B-F532-4EFF-8274-3957BD88D468/?_encoding=UTF8&store_ref=SB_A07366571CFBJD8JJKDPY-A0042172738T79GDQDCP&pd_rd_plhdr=t&aaxitk=f368f43437712000bf707a265ccd5c4f&hsa_cr_id=0&lp_asins=B0BR3M8XHK%2CB0D1XLNWP2&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=tB1JXLwK5b&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                          - link "UGREEN premium USB C hub with super speed" [ref=e1890] [cursor=pointer]:
+                            - /url: https://aax-eu-zaz.amazon.in/x/c/JMObsbB9ciDEIdqJc1Bex-0AAAGZx9RwIwoAAAH2AQBvbm9fdHhuX2JpZDEgICBvbm9fdHhuX2ltcDEgICBi_GLC/clv1_CEuOPUxokZA0iHrVe-kt-D71GWJcY-EPq74tzmbS57lY4X8jo06OCf018HHz9hvVjq0yzpNb3X7OfU0oAmcAGBV-JzqxT9vSNngNPEZ1WWaPQ6YjhEfB8IkGXCQXUuW6XJeXalC7rdIQEQQ8kV_3ZVhXLA8QC8x8H15tWbp4Xgyay_2WjkwrSxutOI2vKbYuDzUcfMyagcpNBHhtJZhsefQQh8yliMIIKin6O61_zAYOsoJhkeWuV2gvjBmW5lJBN2PMN-SRnR9AjX0lL9xFahCwdXiTzSjwM7icy7aya6UIL2Wl1aK1xkuNcA7FBIOT3_cq0eVrbNPflpfLMKC5KeNW8NFyfAUMgak834VyHZ5ix0kgARKZ1SWr3JYqfnqDdhxLjmOcuEw9_xD2Oe6sWFoCfarzhPBne-wSBml9tlZkUux_rAVrRF9I0bxcInIFH-Gzc_r6mO-bWyVNaReipMUTeUmOk2CYQTtgTbV7n9mGD0dk7s2izRPtS0xNFricmfda3FxGEYwynzuApU-5yQODWwRmcmo6djaNSR6rH7DofgKiPz1B7kQPBXjrdEHsefg0kPl-VBmGjLx6pM0NATfcADpCyR1V8u8umKazrWoovLyO4a4ZPXHk5F3eTZyUFmEaTc0_BDZj7M16GpVu4RhAz7fePydTcnkk4sok97Y7fmswSieFql4Jkh_VAMBJ0QcH630z4eQxpskfCyqAPm9EzZvjNcrg5PzmImAZKQTi2zWpYdZV_wAZz9oTT-q9oKhNGCPDjknV7BO4C3zvJRNiqTjUCExQsMBHfuQLRAqN-FMsB_58jgRzoruOTVDEa-acQxJH6Q_wpt5iWsFylLWCinwSisqYFNixjO77hn2w80Lk93A06hPLh2C-4wmgiP8WusIimBHMAMslSNgRCtui7OOboCN1FBsLJjnukhXDjRVaEmwUOWV0UTnI8Vb_xRuyRPnV17HqrOrc_TWcXptNDtjiQ4jg2H2gfA1hOcAwRR9AF0hTZZjO_yDsJXZHHTqL241V-AwTZZ8E5beAyTRjiwpWHuK1pUFI_Ipfhw5FV2W8WJGOJzS5T5JXMvNVYGKFeqHFMTYhFreId52JoOD7YBzlzqRActouLS5wG5ubGFOhCPlMm2AZI7acptrDns8RdMLIkAxWRuFMm1EnYlY3eMnlWl7zDYgGjtCgnby99CyexkrE05AbhBNRRsEoEXuFEGHt612kGy8990DtO_zHzOlOtIxP_iek8KJdIG_NKWsIVh20yk7lhy1zJavXRrMboOe2bn_8dpNTZJ8ngkh3-bFvhKO-9w2YpmmwC8HYatFUb8XQ--g9ohX9qbYJNbo2QhWj_Gjp1NAueUMsuJ3w3PcH-k9lCt5kAeBUsoI3iW7MPG-6jPyzP1azIJJKAxTxUE_0dgXcWiEjC46wN5yUox62PE9w1bc5ndLUkFhdbSh97a0qKLAgFQmgPCOh4SUjOHz-sryCnwX5RxTAZ36SxRuUfeg27LIRnIAn028ko2vyIEuAMUp1_b81n9jZtEXCdgcQQfNObqH3VYAOABj9mJf7N3KqGXSJdI4Jup2Y5P-hx7aGU7BlNI8kof81bdzGMky086viTtPpGFIDWBJQ3c_x1LAY_J7DqHzW_eGwdGbYExmZuzcMnnZ2TKa4QCjyR1-RyOQJVlqOsnls4rIPTXHQZ3wWBK5D_MkdZ9-yKPsgpI7lZlso5feapM7m9uR_TZOEgzRz4GCl5IoyHgHqwCBtqBbHkZtBaQybyV2JjM3k5Lk-a4lU4VXTHtd5l40f_C2-kYRFKsFNIIFJ2E4sEOnf2GLsX_GdHjLdj5WcBr-1tekX2aQWXPuKq8gjgRkUa8lYIpE1gfLJCGflCqvJiYZ4K_iwZZ1xaDlpuSBru-zXG5uNgHR7RZGk4uMzztz3WQ9ZvOqW0ClNUw3AJ_agtixJ4ec7R6bom6wjpUlqbBlFyJXpdZkc6gCcTi18hMLfEiomGuWIl5GrdPy-IWTZv_JACFyAeL0HHQH9PvvSZwA1Kt2tb8eOl1efBtGv1kDsxIXRNPKIH66AOz7vxEwvIQvPjO_tqWWE038NncgU891MNB9TOahuhjB-R9bKojcLch5nDdXkOiXXUDD5N3A3Hong2NLEKrlQwk9mW_KqEsB8TCncb-4xh5lvrEymU2FqxDwzI3tyYQrhPgXt_C_MS9r3_RgDoEfAGIdKBpAPEKGoJP3uAPVBIDEgSzYgp6idNpzU5KnepKSGEdCvqI7ul-BfsRcJxOnwHFFqhaQeIsjKEVyfsQc-1svzyt-n_bLGadu02pw/https://www.amazon.in/stores/page/FD029D7B-F532-4EFF-8274-3957BD88D468/?_encoding=UTF8&store_ref=SB_A07366571CFBJD8JJKDPY-A0042172738T79GDQDCP&pd_rd_plhdr=t&aaxitk=f368f43437712000bf707a265ccd5c4f&hsa_cr_id=0&lp_asins=B0BR3M8XHK%2CB0D1XLNWP2&lp_query=IPhone%2017%20Air&lp_slot=desktop-hsa-3psl&aref=tB1JXLwK5b&ref_=sbx_be_s_3psl_mbd_mb2_hl&pd_rd_w=drWCr&content-id=amzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f%3Aamzn1.sym.b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_p=b886e04b-39e7-411c-8add-a6879775de2f&pf_rd_r=M87PGVMB7BTB5BDKYD64&pd_rd_wg=HZtuH&pd_rd_r=f2bd3f6d-9fa5-49c1-b3f1-0e92aba15eeb
+                            - generic [ref=e1892] [cursor=pointer]:
+                              - generic [ref=e1893] [cursor=pointer]: UGREEN premium USB C hub with super speed
+                              - generic [ref=e1894] [cursor=pointer]: UGREEN premium USB C hub with super speed
+          - generic [ref=e1900]:
+            - heading "Need help?" [level=2] [ref=e1903]
+            - generic [ref=e1904]:
+              - link "Visit the help section" [ref=e1905] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=201889520
+              - generic [ref=e1906]: or
+              - link "contact us" [ref=e1907] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+        - link "Go back to filtering menu" [ref=e1908] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - dialog "Filters" [ref=e1909]:
+        - generic [ref=e1910]:
+          - link "Skip to main search results" [ref=e1911] [cursor=pointer]:
+            - /url: "#s-skipLinkTargetForMainSearchResults"
+          - generic [ref=e1917]:
+            - group "Deals & Discounts" [ref=e1918]:
+              - heading "Deals & Discounts" [level=2] [ref=e1919]:
+                - generic [ref=e1920]: Deals & Discounts
+              - list "Deals & Discounts" [ref=e1921]:
+                - listitem [ref=e1922]:
+                  - link "Great Indian Festival" [ref=e1924] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_deal_type%3A26921224031&dc&qid=1759994212&rnid=26921223031&ref=sr_nr_p_n_deal_type_1&ds=v1%3ACiCECi%2BjAb3TnzX%2BK8puX5uGcp9UzrK1LIeLjq3dajw
+                    - generic [ref=e1925] [cursor=pointer]: Great Indian Festival
+            - group "Delivery Day" [ref=e1926]:
+              - heading "Delivery Day" [level=2] [ref=e1927]:
+                - generic [ref=e1928]: Delivery Day
+              - list "Delivery Day" [ref=e1929]:
+                - listitem [ref=e1930]:
+                  - link "Apply the filter Get It Today to narrow results" [ref=e1932] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_90%3A6741117031&dc&qid=1759994212&rnid=6741116031&ref=sr_nr_p_90_1&ds=v1%3A54Xmqm3PD1Q7mCWCa7V3VbJN4rq6VXY3fHCo77CYW7k
+                    - checkbox [ref=e1935] [cursor=pointer]
+                    - generic [ref=e1937] [cursor=pointer]: Get It Today
+                - listitem [ref=e1938]:
+                  - link "Apply the filter Get It by Tomorrow to narrow results" [ref=e1940] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_90%3A6741118031&dc&qid=1759994212&rnid=6741116031&ref=sr_nr_p_90_2&ds=v1%3AzKw79ylWTk2zAM1Y5BIVqVozVfccqnB5EZbQA2LKVIk
+                    - checkbox [ref=e1943] [cursor=pointer]
+                    - generic [ref=e1945] [cursor=pointer]: Get It by Tomorrow
+                - listitem [ref=e1946]:
+                  - link "Apply the filter Get It in 2 Days to narrow results" [ref=e1948] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_90%3A20912642031&dc&qid=1759994212&rnid=6741116031&ref=sr_nr_p_90_3&ds=v1%3AlcvfRe%2BrpmMoclaxeIQhSDSeNaTik9h%2BEQ76egY7RyI
+                    - checkbox [ref=e1951] [cursor=pointer]
+                    - generic [ref=e1953] [cursor=pointer]: Get It in 2 Days
+            - group "Brands" [ref=e1954]:
+              - heading "Brands" [level=2] [ref=e1955]:
+                - generic [ref=e1956]: Brands
+              - list "Brands" [ref=e1957]:
+                - listitem [ref=e1958]:
+                  - link "Apply the filter Apple to narrow results" [ref=e1960] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_123%3A110955&dc&qid=1759994212&rnid=91049095031&ref=sr_nr_p_123_1&ds=v1%3A7LkZrhDUZmAHELHe7EVns1fYhaknAC4m6Ad2cWk0l3I
+                    - checkbox [ref=e1963] [cursor=pointer]
+                    - generic [ref=e1965] [cursor=pointer]: Apple
+                - listitem [ref=e1966]:
+                  - link "Apply the filter Samsung to narrow results" [ref=e1968] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_123%3A46655&dc&qid=1759994212&rnid=91049095031&ref=sr_nr_p_123_2&ds=v1%3A%2BnF353OXqtiblkRkZiGolvZ6CNJsyeopQjh9GlnIrY8
+                    - checkbox [ref=e1971] [cursor=pointer]
+                    - generic [ref=e1973] [cursor=pointer]: Samsung
+                - listitem [ref=e1974]:
+                  - link "Apply the filter TheGiftKart to narrow results" [ref=e1976] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_123%3A454086&dc&qid=1759994212&rnid=91049095031&ref=sr_nr_p_123_3&ds=v1%3APib7o1K3ofwmwg9GnQi3J0cVdLpFSUGuoNHcReFZSlc
+                    - checkbox [ref=e1979] [cursor=pointer]
+                    - generic [ref=e1981] [cursor=pointer]: TheGiftKart
+                - listitem [ref=e1982]:
+                  - link "Apply the filter amazon basics to narrow results" [ref=e1984] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_123%3A234478&dc&qid=1759994212&rnid=91049095031&ref=sr_nr_p_123_4&ds=v1%3AR7REEVqWnTvFhENsW2MCKpJJL87NZQsG9FjJ5yoDP%2FM
+                    - checkbox [ref=e1987] [cursor=pointer]
+                    - generic [ref=e1989] [cursor=pointer]: amazon basics
+                - listitem [ref=e1990]:
+                  - link "Apply the filter JETech to narrow results" [ref=e1992] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_123%3A53581&dc&qid=1759994212&rnid=91049095031&ref=sr_nr_p_123_5&ds=v1%3Alsr26fZTQcIEZ0GHZDUTxQyyfX12ZR0woMbF5fjkQvo
+                    - checkbox [ref=e1995] [cursor=pointer]
+                    - generic [ref=e1997] [cursor=pointer]: JETech
+                - listitem [ref=e1998]:
+                  - link "Apply the filter ESR to narrow results" [ref=e2000] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_123%3A39118&dc&qid=1759994212&rnid=91049095031&ref=sr_nr_p_123_6&ds=v1%3A7qWSKyECt%2BTMmms2TGkgf4oHygYpXSyHnJPTMYJjwHs
+                    - checkbox [ref=e2003] [cursor=pointer]
+                    - generic [ref=e2005] [cursor=pointer]: ESR
+                - listitem [ref=e2006]:
+                  - link "Apply the filter Redmi to narrow results" [ref=e2008] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_123%3A339703&dc&qid=1759994212&rnid=91049095031&ref=sr_nr_p_123_7&ds=v1%3An6IbSPvWw7e0y0oSs7i4OfKpNip%2FmPQs8zGEhu2JCi4
+                    - checkbox [ref=e2011] [cursor=pointer]
+                    - generic [ref=e2013] [cursor=pointer]: Redmi
+                - listitem [ref=e2014]:
+                  - button "See more, Brands" [ref=e2017] [cursor=pointer]:
+                    - generic [ref=e2019] [cursor=pointer]: See more
+            - group [ref=e2020]:
+              - generic [ref=e2021]:
+                - generic [ref=e2023]: Price
+                - generic [ref=e2026]:
+                  - generic [ref=e2027]:
+                    - generic [ref=e2029]: ₹98
+                    - generic [ref=e2031]: –
+                    - generic [ref=e2033]: ₹83,100+
+                  - generic [ref=e2034]:
+                    - generic [ref=e2035]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=e2036]:
+                        - slider "Maximum price": "187"
+                    - generic [ref=e2039] [cursor=pointer]:
+                      - button "Go - Submit price range" [ref=e2040] [cursor=pointer]
+                      - generic [ref=e2042] [cursor=pointer]: Go
+              - list [ref=e2043]:
+                - listitem [ref=e2044]:
+                  - link "Up to ₹44,000" [ref=e2046] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_36%3A-4400000&dc&qid=1759994212&rnid=1318502031&ref=sr_nr_p_36_1&ds=v1%3AfsbcYr070frCC9M7K5ulovJ1rogPFZgSnqIU1mwrFRU
+                    - generic [ref=e2047] [cursor=pointer]: Up to ₹44,000
+                - listitem [ref=e2048]:
+                  - link "₹44,000 - ₹76,000" [ref=e2050] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_36%3A4400000-7600000&dc&qid=1759994212&rnid=1318502031&ref=sr_nr_p_36_2&ds=v1%3A8JUgcLYNapa9z03n%2FOB35GDTm%2BnRylSrxZW309Ycyds
+                    - generic [ref=e2051] [cursor=pointer]: ₹44,000 - ₹76,000
+                - listitem [ref=e2052]:
+                  - link "Over ₹76,000" [ref=e2054] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_36%3A7600000-&dc&qid=1759994212&rnid=1318502031&ref=sr_nr_p_36_3&ds=v1%3AYOGqL1cLt8Z8UR4yOAPiRM6oLOMiggKYMTWY%2B27fn7g
+                    - generic [ref=e2055] [cursor=pointer]: Over ₹76,000
+            - group "Cell Phone Brands" [ref=e2056]:
+              - heading "Cell Phone Brands" [level=2] [ref=e2057]:
+                - generic [ref=e2058]: Cell Phone Brands
+              - list "Cell Phone Brands" [ref=e2059]:
+                - listitem [ref=e2060]:
+                  - link "Apply the filter Top Brands to narrow results" [ref=e2062] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_format_browse-bin%3A30678580031&dc&qid=1759994212&rnid=30678573031&ref=sr_nr_p_n_format_browse-bin_1&ds=v1%3ANjmcJPf0BWz0IGel3RlnJvDI2W2oP%2FnytGDMAy4LAZc
+                    - checkbox [ref=e2065] [cursor=pointer]
+                    - generic [ref=e2067] [cursor=pointer]: Top Brands
+            - group "Category" [ref=e2068]:
+              - heading "Category" [level=2] [ref=e2069]:
+                - generic [ref=e2070]: Category
+              - list "Category" [ref=e2071]:
+                - listitem [ref=e2072]:
+                  - link "Smartphones & Basic Mobiles" [ref=e2074] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=n%3A1389432031&dc&qid=1759994212&rnid=3576079031&ref=sr_nr_n_1&ds=v1%3Ak99%2FItcFFIRdlK99yxPtgcllnvfG0uvX2KhtCCl9sjE
+                    - generic [ref=e2075] [cursor=pointer]: Smartphones & Basic Mobiles
+                - listitem [ref=e2076]:
+                  - link "Smartphones" [ref=e2078] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=n%3A1389432031%2Cn%3A1805560031&dc&qid=1759994212&rnid=3576079031&ref=sr_nr_n_2&ds=v1%3AT%2Bu9Pkf9%2Fs1j7MkAQUB3z2kld2G%2FZOVKcLlsC1MHft8
+                    - generic [ref=e2079] [cursor=pointer]: Smartphones
+                - listitem [ref=e2080]:
+                  - link "Mobile Cases & Covers" [ref=e2082] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=n%3A1389409031&dc&qid=1759994212&rnid=3576079031&ref=sr_nr_n_3&ds=v1%3A7lz%2B997OaNiz6Wl0%2Bxk3YdoKTwrsn6omorV8Q3cBcGs
+                    - generic [ref=e2083] [cursor=pointer]: Mobile Cases & Covers
+                - listitem [ref=e2084]:
+                  - link "Mobile Basic Cases" [ref=e2086] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=n%3A1389409031%2Cn%3A21529679031&dc&qid=1759994212&rnid=3576079031&ref=sr_nr_n_4&ds=v1%3A594ZElP28maJM5rsNaSqAOkvQD4RwyHrxfbTHTstqDY
+                    - generic [ref=e2087] [cursor=pointer]: Mobile Basic Cases
+            - group "Storage Capacity" [ref=e2088]:
+              - heading "Storage Capacity" [level=2] [ref=e2089]:
+                - generic [ref=e2090]: Storage Capacity
+              - list "Storage Capacity" [ref=e2091]:
+                - listitem [ref=e2092]:
+                  - link "Apply the filter 128 GB to narrow results" [ref=e2094] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003492455111%3A81332994031&dc&qid=1759994212&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_1&ds=v1%3AwVuiydH5flfNfwK9ASgbp4eldZ%2Fa%2FvTU%2FujMVV2zX0Y
+                    - checkbox [ref=e2097] [cursor=pointer]
+                    - generic [ref=e2099] [cursor=pointer]: 128 GB
+                - listitem [ref=e2100]:
+                  - link "Apply the filter 256 GB to narrow results" [ref=e2102] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003492455111%3A81332996031&dc&qid=1759994212&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_2&ds=v1%3ArWc4lt0VGr0ste%2FfvzF91HCpA%2FN%2FJA561L5h49ikCqE
+                    - checkbox [ref=e2105] [cursor=pointer]
+                    - generic [ref=e2107] [cursor=pointer]: 256 GB
+                - listitem [ref=e2108]:
+                  - link "Apply the filter 512 GB & above to narrow results" [ref=e2110] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003492455111%3A92070749031&dc&qid=1759994212&rnid=44349045031&ref=sr_nr_p_n_g-1003492455111_3&ds=v1%3ATrQ13fDdloK4Kg3yOfTfB74hOB%2FRhS3e8%2FTXBSEJJuw
+                    - checkbox [ref=e2113] [cursor=pointer]
+                    - generic [ref=e2115] [cursor=pointer]: 512 GB & above
+            - group "Customer Review" [ref=e2116]:
+              - heading "Customer Review" [level=2] [ref=e2117]:
+                - generic [ref=e2118]: Customer Review
+              - list "Customer Review" [ref=e2119]:
+                - listitem [ref=e2120]:
+                  - link "Apply the filter 4 Stars & Up to narrow results" [ref=e2123] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_72%3A1318476031&dc&qid=1759994212&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3Ag9EWdioBZiss2n1GALgpwisosBgHggl8b0MgZug8eAw
+                    - generic [ref=e2125] [cursor=pointer]: 4 Stars
+                    - generic [ref=e2126] [cursor=pointer]: "& Up"
+            - group "Discount" [ref=e2127]:
+              - heading "Discount" [level=2] [ref=e2128]:
+                - generic [ref=e2129]: Discount
+              - list "Discount" [ref=e2130]:
+                - listitem [ref=e2131]:
+                  - link "10% Off or more" [ref=e2133] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_pct-off-with-tax%3A2665399031&dc&qid=1759994212&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_1&ds=v1%3AnF0fR%2Fbfm9pLZorTfcJAySldqNJNqkZvhxsY3s2yznU
+                    - generic [ref=e2134] [cursor=pointer]: 10% Off or more
+                - listitem [ref=e2135]:
+                  - link "25% Off or more" [ref=e2137] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_pct-off-with-tax%3A2665400031&dc&qid=1759994212&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_2&ds=v1%3AfBNVzVw0Ctum%2Fp7Vn%2Fpq4aSOHvXgFWjCCgnr4JCZxsA
+                    - generic [ref=e2138] [cursor=pointer]: 25% Off or more
+                - listitem [ref=e2139]:
+                  - link "35% Off or more" [ref=e2141] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_pct-off-with-tax%3A2665402031&dc&qid=1759994212&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_3&ds=v1%3A0Zy4OeJ9qpnK98pDU%2FgWgmYAD%2B6JN9h3MbvnKpkH6Us
+                    - generic [ref=e2142] [cursor=pointer]: 35% Off or more
+                - listitem [ref=e2143]:
+                  - link "50% Off or more" [ref=e2145] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_pct-off-with-tax%3A2665401031&dc&qid=1759994212&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_4&ds=v1%3AgKyqM2QQSjJNqNe%2Bv1xgwbXcFp7TUykNYRb5T0vCc2g
+                    - generic [ref=e2146] [cursor=pointer]: 50% Off or more
+                - listitem [ref=e2147]:
+                  - link "60% Off or more" [ref=e2149] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_pct-off-with-tax%3A27060456031&dc&qid=1759994212&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_5&ds=v1%3AL9swbGXYzeu81yw6bZrk7aMShhSv7poski1jZVtP5rs
+                    - generic [ref=e2150] [cursor=pointer]: 60% Off or more
+                - listitem [ref=e2151]:
+                  - link "70% Off or more" [ref=e2153] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_pct-off-with-tax%3A27060457031&dc&qid=1759994212&rnid=2665398031&ref=sr_nr_p_n_pct-off-with-tax_6&ds=v1%3AYm4uFgjBXloEKcgxYMlECM4h%2FjJ8nLj5rUu0Lv0HGxw
+                    - generic [ref=e2154] [cursor=pointer]: 70% Off or more
+            - group "Item Condition" [ref=e2155]:
+              - heading "Item Condition" [level=2] [ref=e2156]:
+                - generic [ref=e2157]: Item Condition
+              - list "Item Condition" [ref=e2158]:
+                - listitem [ref=e2159]:
+                  - link "Apply the filter New to narrow results" [ref=e2161] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_condition-type%3A8609960031&dc&qid=1759994212&rnid=8609959031&ref=sr_nr_p_n_condition-type_1&ds=v1%3AkNycB2fESLBHukZWgNswReJP4q0pFJMiGLaTNIzX7%2Bk
+                    - checkbox [ref=e2164] [cursor=pointer]
+                    - generic [ref=e2166] [cursor=pointer]: New
+            - group "Display Size" [ref=e2167]:
+              - heading "Display Size" [level=2] [ref=e2168]:
+                - generic [ref=e2169]: Display Size
+              - list "Display Size" [ref=e2170]:
+                - listitem [ref=e2171]:
+                  - link "Apply the filter 5.5 in & above to narrow results" [ref=e2173] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1004194492091%3A6631756031&dc&qid=1759994212&rnid=6631751031&ref=sr_nr_p_n_g-1004194492091_1&ds=v1%3ArnrkALA63uQ4thBY8gJryoVtTtcArMV18LmgDqe8x4Y
+                    - checkbox [ref=e2176] [cursor=pointer]
+                    - generic [ref=e2178] [cursor=pointer]: 5.5 in & above
+            - group "Cellular Technology" [ref=e2179]:
+              - heading "Cellular Technology" [level=2] [ref=e2180]:
+                - generic [ref=e2181]: Cellular Technology
+              - list "Cellular Technology" [ref=e2182]:
+                - listitem [ref=e2183]:
+                  - link "Apply the filter 5G to narrow results" [ref=e2185] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003469290111%3A33962382031&dc&qid=1759994212&rnid=33962288031&ref=sr_nr_p_n_g-1003469290111_1&ds=v1%3AfD7SOcrOMti4QAJg%2B%2BeOHR%2FGec5NC24Kj0qg9rpznc8
+                    - checkbox [ref=e2188] [cursor=pointer]
+                    - generic [ref=e2190] [cursor=pointer]: 5G
+            - group "Battery Capacity" [ref=e2191]:
+              - heading "Battery Capacity" [level=2] [ref=e2192]:
+                - generic [ref=e2193]: Battery Capacity
+              - list "Battery Capacity" [ref=e2194]:
+                - listitem [ref=e2195]:
+                  - link "Apply the filter Up to 2,999 mAh to narrow results" [ref=e2197] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-101015098008111%3A91805328031&dc&qid=1759994212&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_1&ds=v1%3AO0HdMJ06Zv5gspn35Pb8Ny1Tj9nAXmeDiEjrFNTLWIA
+                    - checkbox [ref=e2200] [cursor=pointer]
+                    - generic [ref=e2202] [cursor=pointer]: Up to 2,999 mAh
+                - listitem [ref=e2203]:
+                  - link "Apply the filter 5,000 to 5,999 mAh to narrow results" [ref=e2205] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-101015098008111%3A91805326031&dc&qid=1759994212&rnid=91805324031&ref=sr_nr_p_n_g-101015098008111_2&ds=v1%3ApSqb5%2FCcrdsNHIdgTEmobJ5oMtJ3z%2BEitLUSKhinHXQ
+                    - checkbox [ref=e2208] [cursor=pointer]
+                    - generic [ref=e2210] [cursor=pointer]: 5,000 to 5,999 mAh
+            - group "Pay On Delivery" [ref=e2211]:
+              - heading "Pay On Delivery" [level=2] [ref=e2212]:
+                - generic [ref=e2213]: Pay On Delivery
+              - list "Pay On Delivery" [ref=e2214]:
+                - listitem [ref=e2215]:
+                  - link "Apply the filter Eligible for Pay On Delivery to narrow results" [ref=e2217] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_is_cod_eligible%3A4931671031&dc&qid=1759994212&rnid=4931670031&ref=sr_nr_p_n_is_cod_eligible_1&ds=v1%3A%2FZfA3tdn74LagjsW%2BBSTYjHK5k%2FIfU1ifSwBTtioFoQ
+                    - checkbox [ref=e2220] [cursor=pointer]
+                    - generic [ref=e2222] [cursor=pointer]: Eligible for Pay On Delivery
+            - group "Availability" [ref=e2223]:
+              - heading "Availability" [level=2] [ref=e2224]:
+                - generic [ref=e2225]: Availability
+              - list "Availability" [ref=e2226]:
+                - listitem [ref=e2227]:
+                  - link "Apply the filter Include Out of Stock to narrow results" [ref=e2229] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_availability%3A1318485031&dc&qid=1759994212&rnid=1318483031&ref=sr_nr_p_n_availability_2&ds=v1%3AvmLlNrOFRZZxPZPk10%2B3lJ7D5sl4rQE04czixWzWM0k
+                    - checkbox [ref=e2232] [cursor=pointer]
+                    - generic [ref=e2234] [cursor=pointer]: Include Out of Stock
+            - group "Operating System Version" [ref=e2235]:
+              - heading "Operating System Version" [level=2] [ref=e2236]:
+                - generic [ref=e2237]: Operating System Version
+              - list "Operating System Version" [ref=e2238]:
+                - listitem [ref=e2239]:
+                  - link "Apply the filter Android 14 to narrow results" [ref=e2241] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003517064111%3A206818075031&dc&qid=1759994212&rnid=51258619031&ref=sr_nr_p_n_g-1003517064111_1&ds=v1%3AaWKIPi97PLdX0bZiJ6%2FmivfjXWgv%2FLYaYhWxzBNUEx8
+                    - checkbox [ref=e2244] [cursor=pointer]
+                    - generic [ref=e2246] [cursor=pointer]: Android 14
+                - listitem [ref=e2247]:
+                  - link "Apply the filter Android 10.0 to narrow results" [ref=e2249] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003517064111%3A51258730031&dc&qid=1759994212&rnid=51258619031&ref=sr_nr_p_n_g-1003517064111_2&ds=v1%3AX9jY7XagyAIyVJJE1tfLAuIsQAFTvlLKwcpJhhoJyck
+                    - checkbox [ref=e2252] [cursor=pointer]
+                    - generic [ref=e2254] [cursor=pointer]: Android 10.0
+                - listitem [ref=e2255]:
+                  - link "Apply the filter iOS 14 to narrow results" [ref=e2257] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003517064111%3A51258741031&dc&qid=1759994212&rnid=51258619031&ref=sr_nr_p_n_g-1003517064111_3&ds=v1%3Ako5Od5J97kOfDzx32UV0vt%2Fiqxh47MchCZhbCTM%2Be0k
+                    - checkbox [ref=e2260] [cursor=pointer]
+                    - generic [ref=e2262] [cursor=pointer]: iOS 14
+            - group "RAM Size" [ref=e2263]:
+              - heading "RAM Size" [level=2] [ref=e2264]:
+                - generic [ref=e2265]: RAM Size
+              - list "RAM Size" [ref=e2266]:
+                - listitem [ref=e2267]:
+                  - link "Apply the filter 6 to 7.9 GB to narrow results" [ref=e2269] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003495121111%3A44897287031&dc&qid=1759994212&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_1&ds=v1%3AYh2RHPNHnQTKZugtrTrDKkzbOlOFHyUhHZbdmNc2f%2BU
+                    - checkbox [ref=e2272] [cursor=pointer]
+                    - generic [ref=e2274] [cursor=pointer]: 6 to 7.9 GB
+                - listitem [ref=e2275]:
+                  - link "Apply the filter 8 to 9.9 GB to narrow results" [ref=e2277] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003495121111%3A44897288031&dc&qid=1759994212&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_2&ds=v1%3AulUv%2FbLvd%2BcHC3GugmIA9WybKCsaG4hKglpfSXtU85w
+                    - checkbox [ref=e2280] [cursor=pointer]
+                    - generic [ref=e2282] [cursor=pointer]: 8 to 9.9 GB
+                - listitem [ref=e2283]:
+                  - link "Apply the filter 10 GB & Above to narrow results" [ref=e2285] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003495121111%3A44897292031&dc&qid=1759994212&rnid=44897277031&ref=sr_nr_p_n_g-1003495121111_3&ds=v1%3Af056%2BGXcOGu45EhdTHnKy%2Fw5v9f6H7U9OsD9phqc2Uk
+                    - checkbox [ref=e2288] [cursor=pointer]
+                    - generic [ref=e2290] [cursor=pointer]: 10 GB & Above
+            - group "Processor Speed" [ref=e2291]:
+              - heading "Processor Speed" [level=2] [ref=e2292]:
+                - generic [ref=e2293]: Processor Speed
+              - list "Processor Speed" [ref=e2294]:
+                - listitem [ref=e2295]:
+                  - link "Apply the filter 2.5 GHz & Above to narrow results" [ref=e2297] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_feature_nine_browse-bin%3A8561127031&dc&qid=1759994212&rnid=8561123031&ref=sr_nr_p_n_feature_nine_browse-bin_1&ds=v1%3AhfuYA5xAWEqYp3WKmP5XwT9k33TGITy1%2FKvetJFL1Ko
+                    - checkbox [ref=e2300] [cursor=pointer]
+                    - generic [ref=e2302] [cursor=pointer]: 2.5 GHz & Above
+            - group "Mobile Phone Primary Camera Resolution" [ref=e2303]:
+              - heading "Mobile Phone Primary Camera Resolution" [level=2] [ref=e2304]:
+                - generic [ref=e2305]: Mobile Phone Primary Camera Resolution
+              - list "Mobile Phone Primary Camera Resolution" [ref=e2306]:
+                - listitem [ref=e2307]:
+                  - link "Apply the filter 12 - 15.9 MP to narrow results" [ref=e2309] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_feature_fourteen_browse-bin%3A21329554031&dc&qid=1759994212&rnid=21345983031&ref=sr_nr_p_n_feature_fourteen_browse-bin_1&ds=v1%3AbvKMskZABKZi1mnMwDgu%2Fp9v6gdHgPU6PdGk1i%2FM9ao
+                    - checkbox [ref=e2312] [cursor=pointer]
+                    - generic [ref=e2314] [cursor=pointer]: 12 - 15.9 MP
+                - listitem [ref=e2315]:
+                  - link "Apply the filter 32 MP & Above to narrow results" [ref=e2317] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_feature_fourteen_browse-bin%3A21329559031&dc&qid=1759994212&rnid=21345983031&ref=sr_nr_p_n_feature_fourteen_browse-bin_2&ds=v1%3A9u624o9P6smc5457sqrG%2B8CZ5qYdrXU%2FZ7ITjHfhhTY
+                    - checkbox [ref=e2320] [cursor=pointer]
+                    - generic [ref=e2322] [cursor=pointer]: 32 MP & Above
+            - group "Connector Type" [ref=e2323]:
+              - heading "Connector Type" [level=2] [ref=e2324]:
+                - generic [ref=e2325]: Connector Type
+              - list "Connector Type" [ref=e2326]:
+                - listitem [ref=e2327]:
+                  - link "Apply the filter Lightning to narrow results" [ref=e2329] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002085485111%3A27403489031&dc&qid=1759994212&rnid=27403487031&ref=sr_nr_p_n_g-1002085485111_1&ds=v1%3ALbY%2FJXKQl%2FtRzjrBj9wIL%2FPuF%2B8%2BUE%2FjeDjhPQD%2Bd2c
+                    - checkbox [ref=e2332] [cursor=pointer]
+                    - generic [ref=e2334] [cursor=pointer]: Lightning
+                - listitem [ref=e2335]:
+                  - link "Apply the filter USB Type C to narrow results" [ref=e2337] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002085485111%3A27403491031&dc&qid=1759994212&rnid=27403487031&ref=sr_nr_p_n_g-1002085485111_2&ds=v1%3AP7DLHMpWnGDEvpUWKsibgOmWza1GLAHitp4FJCoXvck
+                    - checkbox [ref=e2340] [cursor=pointer]
+                    - generic [ref=e2342] [cursor=pointer]: USB Type C
+            - group "Seller" [ref=e2343]:
+              - heading "Seller" [level=2] [ref=e2344]:
+                - generic [ref=e2345]: Seller
+              - list "Seller" [ref=e2346]:
+                - listitem [ref=e2347]:
+                  - link "Apply the filter Cocoblu Retail to narrow results" [ref=e2349] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_6%3AA1WYWER0W24N8S&dc&qid=1759994212&rnid=1318474031&ref=sr_nr_p_6_1&ds=v1%3ASmq7y3zze38llzYygeTOb5JjwA%2Bkre7qGWN7JC4pzZg
+                    - checkbox [ref=e2352] [cursor=pointer]
+                    - generic [ref=e2354] [cursor=pointer]: Cocoblu Retail
+                - listitem [ref=e2355]:
+                  - link "Apply the filter Clicktech Retail Private Ltd to narrow results" [ref=e2357] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_6%3AAJ6SIZC8YQDZX&dc&qid=1759994212&rnid=1318474031&ref=sr_nr_p_6_2&ds=v1%3AWaIIcDNuIe3TMtVAlxudUMcYdJX6vEJLkeE7kzRO56I
+                    - checkbox [ref=e2360] [cursor=pointer]
+                    - generic [ref=e2362] [cursor=pointer]: Clicktech Retail Private Ltd
+                - listitem [ref=e2363]:
+                  - button "See more, Seller" [ref=e2366] [cursor=pointer]:
+                    - generic [ref=e2368] [cursor=pointer]: See more
+            - group "Colour" [ref=e2369]:
+              - heading "Colour" [level=2] [ref=e2370]:
+                - generic [ref=e2371]: Colour
+              - list "Colour" [ref=e2372]:
+                - listitem [ref=e2373]:
+                  - generic:
+                    - link "Apply the filter Black to narrow results":
+                      - /url: /s?k=IPhone+17+Air&rh=p_n_size_two_browse-vebin%3A15563995031&dc&qid=1759994212&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_1&ds=v1%3Auf9JTZ7D1JvY1wDijkdnYkvSjZcPTeyRGao2d%2F3cde4
+                - listitem [ref=e2375]:
+                  - generic:
+                    - link "Apply the filter Green to narrow results":
+                      - /url: /s?k=IPhone+17+Air&rh=p_n_size_two_browse-vebin%3A15564005031&dc&qid=1759994212&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_2&ds=v1%3AzAzhbVVVt3WCD83P2XdkVOd3v6quqiBEYw%2FFidDWAGA
+                - listitem [ref=e2377]:
+                  - generic:
+                    - link "Apply the filter Grey to narrow results":
+                      - /url: /s?k=IPhone+17+Air&rh=p_n_size_two_browse-vebin%3A15563996031&dc&qid=1759994212&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_3&ds=v1%3AjnIiCGSchtiuiqjbedJgHFbHpgHWm7thXBk2u1zZcy8
+                - listitem [ref=e2379]:
+                  - generic:
+                    - link "Apply the filter White to narrow results":
+                      - /url: /s?k=IPhone+17+Air&rh=p_n_size_two_browse-vebin%3A15563997031&dc&qid=1759994212&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_4&ds=v1%3AIA2ypWsTuSLS73hUEaCkui1UFNVLVuBN2evj0ig5cPk
+                - listitem [ref=e2381]:
+                  - generic:
+                    - link "Apply the filter Red to narrow results":
+                      - /url: /s?k=IPhone+17+Air&rh=p_n_size_two_browse-vebin%3A15564000031&dc&qid=1759994212&rnid=15563994031&ref=sr_nr_p_n_size_two_browse-vebin_5&ds=v1%3AXFDEO8qKaYTwzVM6Xt5%2B0w20j%2Fs3MjGA5Nnu4fVushU
+            - group "Display Type" [ref=e2383]:
+              - heading "Display Type" [level=2] [ref=e2384]:
+                - generic [ref=e2385]: Display Type
+              - list "Display Type" [ref=e2386]:
+                - listitem [ref=e2387]:
+                  - link "Apply the filter AMOLED to narrow results" [ref=e2389] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-101013595158111%3A66009619031&dc&qid=1759994212&rnid=66009617031&ref=sr_nr_p_n_g-101013595158111_1&ds=v1%3A3YKgU1FYOugnupAybDt6DgS8qFdQINzta%2F%2BTGMT2uEw
+                    - checkbox [ref=e2392] [cursor=pointer]
+                    - generic [ref=e2394] [cursor=pointer]: AMOLED
+            - group "Weight" [ref=e2395]:
+              - heading "Weight" [level=2] [ref=e2396]:
+                - generic [ref=e2397]: Weight
+              - list "Weight" [ref=e2398]:
+                - listitem [ref=e2399]:
+                  - link "Apply the filter 142 to 197.9 g to narrow results" [ref=e2401] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003491669111%3A42659588031&dc&qid=1759994212&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_1&ds=v1%3AHhCMhmX3o0HGSUn7egoMAZgTG3ol0nS%2Fd%2BLxE4fhZAE
+                    - checkbox [ref=e2404] [cursor=pointer]
+                    - generic [ref=e2406] [cursor=pointer]: 142 to 197.9 g
+                - listitem [ref=e2407]:
+                  - link "Apply the filter 198 to 254.9 g to narrow results" [ref=e2409] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003491669111%3A42659589031&dc&qid=1759994212&rnid=42659587031&ref=sr_nr_p_n_g-1003491669111_2&ds=v1%3AkcjFyLWA9qHMZNHYF%2Fjrm2zrfAwNZvr25pb9t%2Fq9pGE
+                    - checkbox [ref=e2412] [cursor=pointer]
+                    - generic [ref=e2414] [cursor=pointer]: 198 to 254.9 g
+            - group "Connectivity" [ref=e2415]:
+              - heading "Connectivity" [level=2] [ref=e2416]:
+                - generic [ref=e2417]: Connectivity
+              - list "Connectivity" [ref=e2418]:
+                - listitem [ref=e2419]:
+                  - link "Apply the filter Bluetooth to narrow results" [ref=e2421] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002112230111%3A27363277031&dc&qid=1759994212&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_1&ds=v1%3AGEYX6haxoAMGK2%2FMqZ6jrpMh1I7OsKbMMqunzH6Za6g
+                    - checkbox [ref=e2424] [cursor=pointer]
+                    - generic [ref=e2426] [cursor=pointer]: Bluetooth
+                - listitem [ref=e2427]:
+                  - link "Apply the filter NFC to narrow results" [ref=e2429] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002112230111%3A27363279031&dc&qid=1759994212&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_2&ds=v1%3ATjNAt%2FZS18keeumbl2w%2BicWdsbFf2MWz87Dd9Kq%2Bg%2BI
+                    - checkbox [ref=e2432] [cursor=pointer]
+                    - generic [ref=e2434] [cursor=pointer]: NFC
+                - listitem [ref=e2435]:
+                  - link "Apply the filter USB to narrow results" [ref=e2437] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002112230111%3A27363276031&dc&qid=1759994212&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_3&ds=v1%3A7GMv8ylrPuBHd%2B7FL6EQKpXktURxQSgLQ4Q71Ju6HbM
+                    - checkbox [ref=e2440] [cursor=pointer]
+                    - generic [ref=e2442] [cursor=pointer]: USB
+                - listitem [ref=e2443]:
+                  - link "Apply the filter Wi-Fi to narrow results" [ref=e2445] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002112230111%3A27363278031&dc&qid=1759994212&rnid=27363274031&ref=sr_nr_p_n_g-1002112230111_4&ds=v1%3AZZRl5J1Uz1YrIZ5%2BGOWCZrQzcMWJ1Dz7HW4t80oV1is
+                    - checkbox [ref=e2448] [cursor=pointer]
+                    - generic [ref=e2450] [cursor=pointer]: Wi-Fi
+            - group "SIM Card Slot Count" [ref=e2451]:
+              - heading "SIM Card Slot Count" [level=2] [ref=e2452]:
+                - generic [ref=e2453]: SIM Card Slot Count
+              - list "SIM Card Slot Count" [ref=e2454]:
+                - listitem [ref=e2455]:
+                  - link "Apply the filter Dual SIM to narrow results" [ref=e2457] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002989427111%3A27179459031&dc&qid=1759994212&rnid=27179439031&ref=sr_nr_p_n_g-1002989427111_1&ds=v1%3AXFbj7IkgSSgdvNDU0P%2FxC3doiOsDxnsM8s2j7ohlPaM
+                    - checkbox [ref=e2460] [cursor=pointer]
+                    - generic [ref=e2462] [cursor=pointer]: Dual SIM
+            - group "Video Capture Resolution" [ref=e2463]:
+              - heading "Video Capture Resolution" [level=2] [ref=e2464]:
+                - generic [ref=e2465]: Video Capture Resolution
+              - list "Video Capture Resolution" [ref=e2466]:
+                - listitem [ref=e2467]:
+                  - link "Apply the filter 4k to narrow results" [ref=e2469] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003305462111%3A28430294031&dc&qid=1759994212&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_1&ds=v1%3AJTCdPCXjpNP7XVULJUjbnmcM%2BJnti%2BXK%2BCP8aL4Nn7w
+                    - checkbox [ref=e2472] [cursor=pointer]
+                    - generic [ref=e2474] [cursor=pointer]: 4k
+                - listitem [ref=e2475]:
+                  - link "Apply the filter 8k to narrow results" [ref=e2477] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003305462111%3A28430296031&dc&qid=1759994212&rnid=28430291031&ref=sr_nr_p_n_g-1003305462111_2&ds=v1%3ANPZ%2BOBDl8CTuWgHIAU%2BCPM9PNxov7hSxAveyRdpBoiI
+                    - checkbox [ref=e2480] [cursor=pointer]
+                    - generic [ref=e2482] [cursor=pointer]: 8k
+            - group "Features" [ref=e2483]:
+              - heading "Features" [level=2] [ref=e2484]:
+                - generic [ref=e2485]: Features
+              - list "Features" [ref=e2486]:
+                - listitem [ref=e2487]:
+                  - link "Apply the filter Dual SIM to narrow results" [ref=e2489] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1004151224091%3A1897963031&dc&qid=1759994212&rnid=1484941031&ref=sr_nr_p_n_g-1004151224091_1&ds=v1%3AkbOgpO7N2zVRV%2BwMoZxcTkXOMpm2z2UH1pLjYivVwGw
+                    - checkbox [ref=e2492] [cursor=pointer]
+                    - generic [ref=e2494] [cursor=pointer]: Dual SIM
+            - group "Camera Modes" [ref=e2495]:
+              - heading "Camera Modes" [level=2] [ref=e2496]:
+                - generic [ref=e2497]: Camera Modes
+              - list "Camera Modes" [ref=e2498]:
+                - listitem [ref=e2499]:
+                  - link "Apply the filter Night Mode to narrow results" [ref=e2501] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002252610111%3A27316771031&dc&qid=1759994212&rnid=27316761031&ref=sr_nr_p_n_g-1002252610111_1&ds=v1%3A3fWR07Bt3j0mIY3ar0IZsR9NoNr08WklN1B2gdUfZ8Q
+                    - checkbox [ref=e2504] [cursor=pointer]
+                    - generic [ref=e2506] [cursor=pointer]: Night Mode
+            - group "Display Refresh Rate" [ref=e2507]:
+              - heading "Display Refresh Rate" [level=2] [ref=e2508]:
+                - generic [ref=e2509]: Display Refresh Rate
+              - list "Display Refresh Rate" [ref=e2510]:
+                - listitem [ref=e2511]:
+                  - link "Apply the filter 105 to 120 Hz to narrow results" [ref=e2513] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1003533222111%3A56163447031&dc&qid=1759994212&rnid=56162597031&ref=sr_nr_p_n_g-1003533222111_1&ds=v1%3A1Y%2FqZ00y57zf2Eut2HKmXK%2FfFa7q9dWWYnpaH7DYwwg
+                    - checkbox [ref=e2516] [cursor=pointer]
+                    - generic [ref=e2518] [cursor=pointer]: 105 to 120 Hz
+            - group "Sim Card Size" [ref=e2519]:
+              - heading "Sim Card Size" [level=2] [ref=e2520]:
+                - generic [ref=e2521]: Sim Card Size
+              - list "Sim Card Size" [ref=e2522]:
+                - listitem [ref=e2523]:
+                  - link "Apply the filter Nano to narrow results" [ref=e2525] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-1002989370111%3A27179455031&dc&qid=1759994212&rnid=27179438031&ref=sr_nr_p_n_g-1002989370111_1&ds=v1%3AD5eIDid9LBU38LiC3UYJAE5CYV7pgH2wz1eOkPrdV0c
+                    - checkbox [ref=e2528] [cursor=pointer]
+                    - generic [ref=e2530] [cursor=pointer]: Nano
+            - group "All Top Brands" [ref=e2531]:
+              - heading "All Top Brands" [level=2] [ref=e2532]:
+                - generic [ref=e2533]: All Top Brands
+              - list "All Top Brands" [ref=e2534]:
+                - listitem [ref=e2535]:
+                  - link "Apply the filter Top Brands to narrow results" [ref=e2537] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-101014971069111%3A206270883031&dc&qid=1759994212&rnid=206270882031&ref=sr_nr_p_n_g-101014971069111_1&ds=v1%3AyGR9yUdGsUMO9Wh14v1T8GTvRsH2%2B%2FfyIvIrw43NUPk
+                    - checkbox [ref=e2540] [cursor=pointer]
+                    - generic [ref=e2542] [cursor=pointer]: Top Brands
+            - group "Battery Type" [ref=e2543]:
+              - heading "Battery Type" [level=2] [ref=e2544]:
+                - generic [ref=e2545]: Battery Type
+              - list "Battery Type" [ref=e2546]:
+                - listitem [ref=e2547]:
+                  - link "Apply the filter Lithium-Ion to narrow results" [ref=e2549] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_g-101015500034111%3A100427319031&dc&qid=1759994212&rnid=100427310031&ref=sr_nr_p_n_g-101015500034111_1&ds=v1%3Az3XCKFJNURGKPP2DtT1x9f24Y9TeKihZOV%2FdHf3fUH8
+                    - checkbox [ref=e2552] [cursor=pointer]
+                    - generic [ref=e2554] [cursor=pointer]: Lithium-Ion
+            - group "New Arrivals" [ref=e2555]:
+              - heading "New Arrivals" [level=2] [ref=e2556]:
+                - generic [ref=e2557]: New Arrivals
+              - list "New Arrivals" [ref=e2558]:
+                - listitem [ref=e2559]:
+                  - link "Last 30 days" [ref=e2561] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_date_first_available_absolute%3A1318487031&dc&qid=1759994212&rnid=1318486031&ref=sr_nr_p_n_date_first_available_absolute_1&ds=v1%3AMdN0SLBPeqQgvmzeq81yR687fxrOOaZzWrCPfyq5458
+                    - generic [ref=e2562] [cursor=pointer]: Last 30 days
+                - listitem [ref=e2563]:
+                  - link "Last 90 days" [ref=e2565] [cursor=pointer]:
+                    - /url: /s?k=IPhone+17+Air&rh=p_n_date_first_available_absolute%3A1318488031&dc&qid=1759994212&rnid=1318486031&ref=sr_nr_p_n_date_first_available_absolute_2&ds=v1%3AHHZXAH3fuB1eCWN0QbRC4yg0ofpXUa3UJsGFsWHvdxs
+                    - generic [ref=e2566] [cursor=pointer]: Last 90 days
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e2567]:
+    - button "Back to top" [ref=e2568]:
+      - generic [ref=e2570]: Back to top
+    - generic [ref=e2571]:
+      - generic [ref=e2572]:
+        - heading "Get to Know Us" [level=6] [ref=e2573]
+        - list [ref=e2574]:
+          - listitem [ref=e2575]:
+            - link "About Amazon" [ref=e2576] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2577]:
+            - link "Careers" [ref=e2578] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e2579]:
+            - link "Press Releases" [ref=e2580] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2581]:
+            - link "Amazon Science" [ref=e2582] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e2584]:
+        - heading "Connect with Us" [level=6] [ref=e2585]
+        - list [ref=e2586]:
+          - listitem [ref=e2587]:
+            - link "Facebook" [ref=e2588] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e2589]:
+            - link "Twitter" [ref=e2590] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e2591]:
+            - link "Instagram" [ref=e2592] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e2594]:
+        - heading "Make Money with Us" [level=6] [ref=e2595]
+        - list [ref=e2596]:
+          - listitem [ref=e2597]:
+            - link "Sell on Amazon" [ref=e2598] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e2599]:
+            - link "Sell under Amazon Accelerator" [ref=e2600] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e2601]:
+            - link "Protect and Build Your Brand" [ref=e2602] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e2603]:
+            - link "Amazon Global Selling" [ref=e2604] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e2605]:
+            - link "Supply to Amazon" [ref=e2606] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e2607]:
+            - link "Become an Affiliate" [ref=e2608] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e2609]:
+            - link "Fulfilment by Amazon" [ref=e2610] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e2611]:
+            - link "Advertise Your Products" [ref=e2612] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e2613]:
+            - link "Amazon Pay on Merchants" [ref=e2614] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e2616]:
+        - heading "Let Us Help You" [level=6] [ref=e2617]
+        - list [ref=e2618]:
+          - listitem [ref=e2619]:
+            - link "Your Account" [ref=e2620] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e2621]:
+            - link "Returns Centre" [ref=e2622] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e2623]:
+            - link "Recalls and Product Safety Alerts" [ref=e2624] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e2625]:
+            - link "100% Purchase Protection" [ref=e2626] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e2627]:
+            - link "Amazon App Download" [ref=e2628] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e2629]:
+            - link "Help" [ref=e2630] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e2632]:
+      - link "Amazon India Home" [ref=e2635] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=e2638]:
+        - generic [ref=e2639]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e2640] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e2642] [cursor=pointer]: English
+          - button "Expand to Change Language or Country" [ref=e2643] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=e2644] [cursor=pointer]:
+          - generic [ref=e2646] [cursor=pointer]: India
+    - generic "More on Amazon" [ref=e2648]:
+      - list [ref=e2649]:
+        - listitem [ref=e2650]:
+          - link "AbeBooks Books, art & collectibles" [ref=e2651] [cursor=pointer]:
+            - /url: https://www.abebooks.com/
+            - heading "AbeBooks" [level=5] [ref=e2652] [cursor=pointer]
+            - generic [ref=e2653] [cursor=pointer]:
+              - text: Books, art
+              - text: "& collectibles"
+        - listitem [ref=e2654]
+        - listitem [ref=e2655]:
+          - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e2656] [cursor=pointer]:
+            - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+            - heading "Amazon Web Services" [level=5] [ref=e2657] [cursor=pointer]
+            - generic [ref=e2658] [cursor=pointer]:
+              - text: Scalable Cloud
+              - text: Computing Services
+        - listitem [ref=e2659]
+        - listitem [ref=e2660]:
+          - link "Audible Download Audio Books" [ref=e2661] [cursor=pointer]:
+            - /url: https://www.audible.in/
+            - heading "Audible" [level=5] [ref=e2662] [cursor=pointer]
+            - generic [ref=e2663] [cursor=pointer]:
+              - text: Download
+              - text: Audio Books
+        - listitem [ref=e2664]
+        - listitem [ref=e2665]:
+          - link "IMDb Movies, TV & Celebrities" [ref=e2666] [cursor=pointer]:
+            - /url: https://www.imdb.com/
+            - heading "IMDb" [level=5] [ref=e2667] [cursor=pointer]
+            - generic [ref=e2668] [cursor=pointer]:
+              - text: Movies, TV
+              - text: "& Celebrities"
+      - list [ref=e2669]:
+        - listitem [ref=e2670]:
+          - link "Shopbop Designer Fashion Brands" [ref=e2671] [cursor=pointer]:
+            - /url: https://www.shopbop.com/
+            - heading "Shopbop" [level=5] [ref=e2672] [cursor=pointer]
+            - generic [ref=e2673] [cursor=pointer]:
+              - text: Designer
+              - text: Fashion Brands
+        - listitem [ref=e2674]
+        - listitem [ref=e2675]:
+          - link "Amazon Business Everything For Your Business" [ref=e2676] [cursor=pointer]:
+            - /url: /business?ref=footer_aingw
+            - heading "Amazon Business" [level=5] [ref=e2677] [cursor=pointer]
+            - generic [ref=e2678] [cursor=pointer]:
+              - text: Everything For
+              - text: Your Business
+        - listitem [ref=e2679]
+        - listitem [ref=e2680]:
+          - link "Prime Now 2-Hour Delivery on Everyday Items" [ref=e2681] [cursor=pointer]:
+            - /url: /now?ref=footer_amznow
+            - heading "Prime Now" [level=5] [ref=e2682] [cursor=pointer]
+            - generic [ref=e2683] [cursor=pointer]:
+              - text: 2-Hour Delivery
+              - text: on Everyday Items
+        - listitem [ref=e2684]
+        - listitem [ref=e2685]:
+          - link "Amazon Prime Music 100 million songs, ad-free Over 15 million podcast episodes" [ref=e2686] [cursor=pointer]:
+            - /url: /music/prime?ref=footer_apm
+            - heading "Amazon Prime Music" [level=5] [ref=e2687] [cursor=pointer]
+            - generic [ref=e2688] [cursor=pointer]:
+              - text: 100 million songs, ad-free
+              - text: Over 15 million podcast episodes
+    - generic [ref=e2689]:
+      - list [ref=e2690]:
+        - listitem [ref=e2691]:
+          - link "Conditions of Use & Sale" [ref=e2692] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e2693]:
+          - link "Privacy Notice" [ref=e2694] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e2695]:
+          - link "Interest-Based Ads" [ref=e2696] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e2697]: © 1996-2025, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e2699]:
+    - iframe [ref=f1e2]:
+      - generic [active]:
+        - img [ref=f2e1]
+        - img [ref=f2e2]
+        - img [ref=f2e3]
+        - img [ref=f2e4]
+        - img [ref=f2e5]
+        - img [ref=f2e6]
+        - img [ref=f2e7]
+        - img [ref=f2e8]
+        - img [ref=f2e9]
+        - img [ref=f2e10]
+        - img [ref=f2e11]
+        - img [ref=f2e12]
+        - img [ref=f2e13]
+        - img [ref=f2e14]
+        - img [ref=f2e15]
+        - img [ref=f2e16]
+        - img [ref=f2e17]
+        - img [ref=f2e18]
+        - img [ref=f2e19]
+        - img [ref=f2e20]
+        - img [ref=f2e21]
+        - img [ref=f2e22]
+        - img [ref=f2e23]
+        - img [ref=f2e24]
+        - img [ref=f2e25]
+        - img [ref=f2e26]
+        - img [ref=f2e27]
+        - img [ref=f2e28]
+        - img [ref=f2e29]
+        - img [ref=f2e30]
+        - img [ref=f2e31]
+        - img [ref=f2e32]
+        - img [ref=f2e33]
+        - img [ref=f2e34]
+        - img [ref=f2e35]
+        - img [ref=f2e36]
+        - img [ref=f2e37]
+        - img [ref=f2e38]
+        - img [ref=f2e39]
+        - img [ref=f2e40]
+        - img [ref=f2e41]
+        - img [ref=f2e42]
+        - img [ref=f2e43]
+        - img [ref=f2e44]
+        - img [ref=f2e45]
+        - img [ref=f2e46]
+        - img [ref=f2e47]
+```
